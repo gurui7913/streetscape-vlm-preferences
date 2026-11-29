@@ -4,18 +4,20 @@
   "original_source_archive_sha256": "1954dad61417779e4b0d50362c4e47336044a236adde7a9d54456007d4c383b6",
   "files": [
     {
-      "path": "source/03_Code/baseline_locked/extensions/config/conditions.py",
+      "path": "source/archived/03_Code/baseline_locked/extensions/config/conditions.py",
       "historical_sha256": "aad0bfbb07057feed8ab4a7ad3b139ea5a8413d5c181d9fbad5b4ced36786724",
       "published_sha256": "4eef173e45571e6180d11574f2a6e959f68c4684421afeff80ab42e90c46cba8",
       "executable_AST_unchanged": true,
-      "comment_spans_edited": 6
+      "comment_spans_edited": 6,
+      "original_public_path": "source/03_Code/baseline_locked/extensions/config/conditions.py"
     },
     {
-      "path": "source/03_Code/baseline_locked/extensions/config/run_config.py",
+      "path": "source/archived/03_Code/baseline_locked/extensions/config/run_config.py",
       "historical_sha256": "c08bf8cfe75dcb7657bc1f22e7a71f6b74316a4c8f5887c0b43d91c1fef7ab47",
       "published_sha256": "dcca08ea5266b89b609e8be4d108c599d3224a7e82fdc094c80f3bc1ad17c45b",
       "executable_AST_unchanged": true,
-      "comment_spans_edited": 16
+      "comment_spans_edited": 16,
+      "original_public_path": "source/03_Code/baseline_locked/extensions/config/run_config.py"
     },
     {
       "path": "source/03_Code/baseline_locked/extensions/models/qwen25vl_7b/agent.py",
@@ -25,11 +27,12 @@
       "comment_spans_edited": 13
     },
     {
-      "path": "source/03_Code/baseline_locked/extensions/pipeline/round_runner.py",
+      "path": "source/archived/03_Code/baseline_locked/extensions/pipeline/round_runner.py",
       "historical_sha256": "e0603999490572d8b46bb479563af267b1b0126e525ff22091a5b56a4e14b158",
       "published_sha256": "5d27e9e432e3074aa08f5101c5af1f93d9209d1e8dc9a14a73e1a2862563dce3",
       "executable_AST_unchanged": true,
-      "comment_spans_edited": 16
+      "comment_spans_edited": 16,
+      "original_public_path": "source/03_Code/baseline_locked/extensions/pipeline/round_runner.py"
     },
     {
       "path": "source/03_Code/compute_utilities/compute_utilities.py",

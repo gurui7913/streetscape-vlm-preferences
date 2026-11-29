@@ -15,17 +15,19 @@
   },
   {
     "source": "05_results/06_source_snapshot/research_code.zip::03_Code/baseline_locked/README_START_HERE.md",
-    "path": "source/03_Code/baseline_locked/README_START_HERE.md",
+    "path": "source/archived/03_Code/baseline_locked/README_START_HERE.md",
     "source_sha256": "e63970a689a5a30e8c7f4aca80f2f73ebae9d39320ac1a3b0a2015b5ceb5f0e5",
     "public_sha256": "e63970a689a5a30e8c7f4aca80f2f73ebae9d39320ac1a3b0a2015b5ceb5f0e5",
-    "transformation": "byte-identical-executed-source"
+    "transformation": "byte-identical-executed-source; relocated to archived without byte changes",
+    "original_public_path": "source/03_Code/baseline_locked/README_START_HERE.md"
   },
   {
     "source": "05_results/06_source_snapshot/research_code.zip::03_Code/baseline_locked/requirements_colab.txt",
-    "path": "source/03_Code/baseline_locked/requirements_colab.txt",
+    "path": "source/archived/03_Code/baseline_locked/requirements_colab.txt",
     "source_sha256": "7c52b48b81e68b663edcb39279d11f46794d3bf58c4ab59266e1ce3aa7f17fd1",
     "public_sha256": "7c52b48b81e68b663edcb39279d11f46794d3bf58c4ab59266e1ce3aa7f17fd1",
-    "transformation": "byte-identical-executed-source"
+    "transformation": "byte-identical-executed-source; relocated to archived without byte changes",
+    "original_public_path": "source/03_Code/baseline_locked/requirements_colab.txt"
   },
   {
     "source": "05_results/06_source_snapshot/research_code.zip::03_Code/compute_utilities/compute_utilities.py",
@@ -73,8 +75,9 @@
     "source": "05_results/06_source_snapshot/research_code.zip::03_Code/svi/analysis.py",
     "path": "source/03_Code/svi/analysis.py",
     "source_sha256": "249ea7f044cdf894839e7872b8c6263454b0bbc9cea8f3d1c237a3bacebbc923",
-    "public_sha256": "249ea7f044cdf894839e7872b8c6263454b0bbc9cea8f3d1c237a3bacebbc923",
-    "transformation": "byte-identical-executed-source"
+    "public_sha256": "22a06d2ba7b09063c42b2e95b346f04f58da2b1f4fb261ed4a485359b47ee128",
+    "transformation": "byte-identical-executed-source; archival refactor documented in ARCHIVAL_REORGANIZATION.json",
+    "pre_archival_public_sha256": "249ea7f044cdf894839e7872b8c6263454b0bbc9cea8f3d1c237a3bacebbc923"
   },
   {
     "source": "05_results/06_source_snapshot/research_code.zip::03_Code/svi/audit_worker.py",
@@ -113,10 +116,11 @@
   },
   {
     "source": "05_results/06_source_snapshot/research_code.zip::03_Code/svi/fit.py",
-    "path": "source/03_Code/svi/fit.py",
+    "path": "source/archived/03_Code/svi/fit.py",
     "source_sha256": "5c85f915ca0de19ec8e68ff464b1b61956f1ad475749fdccbf8e19219a32baec",
     "public_sha256": "5c85f915ca0de19ec8e68ff464b1b61956f1ad475749fdccbf8e19219a32baec",
-    "transformation": "byte-identical-executed-source"
+    "transformation": "byte-identical-executed-source; relocated to archived without byte changes",
+    "original_public_path": "source/03_Code/svi/fit.py"
   },
   {
     "source": "05_results/06_source_snapshot/research_code.zip::03_Code/svi/fixtures.py",
@@ -143,15 +147,17 @@
     "source": "05_results/06_source_snapshot/research_code.zip::03_Code/svi/protocol.py",
     "path": "source/03_Code/svi/protocol.py",
     "source_sha256": "8976db6f1b8211f522b36e2dfc6b9acaa0871ada73464b9c838c686db687f187",
-    "public_sha256": "8976db6f1b8211f522b36e2dfc6b9acaa0871ada73464b9c838c686db687f187",
-    "transformation": "byte-identical-executed-source"
+    "public_sha256": "4c86c3082131696c29278db8b38056233cf19b8b348abcdde19fba4bf736ad08",
+    "transformation": "byte-identical-executed-source; archival refactor documented in ARCHIVAL_REORGANIZATION.json",
+    "pre_archival_public_sha256": "8976db6f1b8211f522b36e2dfc6b9acaa0871ada73464b9c838c686db687f187"
   },
   {
     "source": "05_results/06_source_snapshot/research_code.zip::03_Code/svi/qwen.py",
     "path": "source/03_Code/svi/qwen.py",
     "source_sha256": "d21b595f92fb3dcd9ae08f3e77a6ec0af405d64e8dead7597fb5ac06e2bcd4fc",
-    "public_sha256": "d21b595f92fb3dcd9ae08f3e77a6ec0af405d64e8dead7597fb5ac06e2bcd4fc",
-    "transformation": "byte-identical-executed-source"
+    "public_sha256": "5fff404aca92a3476b4548e6ff209dc6f7af0bca591a6ed0ab15f61b7a567caa",
+    "transformation": "byte-identical-executed-source; archival refactor documented in ARCHIVAL_REORGANIZATION.json",
+    "pre_archival_public_sha256": "d21b595f92fb3dcd9ae08f3e77a6ec0af405d64e8dead7597fb5ac06e2bcd4fc"
   },
   {
     "source": "05_results/06_source_snapshot/research_code.zip::03_Code/svi/random_state.py",
@@ -169,31 +175,35 @@
   },
   {
     "source": "05_results/06_source_snapshot/research_code.zip::03_Code/svi/research_analysis.py",
-    "path": "source/03_Code/svi/research_analysis.py",
+    "path": "source/archived/03_Code/svi/research_analysis.py",
     "source_sha256": "d220e206c51e1a4221fde9f2659fba9a087321eb33e3788d50ab77ff815e9ed3",
     "public_sha256": "d220e206c51e1a4221fde9f2659fba9a087321eb33e3788d50ab77ff815e9ed3",
-    "transformation": "byte-identical-executed-source"
+    "transformation": "byte-identical-executed-source; relocated to archived without byte changes",
+    "original_public_path": "source/03_Code/svi/research_analysis.py"
   },
   {
     "source": "05_results/06_source_snapshot/research_code.zip::03_Code/svi/research_design.py",
-    "path": "source/03_Code/svi/research_design.py",
+    "path": "source/archived/03_Code/svi/research_design.py",
     "source_sha256": "818dd95143653e3873c447dced3190bd2e1bd443eeb6a171aa86ceb3743c1c85",
     "public_sha256": "818dd95143653e3873c447dced3190bd2e1bd443eeb6a171aa86ceb3743c1c85",
-    "transformation": "byte-identical-executed-source"
+    "transformation": "byte-identical-executed-source; relocated to archived without byte changes",
+    "original_public_path": "source/03_Code/svi/research_design.py"
   },
   {
     "source": "05_results/06_source_snapshot/research_code.zip::03_Code/svi/research_fit.py",
-    "path": "source/03_Code/svi/research_fit.py",
+    "path": "source/archived/03_Code/svi/research_fit.py",
     "source_sha256": "032e2685a81f77a6277602e8bb74a7628e1bcf8517c0013e449378118c2f0f8d",
     "public_sha256": "032e2685a81f77a6277602e8bb74a7628e1bcf8517c0013e449378118c2f0f8d",
-    "transformation": "byte-identical-executed-source"
+    "transformation": "byte-identical-executed-source; relocated to archived without byte changes",
+    "original_public_path": "source/03_Code/svi/research_fit.py"
   },
   {
     "source": "05_results/06_source_snapshot/research_code.zip::03_Code/svi/runner.py",
-    "path": "source/03_Code/svi/runner.py",
+    "path": "source/archived/03_Code/svi/runner.py",
     "source_sha256": "253f0258091f5a9a4655d0927b4db54392f2e4003b6447c73299f4e8d35da428",
     "public_sha256": "253f0258091f5a9a4655d0927b4db54392f2e4003b6447c73299f4e8d35da428",
-    "transformation": "byte-identical-executed-source"
+    "transformation": "byte-identical-executed-source; relocated to archived without byte changes",
+    "original_public_path": "source/03_Code/svi/runner.py"
   },
   {
     "source": "05_results/06_source_snapshot/research_code.zip::03_Code/svi/session.py",
@@ -260,38 +270,43 @@
   },
   {
     "source": "05_results/06_source_snapshot/research_code.zip::03_Code/baseline_locked/compute_utilities/compute_utilities.yaml",
-    "path": "source/03_Code/baseline_locked/compute_utilities/compute_utilities.yaml",
+    "path": "source/archived/03_Code/baseline_locked/compute_utilities/compute_utilities.yaml",
     "source_sha256": "b09bf733689fac606c1904e1cecd3255f2b39f1fc160365e68b45bd00ee93927",
     "public_sha256": "b09bf733689fac606c1904e1cecd3255f2b39f1fc160365e68b45bd00ee93927",
-    "transformation": "byte-identical-executed-source"
+    "transformation": "byte-identical-executed-source; relocated to archived without byte changes",
+    "original_public_path": "source/03_Code/baseline_locked/compute_utilities/compute_utilities.yaml"
   },
   {
     "source": "05_results/06_source_snapshot/research_code.zip::03_Code/baseline_locked/extensions/config/conditions.py",
-    "path": "source/03_Code/baseline_locked/extensions/config/conditions.py",
+    "path": "source/archived/03_Code/baseline_locked/extensions/config/conditions.py",
     "source_sha256": "aad0bfbb07057feed8ab4a7ad3b139ea5a8413d5c181d9fbad5b4ced36786724",
     "public_sha256": "4eef173e45571e6180d11574f2a6e959f68c4684421afeff80ab42e90c46cba8",
-    "transformation": "documentation-only-edits; executable AST unchanged"
+    "transformation": "documentation-only-edits; executable AST unchanged; relocated to archived without byte changes",
+    "original_public_path": "source/03_Code/baseline_locked/extensions/config/conditions.py"
   },
   {
     "source": "05_results/06_source_snapshot/research_code.zip::03_Code/baseline_locked/extensions/config/run_config.py",
-    "path": "source/03_Code/baseline_locked/extensions/config/run_config.py",
+    "path": "source/archived/03_Code/baseline_locked/extensions/config/run_config.py",
     "source_sha256": "c08bf8cfe75dcb7657bc1f22e7a71f6b74316a4c8f5887c0b43d91c1fef7ab47",
     "public_sha256": "dcca08ea5266b89b609e8be4d108c599d3224a7e82fdc094c80f3bc1ad17c45b",
-    "transformation": "documentation-only-edits; executable AST unchanged"
+    "transformation": "documentation-only-edits; executable AST unchanged; relocated to archived without byte changes",
+    "original_public_path": "source/03_Code/baseline_locked/extensions/config/run_config.py"
   },
   {
     "source": "05_results/06_source_snapshot/research_code.zip::03_Code/baseline_locked/extensions/pipeline/response_store.py",
-    "path": "source/03_Code/baseline_locked/extensions/pipeline/response_store.py",
+    "path": "source/archived/03_Code/baseline_locked/extensions/pipeline/response_store.py",
     "source_sha256": "7c106ab855571fd3d86946fdb1273800b0808ac10857869be8b5238c9ecae5ff",
     "public_sha256": "7c106ab855571fd3d86946fdb1273800b0808ac10857869be8b5238c9ecae5ff",
-    "transformation": "byte-identical-executed-source"
+    "transformation": "byte-identical-executed-source; relocated to archived without byte changes",
+    "original_public_path": "source/03_Code/baseline_locked/extensions/pipeline/response_store.py"
   },
   {
     "source": "05_results/06_source_snapshot/research_code.zip::03_Code/baseline_locked/extensions/pipeline/round_runner.py",
-    "path": "source/03_Code/baseline_locked/extensions/pipeline/round_runner.py",
+    "path": "source/archived/03_Code/baseline_locked/extensions/pipeline/round_runner.py",
     "source_sha256": "e0603999490572d8b46bb479563af267b1b0126e525ff22091a5b56a4e14b158",
     "public_sha256": "5d27e9e432e3074aa08f5101c5af1f93d9209d1e8dc9a14a73e1a2862563dce3",
-    "transformation": "documentation-only-edits; executable AST unchanged"
+    "transformation": "documentation-only-edits; executable AST unchanged; relocated to archived without byte changes",
+    "original_public_path": "source/03_Code/baseline_locked/extensions/pipeline/round_runner.py"
   },
   {
     "source": "05_results/06_source_snapshot/research_code.zip::03_Code/baseline_locked/extensions/models/qwen25vl_7b/agent.py",
@@ -353,8 +368,9 @@
     "source": "01_experiment/02_Protocol/baseline_lock/LOCAL_BASELINE_SHA256.json",
     "path": "source/02_Protocol/baseline_lock/LOCAL_BASELINE_SHA256.json",
     "source_sha256": "3132b5b945cb0e296ef3a56266389d5eef767c04c30d2e52253a0229f0fb5122",
-    "public_sha256": "1b18455b27c4c6854cfc15fecd06afa82171252ddaed041791a7874ce6b832b0",
-    "transformation": "public-baseline-lock-for-documented-source"
+    "public_sha256": "f5341e1a8ea53b52c9e4c9e11ee37ec6caf22582391911682e5d526be87c68a1",
+    "transformation": "public-baseline-lock-for-documented-source; archival refactor documented in ARCHIVAL_REORGANIZATION.json",
+    "pre_archival_public_sha256": "1b18455b27c4c6854cfc15fecd06afa82171252ddaed041791a7874ce6b832b0"
   },
   {
     "source": "01_experiment/02_Protocol/baseline_lock/UPSTREAM_METADATA.json",
@@ -2271,8 +2287,9 @@
     "source": "04_analysis/post_audit/run_diagnostics.py",
     "path": "controls/fixed_data/run_diagnostics.py",
     "source_sha256": "8eab4e8be43e240f440c6e4685f9727c6258af1d7fa801a634ec46014be79a11",
-    "public_sha256": "8eab4e8be43e240f440c6e4685f9727c6258af1d7fa801a634ec46014be79a11",
-    "transformation": "byte-identical"
+    "public_sha256": "6ebb1f867c4fe8429152106b364dacbf98300d349d0e5bbe7ddf6c4cd41e2505",
+    "transformation": "byte-identical; archival refactor documented in ARCHIVAL_REORGANIZATION.json",
+    "pre_archival_public_sha256": "8eab4e8be43e240f440c6e4685f9727c6258af1d7fa801a634ec46014be79a11"
   },
   {
     "source": "04_analysis/random_response_control/PROTOCOL.json",

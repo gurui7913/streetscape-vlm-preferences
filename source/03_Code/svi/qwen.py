@@ -9,7 +9,7 @@ import json
 import platform
 from pathlib import Path
 from svi.prompt_spec import build_user_content
-from svi.runner import SYSTEM
+from svi.model_constants import SYSTEM
 from svi.protocol import digest, write_json
 
 MODEL='Qwen/Qwen2.5-VL-7B-Instruct'

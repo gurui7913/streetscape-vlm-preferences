@@ -41,6 +41,7 @@ Unchanged general-walking utilities gave slightly lower average losses on utilit
 ```text
 source/03_Code/        Collection, active selection, utility fitting and original helpers
 source/02_Protocol/    Prompt configuration and execution-source checksums
+source/archived/       Superseded development modules and configuration files
 archive/              Unmodified executed source snapshot
 data/design/          Image identities, frozen split, acquisition and review manifests
 data/raw/             Original answers, run settings, selected pairs and fit histories
@@ -66,7 +67,7 @@ The held-out test uses new combinations of the same 30 images. It does not test 
 
 ## Source history and reuse
 
-The published source has documented comment and docstring edits for readability; executable syntax is unchanged. The exact executed source is retained in `archive/executed_source.zip`. [Source history](docs/SOURCE_HISTORY.md) and the checksum manifests distinguish the historical and published bytes.
+The published source has documented comment and docstring edits and a subsequent archival reorganization. Superseded modules are in [source/archived](source/archived/README.md); shared reporting functions were extracted without changing their bodies. The exact executed source is retained in `archive/executed_source.zip`. [Source history](docs/SOURCE_HISTORY.md) and the checksum manifests distinguish the historical and published bytes. Use fresh workspaces with the rearranged source; immutable historical runs require their original matching code and protocol.
 
 Software is covered by [MIT](LICENSE), with [third-party notices](THIRD_PARTY_NOTICES.md) retained. [Research-record use](DATA_USE.md) and third-party imagery rights are separate from the software license. Input photographs retain their original provider attribution. Model weights, credentials and application documents are not included.
 

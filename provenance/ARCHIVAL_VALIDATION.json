@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-30",
+  "review_and_archival_tests": {
+    "passed": 15,
+    "failed": 0
+  },
+  "experiment_source_tests_in_fresh_workspace": {
+    "passed": 25,
+    "failed": 0,
+    "synthetic_inputs_only": true
+  },
+  "fresh_cpu_workspace_preparation": "passed",
+  "fresh_inference_workspace_preparation": "passed; all 30 image hashes match",
+  "baseline_runtime_lock_and_current_model_analysis_imports": "passed in CPU environment",
+  "before_after_recomputed_outputs_identical": {
+    "audit_report.json": "e7b4dc291619433cbac9ed016224fcb17a680e691e25a13e81e5b1506326a3b6",
+    "heldout_recomputed.csv": "2d3ef71dae174f121a3163f73aa1362fdda0b1f1a384827bbfff3381e2802eba",
+    "table2.csv": "2b4ab8627bae7a08f6122fb753dbd9e2080176303498780504e1d1521256438e"
+  },
+  "protected_scientific_files": 537,
+  "protected_scientific_files_unchanged": true,
+  "new_VLM_inference": false,
+  "original_main_fits_recomputed": false,
+  "original_execution_archive_unchanged": true,
+  "historical_run_manifests_rewritten": false,
+  "note": "Source layout and identities changed; new runs use fresh workspaces. Historical recovery requires original matching source and protocol."
+}

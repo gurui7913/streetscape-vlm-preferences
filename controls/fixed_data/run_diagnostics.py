@@ -6,7 +6,7 @@ B=Path(__file__).resolve().parents[2];O=Path(__file__).resolve().parent
 sys.path.insert(0,str(B/'01_experiment/03_Code'))
 import numpy as np,torch,networkx
 from svi.baseline import load_baseline,unpack_utilities,pack_utilities
-from svi.research_fit import ranks,spearman
+from svi.analysis_metrics import ranks,spearman
 def read(p):return json.loads(p.read_text(encoding='utf8'))
 def write(p,x):p.write_text(json.dumps(x,ensure_ascii=False,indent=2,allow_nan=False),encoding='utf8')
 def csvwrite(name,rows):

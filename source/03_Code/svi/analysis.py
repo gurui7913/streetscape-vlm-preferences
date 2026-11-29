@@ -7,8 +7,7 @@ from svi.baseline import load_baseline,graph_restore,unpack_utilities,aggregate_
 from svi.engine import Experiment,read,immutable,verify_bundle,bundle_path
 from svi.random_state import capture,restore
 from svi.protocol import digest
-from svi.research_analysis import paired_compare
-from svi.research_fit import ranks,spearman
+from svi.analysis_metrics import paired_compare,ranks,spearman
 
 def score(b,graph,utilities,preference_data,pairs):
     import numpy as np,torch

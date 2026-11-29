@@ -1,0 +1,88 @@
+{
+  "date": "2026-11-30",
+  "scope": "Archival reorganization of public working source; original execution archive and recorded results unchanged",
+  "relocated_files": [
+    {
+      "original_path": "source/03_Code/svi/research_fit.py",
+      "archived_path": "source/archived/03_Code/svi/research_fit.py",
+      "sha256": "032e2685a81f77a6277602e8bb74a7628e1bcf8517c0013e449378118c2f0f8d"
+    },
+    {
+      "original_path": "source/03_Code/svi/research_analysis.py",
+      "archived_path": "source/archived/03_Code/svi/research_analysis.py",
+      "sha256": "d220e206c51e1a4221fde9f2659fba9a087321eb33e3788d50ab77ff815e9ed3"
+    },
+    {
+      "original_path": "source/03_Code/svi/research_design.py",
+      "archived_path": "source/archived/03_Code/svi/research_design.py",
+      "sha256": "818dd95143653e3873c447dced3190bd2e1bd443eeb6a171aa86ceb3743c1c85"
+    },
+    {
+      "original_path": "source/03_Code/svi/fit.py",
+      "archived_path": "source/archived/03_Code/svi/fit.py",
+      "sha256": "5c85f915ca0de19ec8e68ff464b1b61956f1ad475749fdccbf8e19219a32baec"
+    },
+    {
+      "original_path": "source/03_Code/svi/runner.py",
+      "archived_path": "source/archived/03_Code/svi/runner.py",
+      "sha256": "253f0258091f5a9a4655d0927b4db54392f2e4003b6447c73299f4e8d35da428"
+    },
+    {
+      "original_path": "source/03_Code/baseline_locked/extensions/config/conditions.py",
+      "archived_path": "source/archived/03_Code/baseline_locked/extensions/config/conditions.py",
+      "sha256": "4eef173e45571e6180d11574f2a6e959f68c4684421afeff80ab42e90c46cba8"
+    },
+    {
+      "original_path": "source/03_Code/baseline_locked/extensions/config/run_config.py",
+      "archived_path": "source/archived/03_Code/baseline_locked/extensions/config/run_config.py",
+      "sha256": "dcca08ea5266b89b609e8be4d108c599d3224a7e82fdc094c80f3bc1ad17c45b"
+    },
+    {
+      "original_path": "source/03_Code/baseline_locked/extensions/pipeline/round_runner.py",
+      "archived_path": "source/archived/03_Code/baseline_locked/extensions/pipeline/round_runner.py",
+      "sha256": "5d27e9e432e3074aa08f5101c5af1f93d9209d1e8dc9a14a73e1a2862563dce3"
+    },
+    {
+      "original_path": "source/03_Code/baseline_locked/extensions/pipeline/response_store.py",
+      "archived_path": "source/archived/03_Code/baseline_locked/extensions/pipeline/response_store.py",
+      "sha256": "7c106ab855571fd3d86946fdb1273800b0808ac10857869be8b5238c9ecae5ff"
+    },
+    {
+      "original_path": "source/03_Code/baseline_locked/README_START_HERE.md",
+      "archived_path": "source/archived/03_Code/baseline_locked/README_START_HERE.md",
+      "sha256": "e63970a689a5a30e8c7f4aca80f2f73ebae9d39320ac1a3b0a2015b5ceb5f0e5"
+    },
+    {
+      "original_path": "source/03_Code/baseline_locked/requirements_colab.txt",
+      "archived_path": "source/archived/03_Code/baseline_locked/requirements_colab.txt",
+      "sha256": "7c52b48b81e68b663edcb39279d11f46794d3bf58c4ab59266e1ce3aa7f17fd1"
+    },
+    {
+      "original_path": "source/03_Code/baseline_locked/compute_utilities/compute_utilities.yaml",
+      "archived_path": "source/archived/03_Code/baseline_locked/compute_utilities/compute_utilities.yaml",
+      "sha256": "b09bf733689fac606c1904e1cecd3255f2b39f1fc160365e68b45bd00ee93927"
+    }
+  ],
+  "extracted_active_functions": {
+    "ranks": "source/03_Code/svi/research_fit.py",
+    "spearman": "source/03_Code/svi/research_fit.py",
+    "paired_compare": "source/03_Code/svi/research_analysis.py"
+  },
+  "extracted_legacy_function": {
+    "name": "make_split",
+    "from": "source/03_Code/svi/protocol.py",
+    "to": "source/archived/03_Code/svi/legacy_split.py"
+  },
+  "active_definition_checks": {
+    "three_reporting_function_ASTs_unchanged": true,
+    "all_remaining_protocol_definition_ASTs_unchanged": true
+  },
+  "retained_dependencies": [
+    "source/03_Code/svi/qwen.py",
+    "source/03_Code/baseline_locked/extensions/models/qwen25vl_7b/agent.py",
+    "source/03_Code/svi/design.py"
+  ],
+  "historical_records_rewritten": false,
+  "new_VLM_inference": false,
+  "new_statistical_fits": false
+}
