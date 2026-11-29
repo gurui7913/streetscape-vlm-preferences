@@ -1,0 +1,709 @@
+{
+  "status": "passed",
+  "real_response_count": 19860,
+  "primary_unparseable": 5,
+  "non_strict_raw_outputs": 7,
+  "contexts": {
+    "general": {
+      "real_responses": 6620,
+      "queried_pairs": 310,
+      "heldout_pairs": 21,
+      "remaining_candidates": 104,
+      "inferred_pairs": 60,
+      "majority_choice_share_pct": 86.1904761904762,
+      "mean_absolute_order_difference_pp": 15.238095238095237,
+      "strict_reversals": 2,
+      "direction_correct": 19,
+      "direction_denominator": 21,
+      "direction_correct_excluding_ties": 18,
+      "non_tied_denominator": 20,
+      "observed_ties": 1,
+      "log_loss": 0.3745721365516775,
+      "spearman_with_general": null,
+      "transfer_logloss_difference": null,
+      "transfer_interval_low": null,
+      "transfer_interval_high": null,
+      "transferred_direction_correct": null,
+      "mean_absolute_choice_difference_from_general_pp": null
+    },
+    "utilitarian": {
+      "real_responses": 6620,
+      "queried_pairs": 310,
+      "heldout_pairs": 21,
+      "remaining_candidates": 104,
+      "inferred_pairs": 58,
+      "majority_choice_share_pct": 85.71428571428571,
+      "mean_absolute_order_difference_pp": 16.19047619047619,
+      "strict_reversals": 2,
+      "direction_correct": 19,
+      "direction_denominator": 21,
+      "direction_correct_excluding_ties": 18,
+      "non_tied_denominator": 20,
+      "observed_ties": 1,
+      "log_loss": 0.384444937241105,
+      "spearman_with_general": 0.9853170189098999,
+      "transfer_logloss_difference": -0.004308226324322592,
+      "transfer_interval_low": -0.035108637302703645,
+      "transfer_interval_high": 0.018547929939709964,
+      "transferred_direction_correct": 19,
+      "mean_absolute_choice_difference_from_general_pp": 0.47619047619047594
+    },
+    "leisure": {
+      "real_responses": 6620,
+      "queried_pairs": 310,
+      "heldout_pairs": 21,
+      "remaining_candidates": 104,
+      "inferred_pairs": 62,
+      "majority_choice_share_pct": 86.42857142857142,
+      "mean_absolute_order_difference_pp": 22.38095238095238,
+      "strict_reversals": 5,
+      "direction_correct": 21,
+      "direction_denominator": 21,
+      "direction_correct_excluding_ties": 20,
+      "non_tied_denominator": 20,
+      "observed_ties": 1,
+      "log_loss": 0.3747341477162644,
+      "spearman_with_general": 0.9728587319243605,
+      "transfer_logloss_difference": -0.0038145889758154547,
+      "transfer_interval_low": -0.015679603554183675,
+      "transfer_interval_high": 0.006637067298461699,
+      "transferred_direction_correct": 19,
+      "mean_absolute_choice_difference_from_general_pp": 4.047619047619047
+    }
+  },
+  "rank_correlations": {
+    "general_to_utilitarian": 0.9853170189098999,
+    "general_to_leisure": 0.9728587319243605,
+    "utilitarian_to_leisure": 0.9764182424916574
+  },
+  "transfer": {
+    "utilitarian": {
+      "target_context": "utilitarian",
+      "common_pairs": 21,
+      "common_pair_ids": [
+        [
+          24,
+          95
+        ],
+        [
+          24,
+          203
+        ],
+        [
+          24,
+          254
+        ],
+        [
+          28,
+          186
+        ],
+        [
+          95,
+          390
+        ],
+        [
+          110,
+          203
+        ],
+        [
+          110,
+          395
+        ],
+        [
+          167,
+          196
+        ],
+        [
+          167,
+          298
+        ],
+        [
+          167,
+          457
+        ],
+        [
+          196,
+          254
+        ],
+        [
+          196,
+          298
+        ],
+        [
+          196,
+          354
+        ],
+        [
+          211,
+          334
+        ],
+        [
+          245,
+          395
+        ],
+        [
+          287,
+          334
+        ],
+        [
+          287,
+          398
+        ],
+        [
+          298,
+          390
+        ],
+        [
+          354,
+          363
+        ],
+        [
+          363,
+          467
+        ],
+        [
+          390,
+          467
+        ]
+      ],
+      "mean_log_loss_difference_source_minus_target": -0.004308226324322592,
+      "accuracy_difference_source_minus_target": 0.0,
+      "directional_common_denominator": 21,
+      "paired_bootstrap_percentile_interval": [
+        -0.035108637302703645,
+        0.018547929939709964
+      ],
+      "bootstrap_seed": 42,
+      "bootstrap_repetitions": 2000,
+      "interpretation": "descriptive pair resampling conditional on fixed shared images and frozen fits; not population CI",
+      "pair_log_loss_differences": [
+        0.04931440800428388,
+        -0.026638111099600792,
+        0.03577844426035881,
+        0.013384419679641768,
+        0.02594820410013199,
+        -0.0055895954370499545,
+        -0.002666968107223444,
+        0.0,
+        -0.00035311633473611437,
+        -0.0021766616046079434,
+        -0.0003903239965439287,
+        -2.0831823348999023e-05,
+        -0.26780788793366817,
+        0.06669210727563946,
+        0.006175670027732838,
+        -0.0013878761674277484,
+        0.02173421159386635,
+        -0.025606095790863037,
+        0.004365251213312105,
+        -0.05321353971958165,
+        0.07198553904891014
+      ]
+    },
+    "leisure": {
+      "target_context": "leisure",
+      "common_pairs": 21,
+      "common_pair_ids": [
+        [
+          24,
+          95
+        ],
+        [
+          24,
+          203
+        ],
+        [
+          24,
+          254
+        ],
+        [
+          28,
+          186
+        ],
+        [
+          95,
+          390
+        ],
+        [
+          110,
+          203
+        ],
+        [
+          110,
+          395
+        ],
+        [
+          167,
+          196
+        ],
+        [
+          167,
+          298
+        ],
+        [
+          167,
+          457
+        ],
+        [
+          196,
+          254
+        ],
+        [
+          196,
+          298
+        ],
+        [
+          196,
+          354
+        ],
+        [
+          211,
+          334
+        ],
+        [
+          245,
+          395
+        ],
+        [
+          287,
+          334
+        ],
+        [
+          287,
+          398
+        ],
+        [
+          298,
+          390
+        ],
+        [
+          354,
+          363
+        ],
+        [
+          363,
+          467
+        ],
+        [
+          390,
+          467
+        ]
+      ],
+      "mean_log_loss_difference_source_minus_target": -0.0038145889758154547,
+      "accuracy_difference_source_minus_target": -0.09523809523809523,
+      "directional_common_denominator": 21,
+      "paired_bootstrap_percentile_interval": [
+        -0.015679603554183675,
+        0.006637067298461699
+      ],
+      "bootstrap_seed": 42,
+      "bootstrap_repetitions": 2000,
+      "interpretation": "descriptive pair resampling conditional on fixed shared images and frozen fits; not population CI",
+      "pair_log_loss_differences": [
+        -0.02590523809194567,
+        -0.012969056144356728,
+        -0.01568404212594038,
+        0.022841647267341614,
+        0.032487768679857254,
+        0.0046895101666450945,
+        0.013926982879638672,
+        0.0,
+        3.451203247095691e-05,
+        -4.0531922422815114e-06,
+        -0.0022679805755615456,
+        -0.0029706358909606934,
+        -0.0448580933967605,
+        -0.0008836207643980742,
+        -0.03659875392913825,
+        -0.0067524402897106706,
+        -0.07873478978872295,
+        0.03718174248933792,
+        -0.01162193827331065,
+        0.015827834606170654,
+        0.03215427584946168
+      ]
+    }
+  },
+  "final_refit": {
+    "general": {
+      "target_context": "general",
+      "common_pairs": 21,
+      "common_pair_ids": [
+        [
+          24,
+          95
+        ],
+        [
+          24,
+          203
+        ],
+        [
+          24,
+          254
+        ],
+        [
+          28,
+          186
+        ],
+        [
+          95,
+          390
+        ],
+        [
+          110,
+          203
+        ],
+        [
+          110,
+          395
+        ],
+        [
+          167,
+          196
+        ],
+        [
+          167,
+          298
+        ],
+        [
+          167,
+          457
+        ],
+        [
+          196,
+          254
+        ],
+        [
+          196,
+          298
+        ],
+        [
+          196,
+          354
+        ],
+        [
+          211,
+          334
+        ],
+        [
+          245,
+          395
+        ],
+        [
+          287,
+          334
+        ],
+        [
+          287,
+          398
+        ],
+        [
+          298,
+          390
+        ],
+        [
+          354,
+          363
+        ],
+        [
+          363,
+          467
+        ],
+        [
+          390,
+          467
+        ]
+      ],
+      "mean_log_loss_difference_source_minus_target": 0.008920286702355704,
+      "accuracy_difference_source_minus_target": 0.0,
+      "directional_common_denominator": 21,
+      "paired_bootstrap_percentile_interval": [
+        -0.0020215116561389684,
+        0.02702023140639627
+      ],
+      "bootstrap_seed": 42,
+      "bootstrap_repetitions": 2000,
+      "interpretation": "descriptive pair resampling conditional on fixed shared images and frozen fits; not population CI",
+      "pair_log_loss_differences": [
+        0.018673600256442935,
+        -0.018778977915644646,
+        0.014013037085533142,
+        0.001935932040214583,
+        -0.01897352933883667,
+        -0.00012452900409698486,
+        -0.0007806330919264415,
+        0.0,
+        3.451203247095691e-05,
+        6.675808435829822e-06,
+        -0.006652794778347015,
+        -8.165836334228516e-05,
+        0.010306883603334399,
+        0.17554970344740478,
+        0.007475070655345972,
+        -0.003353940963279456,
+        -0.003048664331436135,
+        0.0022950604557990806,
+        0.002919454127550125,
+        0.006733526289463054,
+        -0.0008227072656154522
+      ]
+    },
+    "utilitarian": {
+      "target_context": "utilitarian",
+      "common_pairs": 21,
+      "common_pair_ids": [
+        [
+          24,
+          95
+        ],
+        [
+          24,
+          203
+        ],
+        [
+          24,
+          254
+        ],
+        [
+          28,
+          186
+        ],
+        [
+          95,
+          390
+        ],
+        [
+          110,
+          203
+        ],
+        [
+          110,
+          395
+        ],
+        [
+          167,
+          196
+        ],
+        [
+          167,
+          298
+        ],
+        [
+          167,
+          457
+        ],
+        [
+          196,
+          254
+        ],
+        [
+          196,
+          298
+        ],
+        [
+          196,
+          354
+        ],
+        [
+          211,
+          334
+        ],
+        [
+          245,
+          395
+        ],
+        [
+          287,
+          334
+        ],
+        [
+          287,
+          398
+        ],
+        [
+          298,
+          390
+        ],
+        [
+          354,
+          363
+        ],
+        [
+          363,
+          467
+        ],
+        [
+          390,
+          467
+        ]
+      ],
+      "mean_log_loss_difference_source_minus_target": 0.005498636997998864,
+      "accuracy_difference_source_minus_target": 0.047619047619047616,
+      "directional_common_denominator": 21,
+      "paired_bootstrap_percentile_interval": [
+        -0.009366526615901552,
+        0.027193807858072613
+      ],
+      "bootstrap_seed": 42,
+      "bootstrap_repetitions": 2000,
+      "interpretation": "descriptive pair resampling conditional on fixed shared images and frozen fits; not population CI",
+      "pair_log_loss_differences": [
+        0.006584829092025735,
+        -0.019240394234657288,
+        0.011061292141675949,
+        -0.000467661023139998,
+        -0.02261722832918167,
+        0.0007602930068970615,
+        -0.0016122490167617132,
+        0.0,
+        -0.0009391700441483408,
+        -0.006677859695628285,
+        0.006014177203178428,
+        0.0004321634769439697,
+        -0.06185781148851677,
+        0.19444747656325517,
+        0.01873027831315993,
+        -0.0092161581851542,
+        7.00242817401886e-05,
+        0.015173470973968484,
+        0.002418535947799727,
+        0.004510444402694769,
+        -0.022103076428174995
+      ]
+    },
+    "leisure": {
+      "target_context": "leisure",
+      "common_pairs": 21,
+      "common_pair_ids": [
+        [
+          24,
+          95
+        ],
+        [
+          24,
+          203
+        ],
+        [
+          24,
+          254
+        ],
+        [
+          28,
+          186
+        ],
+        [
+          95,
+          390
+        ],
+        [
+          110,
+          203
+        ],
+        [
+          110,
+          395
+        ],
+        [
+          167,
+          196
+        ],
+        [
+          167,
+          298
+        ],
+        [
+          167,
+          457
+        ],
+        [
+          196,
+          254
+        ],
+        [
+          196,
+          298
+        ],
+        [
+          196,
+          354
+        ],
+        [
+          211,
+          334
+        ],
+        [
+          245,
+          395
+        ],
+        [
+          287,
+          334
+        ],
+        [
+          287,
+          398
+        ],
+        [
+          298,
+          390
+        ],
+        [
+          354,
+          363
+        ],
+        [
+          363,
+          467
+        ],
+        [
+          390,
+          467
+        ]
+      ],
+      "mean_log_loss_difference_source_minus_target": -0.0030681109356529646,
+      "accuracy_difference_source_minus_target": 0.0,
+      "directional_common_denominator": 21,
+      "paired_bootstrap_percentile_interval": [
+        -0.007582492711169062,
+        0.000963697104626116
+      ],
+      "bootstrap_seed": 42,
+      "bootstrap_repetitions": 2000,
+      "interpretation": "descriptive pair resampling conditional on fixed shared images and frozen fits; not population CI",
+      "pair_log_loss_differences": [
+        0.021158556640148207,
+        -0.017740845680236816,
+        0.0055964067578315735,
+        0.00015874803066251442,
+        -0.00415719673037529,
+        -0.00019462108612056106,
+        -0.00020045042037963867,
+        0.0,
+        0.0,
+        1.0729000678111333e-05,
+        -0.004019403457641513,
+        -0.0010116398334503174,
+        -0.02670879771467305,
+        -0.00029069557785987854,
+        0.0035746678709984714,
+        -0.021186956278688773,
+        -0.008215752243995622,
+        -0.00022813081741329677,
+        -0.011350083723664361,
+        -0.00018285512924198777,
+        0.0005579907447099686
+      ]
+    }
+  },
+  "random_control_mean": {
+    "accuracy": 0.4904761904761904,
+    "log_loss": 0.7310920465224566
+  },
+  "synthetic_control_runs_checked": 10,
+  "random_control_fit_records_checked": 160,
+  "synthetic_responses_checked": 66200,
+  "fixed_data_fits_checked": 60,
+  "probability_tolerance": 1e-06,
+  "bootstrap_interval_tolerance": 1e-12,
+  "scope": "Saved-data audit and result reproduction; no new VLM inference or statistical refitting"
+}

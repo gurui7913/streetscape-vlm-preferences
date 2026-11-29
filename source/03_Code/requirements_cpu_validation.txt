@@ -1,0 +1,4 @@
+# Install inside your own CPU venv. Colab notebook uses its matched GPU torch.
+numpy>=1.26,<3
+Pillow>=11.3,<13
+torch>=2.6,<3

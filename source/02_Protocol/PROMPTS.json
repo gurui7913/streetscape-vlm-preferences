@@ -1,0 +1,32 @@
+{
+  "general": {
+    "prompt_version": "v4-walking-context-v19",
+    "walking_context": "general",
+    "reasoning_mode": "choice_only",
+    "purpose_sentence_position": "second_paragraph_start",
+    "sha256": "e682aa7502777e736bda60cdc36f8de66ee5a1f241769698c859143dcdce3618",
+    "intro_sha256": "203e0b2bb88f50270929ac40d5b398b7ca88d6e3370e2cc4a36105406b9d6225",
+    "fingerprint_payload": "prompt_version=v4-walking-context-v19\n---\nwalking_context=general\n---\nreasoning_mode=choice_only\n---\npurpose_sentence_position=second_paragraph_start\n---\nThe following two images show urban street environments.\n\nAssume that both options are equally convenient in terms of walking distance and travel time. Based only on what is visibly shown in the images, which street environment would you prefer to walk through as a pedestrian?\n---\nOption A:\n---\nOption B:\n---\nPlease respond with only \"A\" or \"B\".",
+    "full_user_text_preview": "The following two images show urban street environments.\n\nAssume that both options are equally convenient in terms of walking distance and travel time. Based only on what is visibly shown in the images, which street environment would you prefer to walk through as a pedestrian?\n\nOption A: [Image A]\nOption B: [Image B]\n\nPlease respond with only \"A\" or \"B\"."
+  },
+  "utilitarian": {
+    "prompt_version": "v4-walking-context-v19",
+    "walking_context": "utilitarian",
+    "reasoning_mode": "choice_only",
+    "purpose_sentence_position": "second_paragraph_start",
+    "sha256": "421c1089779d49380b13573e9e49c323d6214ae0a6a11e3737f84d5cb19dc55e",
+    "intro_sha256": "ff6d1199bb206667490d626836df3d6fd53b60baf6aaef999afbcf534e72008b",
+    "fingerprint_payload": "prompt_version=v4-walking-context-v19\n---\nwalking_context=utilitarian\n---\nreasoning_mode=choice_only\n---\npurpose_sentence_position=second_paragraph_start\n---\nThe following two images show urban street environments.\n\nImagine you are walking to a specific destination, such as commuting to work or running an errand. Assume that both options are equally convenient in terms of walking distance and travel time. Based only on what is visibly shown in the images, which street environment would you prefer to walk through as a pedestrian?\n---\nOption A:\n---\nOption B:\n---\nPlease respond with only \"A\" or \"B\".",
+    "full_user_text_preview": "The following two images show urban street environments.\n\nImagine you are walking to a specific destination, such as commuting to work or running an errand. Assume that both options are equally convenient in terms of walking distance and travel time. Based only on what is visibly shown in the images, which street environment would you prefer to walk through as a pedestrian?\n\nOption A: [Image A]\nOption B: [Image B]\n\nPlease respond with only \"A\" or \"B\"."
+  },
+  "leisure": {
+    "prompt_version": "v4-walking-context-v19",
+    "walking_context": "leisure",
+    "reasoning_mode": "choice_only",
+    "purpose_sentence_position": "second_paragraph_start",
+    "sha256": "631eb9226169fc094fc63e1cd84b8ae5f1a7098488a3f2a8511720240184d3be",
+    "intro_sha256": "bec02255e6466b280ffc6333285f944f212ee50ba1d6f943a24d4987cb55fba6",
+    "fingerprint_payload": "prompt_version=v4-walking-context-v19\n---\nwalking_context=leisure\n---\nreasoning_mode=choice_only\n---\npurpose_sentence_position=second_paragraph_start\n---\nThe following two images show urban street environments.\n\nImagine you are walking for leisure, with no particular destination in mind. Assume that both options are equally convenient in terms of walking distance and travel time. Based only on what is visibly shown in the images, which street environment would you prefer to walk through as a pedestrian?\n---\nOption A:\n---\nOption B:\n---\nPlease respond with only \"A\" or \"B\".",
+    "full_user_text_preview": "The following two images show urban street environments.\n\nImagine you are walking for leisure, with no particular destination in mind. Assume that both options are equally convenient in terms of walking distance and travel time. Based only on what is visibly shown in the images, which street environment would you prefer to walk through as a pedestrian?\n\nOption A: [Image A]\nOption B: [Image B]\n\nPlease respond with only \"A\" or \"B\"."
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "purpose": "Post-hoc CPU diagnostics; not a replacement of the completed VLM experiment",
+  "contexts": ["general", "utilitarian", "leisure"],
+  "baselines": {
+    "uninformative": "p(first canonical image)=0.5",
+    "training_constant": "Mean canonical-first-image selection proportion across the 310 observed training edges of the source context; test answers never determine the constant"
+  },
+  "fits": {
+    "seeds": [11, 29, 47, 71, 101],
+    "epochs": [1000, 2000],
+    "learning_rate": 0.01,
+    "graphs": ["observed", "fixed_final_augmented"],
+    "reuse": "Original locked fitter, saved graph edge order, fixed observed labels and saved pseudolabels; no new active selection, pseudolabel generation or VLM requests",
+    "outputs": "All 60 fits, all fitted utilities, loss trace, heldout metrics, rank changes and matched-seed budget comparisons; no best-run selection"
+  },
+  "scoring": "Original >=0.5 direction rule, probability clipping [1e-5,1-1e-5], soft-label mean log loss; ties additionally excluded in a diagnostic accuracy",
+  "interpretation": "Seed and optimization-budget sensitivity conditional on fixed saved training graphs; not full active-learning robustness, population uncertainty or an isolated causal pseudolabel effect",
+  "compute": "CPU only, existing research virtual environment; environment differs from original Colab and will be recorded",
+  "timing": "Rules fixed before executing these new diagnostics, after inspecting original research outcomes; not preregistration",
+  "preserve": "Existing raw records, source algorithms, original fit artifacts and manuscript remain unchanged"
+}

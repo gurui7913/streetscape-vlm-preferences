@@ -1,0 +1,16 @@
+﻿source,target,method,constant_probability,accuracy,log_loss,accuracy_excluding_observed_ties,observed_ties,test_pairs
+general,general,uninformative,0.5,0.42857142857142855,0.6931471805599453,0.4,1,21
+general,general,training_constant,0.4928225806451613,0.5714285714285714,0.691062667614979,0.6,1,21
+general,general,saved_original_final,,0.9047619047619048,0.3745721399800747,0.9,1,21
+utilitarian,utilitarian,uninformative,0.5,0.42857142857142855,0.6931471805599453,0.4,1,21
+utilitarian,utilitarian,training_constant,0.5031451612903226,0.42857142857142855,0.6941255030187328,0.4,1,21
+utilitarian,utilitarian,saved_original_final,,0.9047619047619048,0.3844449386519989,0.9,1,21
+leisure,leisure,uninformative,0.5,0.42857142857142855,0.6931471805599453,0.4,1,21
+leisure,leisure,training_constant,0.4875,0.5714285714285714,0.6895303880688954,0.6,1,21
+leisure,leisure,saved_original_final,,1.0,0.37473413968204833,1.0,1,21
+general,utilitarian,uninformative,0.5,0.42857142857142855,0.6931471805599453,0.4,1,21
+general,utilitarian,training_constant,0.4928225806451613,0.5714285714285714,0.6910626676149788,0.6,1,21
+general,utilitarian,saved_original_final,,0.9047619047619048,0.38013671412260813,0.9,1,21
+general,leisure,uninformative,0.5,0.42857142857142855,0.6931471805599453,0.4,1,21
+general,leisure,training_constant,0.4928225806451613,0.5714285714285714,0.6909943065443871,0.6,1,21
+general,leisure,saved_original_final,,0.9047619047619048,0.3709195609566267,0.9,1,21

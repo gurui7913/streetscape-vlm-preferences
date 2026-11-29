@@ -1,0 +1,11 @@
+﻿fit,comparison,source_context,target_context,accuracy,log_loss,test_pairs
+observed,general_to_general,general,general,0.9047619047619048,0.36565184984932175,21
+observed,utilitarian_to_utilitarian,utilitarian,utilitarian,0.8571428571428571,0.3789463002431062,21
+observed,leisure_to_leisure,leisure,leisure,1.0,0.3778022586519174,21
+observed,general_to_utilitarian,general,utilitarian,0.9047619047619048,0.37140312753306803,21
+observed,general_to_leisure,general,leisure,0.9047619047619048,0.3669953197977521,21
+final,general_to_general,general,general,0.9047619047619048,0.3745721365516775,21
+final,utilitarian_to_utilitarian,utilitarian,utilitarian,0.9047619047619048,0.384444937241105,21
+final,leisure_to_leisure,leisure,leisure,1.0,0.37473414771626445,21
+final,general_to_utilitarian,general,utilitarian,0.9047619047619048,0.38013671091678247,21
+final,general_to_leisure,general,leisure,0.9047619047619048,0.370919558740449,21

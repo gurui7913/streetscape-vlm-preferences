@@ -1,0 +1,10 @@
+{
+  "replicates": 10,
+  "fits": 160,
+  "synthetic_responses": 66200,
+  "all_runs_retained": true,
+  "real_model_calls": 0,
+  "gpu_used": false,
+  "original_inputs_unchanged": true,
+  "seconds": 102.1977481842041
+}

@@ -1,0 +1,4 @@
+context,real_responses,queried_pairs,heldout_pairs,remaining_candidates,inferred_pairs,majority_choice_share_pct,mean_absolute_order_difference_pp,strict_reversals,direction_correct,direction_denominator,direction_correct_excluding_ties,non_tied_denominator,observed_ties,log_loss,spearman_with_general,transfer_logloss_difference,transfer_interval_low,transfer_interval_high,transferred_direction_correct,mean_absolute_choice_difference_from_general_pp
+general,6620,310,21,104,60,86.1904761904762,15.238095238095237,2,19,21,18,20,1,0.3745721365516775,,,,,,
+utilitarian,6620,310,21,104,58,85.71428571428571,16.19047619047619,2,19,21,18,20,1,0.384444937241105,0.9853170189098999,-0.004308226324322592,-0.035108637302703645,0.018547929939709964,19,0.47619047619047594
+leisure,6620,310,21,104,62,86.42857142857142,22.38095238095238,5,21,21,20,20,1,0.3747341477162644,0.9728587319243605,-0.0038145889758154547,-0.015679603554183675,0.006637067298461699,19,4.047619047619047

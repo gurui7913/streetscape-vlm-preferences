@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+outputs/
+workspaces/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+service_account*.json
+# Exclude contact sheets and model/cache directories.
+# The 30 owner-requested input images are included; see DATA_USE.md.
+**/CONTACT_SHEET_*
+/models/
+.cache/
+*.safetensors
+*.pt
+*.pth
+.DS_Store
+Thumbs.db

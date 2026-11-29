@@ -1,0 +1,2350 @@
+{
+  "version": "research-pilot-30-al-v1",
+  "status": "candidate_pending_manual_review",
+  "images": [
+    {
+      "option": {
+        "point_id": "pilot_sf_mission_i100_000443",
+        "description": "",
+        "image_path_relative": "data/images_forward_only/BvJFMnw4zFj-X7HW98PT1w_forward.jpg",
+        "highway": "primary",
+        "street_name": "Cesar Chavez Street",
+        "id": 334
+      },
+      "latitude": 37.7481774,
+      "longitude": -122.4198115,
+      "sha256": "5a53ed906dfd3388cdc7b13e0f2d493f358b5e9309306f5d8929df6ea2b02ba7"
+    },
+    {
+      "option": {
+        "point_id": "pilot_sf_mission_i100_000520",
+        "description": "",
+        "image_path_relative": "data/images_forward_only/GIWQZFFP7jVEdTjrocevjQ_forward.jpg",
+        "highway": "residential",
+        "street_name": "Utah Street",
+        "id": 387
+      },
+      "latitude": 37.7644866,
+      "longitude": -122.4064373,
+      "sha256": "3b77ecd313a5aa15fcee7793aff534904f645107d70aa71e72ca028e748c106e"
+    },
+    {
+      "option": {
+        "point_id": "pilot_sf_mission_i100_000609",
+        "description": "",
+        "image_path_relative": "data/images_forward_only/VFkU5XCJ4JL44x6-twrY9g_forward.jpg",
+        "highway": "tertiary",
+        "street_name": "17th Street",
+        "id": 461
+      },
+      "latitude": 37.7630344,
+      "longitude": -122.4260843,
+      "sha256": "cf9da6ceb596c54c2778a4052a1da198bf421dff999fa3e5dac68fe5b2687563"
+    },
+    {
+      "option": {
+        "point_id": "pilot_sf_mission_i100_000156",
+        "description": "",
+        "image_path_relative": "data/images_forward_only/01RIz-VaBGqpdgGfDnt1EQ_forward.jpg",
+        "highway": "residential",
+        "street_name": "25th Street",
+        "id": 113
+      },
+      "latitude": 37.7517882,
+      "longitude": -122.4053474,
+      "sha256": "667848fd9d5f29658e1e5b0ccc008a3f83dca2042caf1efa520cb58f672b62e2"
+    },
+    {
+      "option": {
+        "point_id": "pilot_sf_mission_i100_000534",
+        "description": "",
+        "image_path_relative": "data/images_forward_only/FdGS6fr2XkdKS-HNjlnRDw_forward.jpg",
+        "highway": "residential",
+        "street_name": "Shotwell Street",
+        "id": 398
+      },
+      "latitude": 37.7579431,
+      "longitude": -122.4157154,
+      "sha256": "8735f90b92f26f3ab2ebf98dcf91b993248c2f844c3f784a55b582679f0c5ff3"
+    },
+    {
+      "option": {
+        "point_id": "pilot_sf_mission_i100_000241",
+        "description": "",
+        "image_path_relative": "data/images_forward_only/rIgBTizEcCoNVZz3V9n4NQ_forward.jpg",
+        "highway": "secondary",
+        "street_name": "Dolores Street",
+        "id": 174
+      },
+      "latitude": 37.7550273,
+      "longitude": -122.4255501,
+      "sha256": "0280de8c7b94549ac74b4ab3f2f1e45dcab6917f059e77f3fc3fd4a5205d4924"
+    },
+    {
+      "option": {
+        "point_id": "pilot_sf_mission_i100_000056",
+        "description": "",
+        "image_path_relative": "data/images_forward_only/tLsIy3KU8thz-YVyOOhRVg_forward.jpg",
+        "highway": "unclassified",
+        "street_name": "Lucky Street",
+        "id": 42
+      },
+      "latitude": 37.7518403,
+      "longitude": -122.4134587,
+      "sha256": "efce2dbaec8c802d73bc0ff18465d42c1e0c1a0f0fc35f7ebdb76e9be50caa2f"
+    },
+    {
+      "option": {
+        "point_id": "pilot_sf_mission_i100_000032",
+        "description": "",
+        "image_path_relative": "data/images_forward_only/Uzd_svQMtz3H4eUY5JFcGA_forward.jpg",
+        "highway": "secondary",
+        "street_name": "Potrero Avenue",
+        "id": 24
+      },
+      "latitude": 37.7583491,
+      "longitude": -122.406921,
+      "sha256": "ecf247ae55d12d819f2543529a1e58552dc553a9f2053a5a3c4e05c59db3d889"
+    },
+    {
+      "option": {
+        "point_id": "pilot_sf_mission_i100_000255",
+        "description": "",
+        "image_path_relative": "data/images_forward_only/VABHvCIBaTHMQC6rCu13MQ_forward.jpg",
+        "highway": "residential",
+        "street_name": "Capp Street",
+        "id": 186
+      },
+      "latitude": 37.7635774,
+      "longitude": -122.418565,
+      "sha256": "3aaeaac5f8ae02ef397e9f971cc8645d92ac23c1f9e2d901b530ca1f9d250b26"
+    },
+    {
+      "option": {
+        "point_id": "pilot_sf_mission_i100_000617",
+        "description": "",
+        "image_path_relative": "data/images_forward_only/EouB4m6jbb4mb_eZZjakcQ_forward.jpg",
+        "highway": "residential",
+        "street_name": "26th Street",
+        "id": 467
+      },
+      "latitude": 37.7485057,
+      "longitude": -122.4269574,
+      "sha256": "64f7fdddfd5c253bb027b5ed9a86c5daf0c8c6220ce64e2b033fc6b0894bcd4b"
+    },
+    {
+      "option": {
+        "point_id": "pilot_sf_mission_i100_000401",
+        "description": "",
+        "image_path_relative": "data/images_forward_only/UYlXrnJmbrdusz8LgSa2EA_forward.jpg",
+        "highway": "residential",
+        "street_name": "Florida Street",
+        "id": 298
+      },
+      "latitude": 37.7476363,
+      "longitude": -122.4095878,
+      "sha256": "c244e41edbc35d77feeb595f822b37c5130e30c97340c9726b47f9df468af22b"
+    },
+    {
+      "option": {
+        "point_id": "pilot_sf_mission_i100_000062",
+        "description": "",
+        "image_path_relative": "data/images_forward_only/DdvmaRivgg1Fz-OFs4UYcw_forward.jpg",
+        "highway": "residential",
+        "street_name": "Alabama Street",
+        "id": 47
+      },
+      "latitude": 37.7622884,
+      "longitude": -122.4121362,
+      "sha256": "b7feb7e305539950aeb8cb99a740a391f13205e326ac9bf89775155851acd1f7"
+    },
+    {
+      "option": {
+        "point_id": "pilot_sf_mission_i100_000098",
+        "description": "",
+        "image_path_relative": "data/images_forward_only/4K5h7HEnFPH8Bh4oKvRQpQ_forward.jpg",
+        "highway": "residential",
+        "street_name": "Bartlett Street",
+        "id": 73
+      },
+      "latitude": 37.7532702,
+      "longitude": -122.4196601,
+      "sha256": "6384521b6d05deb1b572f295914b3c0d072d08062e873d4436576d242827c29b"
+    },
+    {
+      "option": {
+        "point_id": "pilot_sf_mission_i100_000388",
+        "description": "",
+        "image_path_relative": "data/images_forward_only/XOu4yEDo9oVD95Exg1u9qA_forward.jpg",
+        "highway": "tertiary",
+        "street_name": "Valencia Street",
+        "id": 287
+      },
+      "latitude": 37.7593793,
+      "longitude": -122.4213699,
+      "sha256": "b92348067ab2353fb3e3da45a86eca4b9dda6e1cb4eff4f4c13a36ddd73369d3"
+    },
+    {
+      "option": {
+        "point_id": "pilot_sf_mission_i100_000523",
+        "description": "",
+        "image_path_relative": "data/images_forward_only/1cXaTrSUgsT5FlgX5TWl5g_forward.jpg",
+        "highway": "residential",
+        "street_name": "Shotwell Street",
+        "id": 390
+      },
+      "latitude": 37.7477705,
+      "longitude": -122.4148968,
+      "sha256": "d677647baae679d860585a1b98bbd85980a9c6c643213047744e6a5fa3d98bb0"
+    },
+    {
+      "option": {
+        "point_id": "pilot_sf_mission_i100_000270",
+        "description": "",
+        "image_path_relative": "data/images_forward_only/N6gkpCa6pkzg4M3xYlrr0w_forward.jpg",
+        "highway": "residential",
+        "street_name": "Florida Street",
+        "id": 196
+      },
+      "latitude": 37.755583,
+      "longitude": -122.4103583,
+      "sha256": "8aa3139ac4eb83c50fa961e38ed15a34da230eefb098992565ff93a10020868d"
+    },
+    {
+      "option": {
+        "point_id": "pilot_sf_mission_i100_000291",
+        "description": "",
+        "image_path_relative": "data/images_forward_only/sHuSj2Euf7FLo554r9G4lg_forward.jpg",
+        "highway": "secondary",
+        "street_name": "Dolores Street",
+        "id": 211
+      },
+      "latitude": 37.7586231,
+      "longitude": -122.4257465,
+      "sha256": "c75f746026325827b3612851c975569f27f874e05201078c86b027ad589c85da"
+    },
+    {
+      "option": {
+        "point_id": "pilot_sf_mission_i100_000283",
+        "description": "",
+        "image_path_relative": "data/images_forward_only/0R3dlACMgUXoypgraXNlWw_forward.jpg",
+        "highway": "secondary",
+        "street_name": "Guerrero Street",
+        "id": 203
+      },
+      "latitude": 37.7507813,
+      "longitude": -122.4227167,
+      "sha256": "b01425899825ce4c7e5345a83d2d2b784bcbda16a7152f582f2e5136dfdbdec7"
+    },
+    {
+      "option": {
+        "point_id": "pilot_sf_mission_i100_000531",
+        "description": "",
+        "image_path_relative": "data/images_forward_only/5qa5A9HBa4v7y0gMTmA6KA_forward.jpg",
+        "highway": "residential",
+        "street_name": "20th Street",
+        "id": 395
+      },
+      "latitude": 37.7591149,
+      "longitude": -122.4112649,
+      "sha256": "4a6081cc61b70b23b3452337e3cf25732d35f6392a67c2e87d2de132f3f0e173"
+    },
+    {
+      "option": {
+        "point_id": "pilot_sf_mission_i100_000344",
+        "description": "",
+        "image_path_relative": "data/images_forward_only/uaQjO7vDBl8StoSROqy38A_forward.jpg",
+        "highway": "residential",
+        "street_name": "25th Street",
+        "id": 254
+      },
+      "latitude": 37.7511838,
+      "longitude": -122.4094381,
+      "sha256": "6fa61f85e57d4daaa7f716be4ab5a50b8024918a1a9442430a6ec1890b57512d"
+    },
+    {
+      "option": {
+        "point_id": "pilot_sf_mission_i100_000334",
+        "description": "",
+        "image_path_relative": "data/images_forward_only/cfzEuoFR3xvbdHtiOGwy-g_forward.jpg",
+        "highway": "residential",
+        "street_name": "25th Street",
+        "id": 245
+      },
+      "latitude": 37.7507097,
+      "longitude": -122.4172631,
+      "sha256": "d46a7f0c60172258cb583ff85e85cabea5a1fde156be8c1320b486202e7e6264"
+    },
+    {
+      "option": {
+        "point_id": "pilot_sf_mission_i100_000553",
+        "description": "",
+        "image_path_relative": "data/images_forward_only/4EFJ2Ck-5iGsliR3XfpGlw_forward.jpg",
+        "highway": "residential",
+        "street_name": "Shotwell Street",
+        "id": 414
+      },
+      "latitude": 37.7611398,
+      "longitude": -122.4160186,
+      "sha256": "0d5fc7892882684d342eefa9f39b9f01d0f08c387af687c2f815eeaea82de541"
+    },
+    {
+      "option": {
+        "point_id": "pilot_sf_mission_i100_000478",
+        "description": "",
+        "image_path_relative": "data/images_forward_only/8MjpxHXU0T8Bl-EAgDkScQ_forward.jpg",
+        "highway": "living_street",
+        "street_name": "Bartlett Street",
+        "id": 354
+      },
+      "latitude": 37.7563889,
+      "longitude": -122.4199663,
+      "sha256": "c212f84785dccf8b955bc1346b814423f44e5655a3e2339f78186edb11d3effe"
+    },
+    {
+      "option": {
+        "point_id": "pilot_sf_mission_i100_000613",
+        "description": "",
+        "image_path_relative": "data/images_forward_only/LzV3Ewd8Mrje0SaFlAfVAg_forward.jpg",
+        "highway": "residential",
+        "street_name": "Shotwell Street",
+        "id": 464
+      },
+      "latitude": 37.7545473,
+      "longitude": -122.4153931,
+      "sha256": "3b92e3c4b2f9a4d17035eff7642c85900a04ffef264eca22353b1d810e8d3b47"
+    },
+    {
+      "option": {
+        "point_id": "pilot_sf_mission_i100_000039",
+        "description": "",
+        "image_path_relative": "data/images_forward_only/T0aEIchAwfCp12tet9hxqw_forward.jpg",
+        "highway": "residential",
+        "street_name": "Bird Street",
+        "id": 28
+      },
+      "latitude": 37.7622711,
+      "longitude": -122.4224153,
+      "sha256": "9d6e88bbc93281e63f43025ed68a31520d7ed6843a413bc45cecf5c1aebacf98"
+    },
+    {
+      "option": {
+        "point_id": "pilot_sf_mission_i100_000491",
+        "description": "",
+        "image_path_relative": "data/images_forward_only/DIwwD4CUvQmmWtMkZnAI4Q_forward.jpg",
+        "highway": "residential",
+        "street_name": "18th Street",
+        "id": 363
+      },
+      "latitude": 37.7618726,
+      "longitude": -122.4083987,
+      "sha256": "b872cc8d76e80055c7397c19ae9405b35d422f53c35d96073b536b4717a49702"
+    },
+    {
+      "option": {
+        "point_id": "pilot_sf_mission_i100_000129",
+        "description": "",
+        "image_path_relative": "data/images_forward_only/fOwQcmLobC4azxGRu3OBgg_forward.jpg",
+        "highway": "residential",
+        "street_name": "23rd Street",
+        "id": 95
+      },
+      "latitude": 37.7545728,
+      "longitude": -122.406564,
+      "sha256": "633de87bb37fd2bc147b28ef5ebf02de3b89a9fd8b6f313f268d8ef59ba53c8e"
+    },
+    {
+      "option": {
+        "point_id": "pilot_sf_mission_i100_000234",
+        "description": "",
+        "image_path_relative": "data/images_forward_only/bcoOholLqNRo06ysIU9Mvw_forward.jpg",
+        "highway": "primary",
+        "street_name": "Cesar Chavez Street",
+        "id": 167
+      },
+      "latitude": 37.7489461,
+      "longitude": -122.4058123,
+      "sha256": "3fa481a5ddf3329c89e06ed73bca1896b5e7fb6b927b8eec3292f01bbf9bb76d"
+    },
+    {
+      "option": {
+        "point_id": "pilot_sf_mission_i100_000603",
+        "description": "",
+        "image_path_relative": "data/images_forward_only/uShjCNHz5IoirfIi7iFePQ_forward.jpg",
+        "highway": "tertiary",
+        "street_name": "Valencia Street",
+        "id": 457
+      },
+      "latitude": 37.7648324,
+      "longitude": -122.4218977,
+      "sha256": "4958053b79b67423049f90ffd3a3119b033a55b1c5104036f288f00a14c84aae"
+    },
+    {
+      "option": {
+        "point_id": "pilot_sf_mission_i100_000152",
+        "description": "",
+        "image_path_relative": "data/images_forward_only/EY1-cjqPX0iNpbZgX9Hmhg_forward.jpg",
+        "highway": "tertiary",
+        "street_name": "Cesar Chavez Street",
+        "id": 110
+      },
+      "latitude": 37.7479426,
+      "longitude": -122.4230522,
+      "sha256": "b58f5a1fb3909d56f16decea8ff1c517caa99aa7f1eb8c8421302daf4845ecb4"
+    }
+  ],
+  "selection": {
+    "rule": "seeded_start_then_farthest_minimum_projected_distance",
+    "seed": 1729,
+    "pool_sha256": "c06f85f4ba2c37511b2441a68e062c1832e214592525bebc636f979914a62640",
+    "pool_count": 474,
+    "not_statistically_representative": true
+  },
+  "n": 30,
+  "K": 10,
+  "contexts": [
+    "general",
+    "utilitarian",
+    "leisure"
+  ],
+  "split": {
+    "version": "active-learning-shared-holdout-v1",
+    "nodes": [
+      24,
+      28,
+      42,
+      47,
+      73,
+      95,
+      110,
+      113,
+      167,
+      174,
+      186,
+      196,
+      203,
+      211,
+      245,
+      254,
+      287,
+      298,
+      334,
+      354,
+      363,
+      387,
+      390,
+      395,
+      398,
+      414,
+      457,
+      461,
+      464,
+      467
+    ],
+    "train": [
+      [
+        24,
+        28
+      ],
+      [
+        24,
+        42
+      ],
+      [
+        24,
+        47
+      ],
+      [
+        24,
+        95
+      ],
+      [
+        24,
+        110
+      ],
+      [
+        24,
+        113
+      ],
+      [
+        24,
+        167
+      ],
+      [
+        24,
+        174
+      ],
+      [
+        24,
+        186
+      ],
+      [
+        24,
+        196
+      ],
+      [
+        24,
+        203
+      ],
+      [
+        24,
+        245
+      ],
+      [
+        24,
+        254
+      ],
+      [
+        24,
+        298
+      ],
+      [
+        24,
+        363
+      ],
+      [
+        24,
+        387
+      ],
+      [
+        24,
+        390
+      ],
+      [
+        24,
+        395
+      ],
+      [
+        24,
+        398
+      ],
+      [
+        24,
+        457
+      ],
+      [
+        24,
+        461
+      ],
+      [
+        24,
+        464
+      ],
+      [
+        24,
+        467
+      ],
+      [
+        28,
+        42
+      ],
+      [
+        28,
+        47
+      ],
+      [
+        28,
+        73
+      ],
+      [
+        28,
+        95
+      ],
+      [
+        28,
+        110
+      ],
+      [
+        28,
+        113
+      ],
+      [
+        28,
+        167
+      ],
+      [
+        28,
+        174
+      ],
+      [
+        28,
+        186
+      ],
+      [
+        28,
+        196
+      ],
+      [
+        28,
+        203
+      ],
+      [
+        28,
+        211
+      ],
+      [
+        28,
+        245
+      ],
+      [
+        28,
+        254
+      ],
+      [
+        28,
+        287
+      ],
+      [
+        28,
+        334
+      ],
+      [
+        28,
+        354
+      ],
+      [
+        28,
+        363
+      ],
+      [
+        28,
+        390
+      ],
+      [
+        28,
+        395
+      ],
+      [
+        28,
+        414
+      ],
+      [
+        28,
+        461
+      ],
+      [
+        28,
+        464
+      ],
+      [
+        42,
+        47
+      ],
+      [
+        42,
+        73
+      ],
+      [
+        42,
+        95
+      ],
+      [
+        42,
+        110
+      ],
+      [
+        42,
+        113
+      ],
+      [
+        42,
+        174
+      ],
+      [
+        42,
+        186
+      ],
+      [
+        42,
+        196
+      ],
+      [
+        42,
+        203
+      ],
+      [
+        42,
+        211
+      ],
+      [
+        42,
+        254
+      ],
+      [
+        42,
+        287
+      ],
+      [
+        42,
+        298
+      ],
+      [
+        42,
+        334
+      ],
+      [
+        42,
+        354
+      ],
+      [
+        42,
+        363
+      ],
+      [
+        42,
+        387
+      ],
+      [
+        42,
+        395
+      ],
+      [
+        42,
+        398
+      ],
+      [
+        42,
+        414
+      ],
+      [
+        42,
+        457
+      ],
+      [
+        42,
+        461
+      ],
+      [
+        42,
+        464
+      ],
+      [
+        42,
+        467
+      ],
+      [
+        47,
+        73
+      ],
+      [
+        47,
+        110
+      ],
+      [
+        47,
+        167
+      ],
+      [
+        47,
+        174
+      ],
+      [
+        47,
+        186
+      ],
+      [
+        47,
+        196
+      ],
+      [
+        47,
+        203
+      ],
+      [
+        47,
+        211
+      ],
+      [
+        47,
+        245
+      ],
+      [
+        47,
+        254
+      ],
+      [
+        47,
+        287
+      ],
+      [
+        47,
+        298
+      ],
+      [
+        47,
+        334
+      ],
+      [
+        47,
+        354
+      ],
+      [
+        47,
+        363
+      ],
+      [
+        47,
+        387
+      ],
+      [
+        47,
+        390
+      ],
+      [
+        47,
+        395
+      ],
+      [
+        47,
+        398
+      ],
+      [
+        47,
+        414
+      ],
+      [
+        47,
+        457
+      ],
+      [
+        47,
+        461
+      ],
+      [
+        47,
+        467
+      ],
+      [
+        73,
+        95
+      ],
+      [
+        73,
+        110
+      ],
+      [
+        73,
+        113
+      ],
+      [
+        73,
+        167
+      ],
+      [
+        73,
+        174
+      ],
+      [
+        73,
+        186
+      ],
+      [
+        73,
+        196
+      ],
+      [
+        73,
+        254
+      ],
+      [
+        73,
+        298
+      ],
+      [
+        73,
+        334
+      ],
+      [
+        73,
+        354
+      ],
+      [
+        73,
+        363
+      ],
+      [
+        73,
+        387
+      ],
+      [
+        73,
+        395
+      ],
+      [
+        73,
+        398
+      ],
+      [
+        73,
+        414
+      ],
+      [
+        73,
+        457
+      ],
+      [
+        73,
+        461
+      ],
+      [
+        73,
+        467
+      ],
+      [
+        95,
+        110
+      ],
+      [
+        95,
+        113
+      ],
+      [
+        95,
+        167
+      ],
+      [
+        95,
+        174
+      ],
+      [
+        95,
+        186
+      ],
+      [
+        95,
+        196
+      ],
+      [
+        95,
+        203
+      ],
+      [
+        95,
+        211
+      ],
+      [
+        95,
+        245
+      ],
+      [
+        95,
+        287
+      ],
+      [
+        95,
+        298
+      ],
+      [
+        95,
+        334
+      ],
+      [
+        95,
+        354
+      ],
+      [
+        95,
+        363
+      ],
+      [
+        95,
+        390
+      ],
+      [
+        95,
+        398
+      ],
+      [
+        95,
+        414
+      ],
+      [
+        95,
+        457
+      ],
+      [
+        95,
+        461
+      ],
+      [
+        95,
+        464
+      ],
+      [
+        95,
+        467
+      ],
+      [
+        110,
+        113
+      ],
+      [
+        110,
+        174
+      ],
+      [
+        110,
+        186
+      ],
+      [
+        110,
+        196
+      ],
+      [
+        110,
+        203
+      ],
+      [
+        110,
+        211
+      ],
+      [
+        110,
+        245
+      ],
+      [
+        110,
+        254
+      ],
+      [
+        110,
+        287
+      ],
+      [
+        110,
+        298
+      ],
+      [
+        110,
+        334
+      ],
+      [
+        110,
+        354
+      ],
+      [
+        110,
+        363
+      ],
+      [
+        110,
+        387
+      ],
+      [
+        110,
+        390
+      ],
+      [
+        110,
+        395
+      ],
+      [
+        110,
+        398
+      ],
+      [
+        110,
+        414
+      ],
+      [
+        110,
+        457
+      ],
+      [
+        110,
+        461
+      ],
+      [
+        110,
+        464
+      ],
+      [
+        110,
+        467
+      ],
+      [
+        113,
+        167
+      ],
+      [
+        113,
+        174
+      ],
+      [
+        113,
+        196
+      ],
+      [
+        113,
+        203
+      ],
+      [
+        113,
+        245
+      ],
+      [
+        113,
+        287
+      ],
+      [
+        113,
+        298
+      ],
+      [
+        113,
+        334
+      ],
+      [
+        113,
+        354
+      ],
+      [
+        113,
+        363
+      ],
+      [
+        113,
+        387
+      ],
+      [
+        113,
+        395
+      ],
+      [
+        113,
+        414
+      ],
+      [
+        113,
+        457
+      ],
+      [
+        113,
+        461
+      ],
+      [
+        113,
+        464
+      ],
+      [
+        113,
+        467
+      ],
+      [
+        167,
+        174
+      ],
+      [
+        167,
+        186
+      ],
+      [
+        167,
+        196
+      ],
+      [
+        167,
+        245
+      ],
+      [
+        167,
+        254
+      ],
+      [
+        167,
+        287
+      ],
+      [
+        167,
+        298
+      ],
+      [
+        167,
+        334
+      ],
+      [
+        167,
+        354
+      ],
+      [
+        167,
+        363
+      ],
+      [
+        167,
+        387
+      ],
+      [
+        167,
+        390
+      ],
+      [
+        167,
+        395
+      ],
+      [
+        167,
+        398
+      ],
+      [
+        167,
+        414
+      ],
+      [
+        167,
+        457
+      ],
+      [
+        167,
+        461
+      ],
+      [
+        167,
+        464
+      ],
+      [
+        167,
+        467
+      ],
+      [
+        174,
+        186
+      ],
+      [
+        174,
+        196
+      ],
+      [
+        174,
+        203
+      ],
+      [
+        174,
+        211
+      ],
+      [
+        174,
+        245
+      ],
+      [
+        174,
+        287
+      ],
+      [
+        174,
+        334
+      ],
+      [
+        174,
+        354
+      ],
+      [
+        174,
+        363
+      ],
+      [
+        174,
+        387
+      ],
+      [
+        174,
+        390
+      ],
+      [
+        174,
+        395
+      ],
+      [
+        174,
+        398
+      ],
+      [
+        174,
+        414
+      ],
+      [
+        174,
+        457
+      ],
+      [
+        174,
+        461
+      ],
+      [
+        174,
+        464
+      ],
+      [
+        174,
+        467
+      ],
+      [
+        186,
+        196
+      ],
+      [
+        186,
+        211
+      ],
+      [
+        186,
+        245
+      ],
+      [
+        186,
+        254
+      ],
+      [
+        186,
+        287
+      ],
+      [
+        186,
+        298
+      ],
+      [
+        186,
+        354
+      ],
+      [
+        186,
+        363
+      ],
+      [
+        186,
+        387
+      ],
+      [
+        186,
+        390
+      ],
+      [
+        186,
+        395
+      ],
+      [
+        186,
+        398
+      ],
+      [
+        186,
+        414
+      ],
+      [
+        186,
+        457
+      ],
+      [
+        186,
+        461
+      ],
+      [
+        186,
+        464
+      ],
+      [
+        186,
+        467
+      ],
+      [
+        196,
+        203
+      ],
+      [
+        196,
+        211
+      ],
+      [
+        196,
+        245
+      ],
+      [
+        196,
+        254
+      ],
+      [
+        196,
+        287
+      ],
+      [
+        196,
+        298
+      ],
+      [
+        196,
+        334
+      ],
+      [
+        196,
+        354
+      ],
+      [
+        196,
+        363
+      ],
+      [
+        196,
+        387
+      ],
+      [
+        196,
+        390
+      ],
+      [
+        196,
+        395
+      ],
+      [
+        196,
+        398
+      ],
+      [
+        196,
+        457
+      ],
+      [
+        196,
+        461
+      ],
+      [
+        196,
+        464
+      ],
+      [
+        196,
+        467
+      ],
+      [
+        203,
+        211
+      ],
+      [
+        203,
+        245
+      ],
+      [
+        203,
+        254
+      ],
+      [
+        203,
+        287
+      ],
+      [
+        203,
+        298
+      ],
+      [
+        203,
+        334
+      ],
+      [
+        203,
+        354
+      ],
+      [
+        203,
+        363
+      ],
+      [
+        203,
+        387
+      ],
+      [
+        203,
+        390
+      ],
+      [
+        203,
+        395
+      ],
+      [
+        203,
+        398
+      ],
+      [
+        203,
+        414
+      ],
+      [
+        203,
+        461
+      ],
+      [
+        203,
+        464
+      ],
+      [
+        203,
+        467
+      ],
+      [
+        211,
+        245
+      ],
+      [
+        211,
+        287
+      ],
+      [
+        211,
+        298
+      ],
+      [
+        211,
+        354
+      ],
+      [
+        211,
+        363
+      ],
+      [
+        211,
+        387
+      ],
+      [
+        211,
+        390
+      ],
+      [
+        211,
+        395
+      ],
+      [
+        211,
+        398
+      ],
+      [
+        211,
+        457
+      ],
+      [
+        211,
+        461
+      ],
+      [
+        211,
+        464
+      ],
+      [
+        211,
+        467
+      ],
+      [
+        245,
+        254
+      ],
+      [
+        245,
+        287
+      ],
+      [
+        245,
+        298
+      ],
+      [
+        245,
+        334
+      ],
+      [
+        245,
+        354
+      ],
+      [
+        245,
+        363
+      ],
+      [
+        245,
+        387
+      ],
+      [
+        245,
+        390
+      ],
+      [
+        245,
+        395
+      ],
+      [
+        245,
+        398
+      ],
+      [
+        245,
+        461
+      ],
+      [
+        245,
+        464
+      ],
+      [
+        245,
+        467
+      ],
+      [
+        254,
+        287
+      ],
+      [
+        254,
+        298
+      ],
+      [
+        254,
+        363
+      ],
+      [
+        254,
+        387
+      ],
+      [
+        254,
+        390
+      ],
+      [
+        254,
+        395
+      ],
+      [
+        254,
+        398
+      ],
+      [
+        254,
+        414
+      ],
+      [
+        254,
+        461
+      ],
+      [
+        254,
+        464
+      ],
+      [
+        254,
+        467
+      ],
+      [
+        287,
+        298
+      ],
+      [
+        287,
+        354
+      ],
+      [
+        287,
+        363
+      ],
+      [
+        287,
+        387
+      ],
+      [
+        287,
+        390
+      ],
+      [
+        287,
+        395
+      ],
+      [
+        287,
+        414
+      ],
+      [
+        287,
+        457
+      ],
+      [
+        287,
+        461
+      ],
+      [
+        287,
+        464
+      ],
+      [
+        298,
+        334
+      ],
+      [
+        298,
+        354
+      ],
+      [
+        298,
+        363
+      ],
+      [
+        298,
+        387
+      ],
+      [
+        298,
+        390
+      ],
+      [
+        298,
+        395
+      ],
+      [
+        298,
+        398
+      ],
+      [
+        298,
+        414
+      ],
+      [
+        298,
+        457
+      ],
+      [
+        298,
+        461
+      ],
+      [
+        298,
+        464
+      ],
+      [
+        298,
+        467
+      ],
+      [
+        334,
+        354
+      ],
+      [
+        334,
+        363
+      ],
+      [
+        334,
+        387
+      ],
+      [
+        334,
+        395
+      ],
+      [
+        334,
+        398
+      ],
+      [
+        334,
+        414
+      ],
+      [
+        334,
+        457
+      ],
+      [
+        334,
+        461
+      ],
+      [
+        334,
+        464
+      ],
+      [
+        334,
+        467
+      ],
+      [
+        354,
+        363
+      ],
+      [
+        354,
+        387
+      ],
+      [
+        354,
+        390
+      ],
+      [
+        354,
+        398
+      ],
+      [
+        354,
+        457
+      ],
+      [
+        354,
+        461
+      ],
+      [
+        354,
+        464
+      ],
+      [
+        354,
+        467
+      ],
+      [
+        363,
+        387
+      ],
+      [
+        363,
+        390
+      ],
+      [
+        363,
+        395
+      ],
+      [
+        363,
+        414
+      ],
+      [
+        363,
+        457
+      ],
+      [
+        363,
+        461
+      ],
+      [
+        363,
+        464
+      ],
+      [
+        363,
+        467
+      ],
+      [
+        387,
+        390
+      ],
+      [
+        387,
+        398
+      ],
+      [
+        387,
+        414
+      ],
+      [
+        387,
+        457
+      ],
+      [
+        387,
+        464
+      ],
+      [
+        390,
+        395
+      ],
+      [
+        390,
+        398
+      ],
+      [
+        390,
+        414
+      ],
+      [
+        390,
+        457
+      ],
+      [
+        390,
+        461
+      ],
+      [
+        390,
+        464
+      ],
+      [
+        390,
+        467
+      ],
+      [
+        395,
+        398
+      ],
+      [
+        395,
+        414
+      ],
+      [
+        395,
+        461
+      ],
+      [
+        395,
+        467
+      ],
+      [
+        398,
+        414
+      ],
+      [
+        398,
+        457
+      ],
+      [
+        398,
+        461
+      ],
+      [
+        398,
+        464
+      ],
+      [
+        398,
+        467
+      ],
+      [
+        414,
+        457
+      ],
+      [
+        414,
+        461
+      ],
+      [
+        414,
+        464
+      ],
+      [
+        414,
+        467
+      ],
+      [
+        457,
+        461
+      ],
+      [
+        457,
+        464
+      ],
+      [
+        457,
+        467
+      ],
+      [
+        461,
+        464
+      ],
+      [
+        461,
+        467
+      ],
+      [
+        464,
+        467
+      ]
+    ],
+    "holdout": [
+      [
+        24,
+        73
+      ],
+      [
+        24,
+        211
+      ],
+      [
+        24,
+        287
+      ],
+      [
+        24,
+        334
+      ],
+      [
+        24,
+        354
+      ],
+      [
+        24,
+        414
+      ],
+      [
+        28,
+        298
+      ],
+      [
+        28,
+        387
+      ],
+      [
+        28,
+        398
+      ],
+      [
+        28,
+        457
+      ],
+      [
+        28,
+        467
+      ],
+      [
+        42,
+        167
+      ],
+      [
+        42,
+        245
+      ],
+      [
+        42,
+        390
+      ],
+      [
+        47,
+        95
+      ],
+      [
+        47,
+        113
+      ],
+      [
+        47,
+        464
+      ],
+      [
+        73,
+        203
+      ],
+      [
+        73,
+        211
+      ],
+      [
+        73,
+        245
+      ],
+      [
+        73,
+        287
+      ],
+      [
+        73,
+        390
+      ],
+      [
+        73,
+        464
+      ],
+      [
+        95,
+        254
+      ],
+      [
+        95,
+        387
+      ],
+      [
+        95,
+        395
+      ],
+      [
+        110,
+        167
+      ],
+      [
+        113,
+        186
+      ],
+      [
+        113,
+        211
+      ],
+      [
+        113,
+        254
+      ],
+      [
+        113,
+        390
+      ],
+      [
+        113,
+        398
+      ],
+      [
+        167,
+        203
+      ],
+      [
+        167,
+        211
+      ],
+      [
+        174,
+        254
+      ],
+      [
+        174,
+        298
+      ],
+      [
+        186,
+        203
+      ],
+      [
+        186,
+        334
+      ],
+      [
+        196,
+        414
+      ],
+      [
+        203,
+        457
+      ],
+      [
+        211,
+        254
+      ],
+      [
+        211,
+        334
+      ],
+      [
+        211,
+        414
+      ],
+      [
+        245,
+        414
+      ],
+      [
+        245,
+        457
+      ],
+      [
+        254,
+        334
+      ],
+      [
+        254,
+        354
+      ],
+      [
+        254,
+        457
+      ],
+      [
+        287,
+        334
+      ],
+      [
+        287,
+        398
+      ],
+      [
+        287,
+        467
+      ],
+      [
+        334,
+        390
+      ],
+      [
+        354,
+        395
+      ],
+      [
+        354,
+        414
+      ],
+      [
+        363,
+        398
+      ],
+      [
+        387,
+        395
+      ],
+      [
+        387,
+        461
+      ],
+      [
+        387,
+        467
+      ],
+      [
+        395,
+        457
+      ],
+      [
+        395,
+        464
+      ]
+    ],
+    "seed": 42,
+    "rule": "seeded holdout excludes frozen seeded connected ring; no output-informed selection",
+    "initial_pairs": [
+      [
+        24,
+        245
+      ],
+      [
+        24,
+        254
+      ],
+      [
+        28,
+        73
+      ],
+      [
+        28,
+        254
+      ],
+      [
+        42,
+        47
+      ],
+      [
+        42,
+        414
+      ],
+      [
+        47,
+        363
+      ],
+      [
+        73,
+        298
+      ],
+      [
+        95,
+        186
+      ],
+      [
+        95,
+        287
+      ],
+      [
+        110,
+        174
+      ],
+      [
+        110,
+        461
+      ],
+      [
+        113,
+        196
+      ],
+      [
+        113,
+        464
+      ],
+      [
+        167,
+        387
+      ],
+      [
+        167,
+        467
+      ],
+      [
+        174,
+        334
+      ],
+      [
+        186,
+        461
+      ],
+      [
+        196,
+        390
+      ],
+      [
+        203,
+        287
+      ],
+      [
+        203,
+        363
+      ],
+      [
+        211,
+        354
+      ],
+      [
+        211,
+        395
+      ],
+      [
+        245,
+        398
+      ],
+      [
+        298,
+        395
+      ],
+      [
+        334,
+        387
+      ],
+      [
+        354,
+        467
+      ],
+      [
+        390,
+        398
+      ],
+      [
+        414,
+        457
+      ],
+      [
+        457,
+        464
+      ]
+    ],
+    "split_id": "4c10db4edf62b69dbf1bee750570bdc757a4058fe6997983836869cf9b63b32e"
+  },
+  "active_learning": {
+    "rounds": 3,
+    "pairs_per_round": 20,
+    "P": 10.0,
+    "Q": 20.0,
+    "seed": 1729
+  },
+  "pseudolabels": {
+    "enabled": true,
+    "threshold": 0.95,
+    "counts_per_pair": 1,
+    "fit_once_after_last_active_round": true
+  },
+  "fitting": {
+    "seeds": [
+      1729,
+      1730,
+      1731
+    ],
+    "epochs": 1000,
+    "learning_rate": 0.01,
+    "selection": "lowest_training_loss_only"
+  },
+  "total_calls": 9000,
+  "dataset_id": "9361367a162740862ec6407ba9b4b45851283e8ce7c604f2695f96b959afb7f9",
+  "protocol": {
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+    "temperature": 1.0,
+    "do_sample": true,
+    "max_new_tokens": 10,
+    "reasoning_mode": "choice_only",
+    "active_learning": true,
+    "pseudolabels": true
+  },
+  "design_id": "5b2ebcf798d725ec00a42ef4f01b4bba5611ee1d1a2c35e7a00bf80b7f794104"
+}

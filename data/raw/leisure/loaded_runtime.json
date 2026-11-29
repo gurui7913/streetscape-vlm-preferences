@@ -1,0 +1,7 @@
+{
+  "dtype": "torch.bfloat16",
+  "device_map": {
+    "": 0
+  },
+  "generation_config_sha256": "f56818cb31b22ccdd4bb256df4818b6344e9d8d4d3b93251d537c79a950dfcef"
+}

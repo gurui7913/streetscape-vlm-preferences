@@ -1,0 +1,11 @@
+{
+  "new_calls": 0,
+  "stored_calls": 400,
+  "expected_calls": 400,
+  "attempts": 0,
+  "complete": true,
+  "context": "leisure",
+  "round": 12,
+  "partition": "train",
+  "stop": null
+}

@@ -1,0 +1,4 @@
+# Preserve archival bytes and SHA-256 checksums on every platform.
+* -text
+*.png binary
+*.pdf binary

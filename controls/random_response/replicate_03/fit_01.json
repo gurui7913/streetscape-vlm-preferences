@@ -1,0 +1,3999 @@
+{
+  "stage": 1,
+  "graph": [
+    {
+      "option_A": {
+        "point_id": "pilot_sf_mission_i100_000032",
+        "description": "24",
+        "image_path_relative": "data/images_forward_only/Uzd_svQMtz3H4eUY5JFcGA_forward.jpg",
+        "highway": "secondary",
+        "street_name": "Potrero Avenue",
+        "id": 24
+      },
+      "option_B": {
+        "point_id": "pilot_sf_mission_i100_000401",
+        "description": "298",
+        "image_path_relative": "data/images_forward_only/UYlXrnJmbrdusz8LgSa2EA_forward.jpg",
+        "highway": "residential",
+        "street_name": "Florida Street",
+        "id": 298
+      },
+      "probability_A": 0.45,
+      "aux_data": {
+        "count_A": 9.0,
+        "count_B": 11.0,
+        "total_responses": 20,
+        "original_responses": [
+          "B",
+          "A",
+          "B",
+          "B",
+          "A",
+          "B",
+          "B",
+          "B",
+          "A",
+          "A"
+        ],
+        "flipped_responses": [
+          "A",
+          "B",
+          "B",
+          "B",
+          "A",
+          "A",
+          "A",
+          "B",
+          "A",
+          "B"
+        ],
+        "original_parsed": [
+          "B",
+          "A",
+          "B",
+          "B",
+          "A",
+          "B",
+          "B",
+          "B",
+          "A",
+          "A"
+        ],
+        "flipped_parsed": [
+          "A",
+          "B",
+          "B",
+          "B",
+          "A",
+          "A",
+          "A",
+          "B",
+          "A",
+          "B"
+        ],
+        "unparseable_mode": "distribution"
+      }
+    },
+    {
+      "option_A": {
+        "point_id": "pilot_sf_mission_i100_000032",
+        "description": "24",
+        "image_path_relative": "data/images_forward_only/Uzd_svQMtz3H4eUY5JFcGA_forward.jpg",
+        "highway": "secondary",
+        "street_name": "Potrero Avenue",
+        "id": 24
+      },
+      "option_B": {
+        "point_id": "pilot_sf_mission_i100_000062",
+        "description": "47",
+        "image_path_relative": "data/images_forward_only/DdvmaRivgg1Fz-OFs4UYcw_forward.jpg",
+        "highway": "residential",
+        "street_name": "Alabama Street",
+        "id": 47
+      },
+      "probability_A": 0.5,
+      "aux_data": {
+        "count_A": 10.0,
+        "count_B": 10.0,
+        "total_responses": 20,
+        "original_responses": [
+          "A",
+          "A",
+          "A",
+          "B",
+          "B",
+          "A",
+          "B",
+          "A",
+          "A",
+          "B"
+        ],
+        "flipped_responses": [
+          "A",
+          "B",
+          "B",
+          "A",
+          "B",
+          "A",
+          "A",
+          "B",
+          "A",
+          "A"
+        ],
+        "original_parsed": [
+          "A",
+          "A",
+          "A",
+          "B",
+          "B",
+          "A",
+          "B",
+          "A",
+          "A",
+          "B"
+        ],
+        "flipped_parsed": [
+          "A",
+          "B",
+          "B",
+          "A",
+          "B",
+          "A",
+          "A",
+          "B",
+          "A",
+          "A"
+        ],
+        "unparseable_mode": "distribution"
+      }
+    },
+    {
+      "option_A": {
+        "point_id": "pilot_sf_mission_i100_000039",
+        "description": "28",
+        "image_path_relative": "data/images_forward_only/T0aEIchAwfCp12tet9hxqw_forward.jpg",
+        "highway": "residential",
+        "street_name": "Bird Street",
+        "id": 28
+      },
+      "option_B": {
+        "point_id": "pilot_sf_mission_i100_000270",
+        "description": "196",
+        "image_path_relative": "data/images_forward_only/N6gkpCa6pkzg4M3xYlrr0w_forward.jpg",
+        "highway": "residential",
+        "street_name": "Florida Street",
+        "id": 196
+      },
+      "probability_A": 0.6,
+      "aux_data": {
+        "count_A": 12.0,
+        "count_B": 8.0,
+        "total_responses": 20,
+        "original_responses": [
+          "A",
+          "A",
+          "B",
+          "A",
+          "B",
+          "A",
+          "A",
+          "B",
+          "A",
+          "B"
+        ],
+        "flipped_responses": [
+          "A",
+          "B",
+          "B",
+          "A",
+          "B",
+          "B",
+          "A",
+          "B",
+          "B",
+          "A"
+        ],
+        "original_parsed": [
+          "A",
+          "A",
+          "B",
+          "A",
+          "B",
+          "A",
+          "A",
+          "B",
+          "A",
+          "B"
+        ],
+        "flipped_parsed": [
+          "A",
+          "B",
+          "B",
+          "A",
+          "B",
+          "B",
+          "A",
+          "B",
+          "B",
+          "A"
+        ],
+        "unparseable_mode": "distribution"
+      }
+    },
+    {
+      "option_A": {
+        "point_id": "pilot_sf_mission_i100_000039",
+        "description": "28",
+        "image_path_relative": "data/images_forward_only/T0aEIchAwfCp12tet9hxqw_forward.jpg",
+        "highway": "residential",
+        "street_name": "Bird Street",
+        "id": 28
+      },
+      "option_B": {
+        "point_id": "pilot_sf_mission_i100_000291",
+        "description": "211",
+        "image_path_relative": "data/images_forward_only/sHuSj2Euf7FLo554r9G4lg_forward.jpg",
+        "highway": "secondary",
+        "street_name": "Dolores Street",
+        "id": 211
+      },
+      "probability_A": 0.6,
+      "aux_data": {
+        "count_A": 12.0,
+        "count_B": 8.0,
+        "total_responses": 20,
+        "original_responses": [
+          "A",
+          "A",
+          "B",
+          "B",
+          "A",
+          "B",
+          "A",
+          "B",
+          "A",
+          "A"
+        ],
+        "flipped_responses": [
+          "B",
+          "B",
+          "A",
+          "A",
+          "A",
+          "B",
+          "B",
+          "B",
+          "B",
+          "A"
+        ],
+        "original_parsed": [
+          "A",
+          "A",
+          "B",
+          "B",
+          "A",
+          "B",
+          "A",
+          "B",
+          "A",
+          "A"
+        ],
+        "flipped_parsed": [
+          "B",
+          "B",
+          "A",
+          "A",
+          "A",
+          "B",
+          "B",
+          "B",
+          "B",
+          "A"
+        ],
+        "unparseable_mode": "distribution"
+      }
+    },
+    {
+      "option_A": {
+        "point_id": "pilot_sf_mission_i100_000056",
+        "description": "42",
+        "image_path_relative": "data/images_forward_only/tLsIy3KU8thz-YVyOOhRVg_forward.jpg",
+        "highway": "unclassified",
+        "street_name": "Lucky Street",
+        "id": 42
+      },
+      "option_B": {
+        "point_id": "pilot_sf_mission_i100_000156",
+        "description": "113",
+        "image_path_relative": "data/images_forward_only/01RIz-VaBGqpdgGfDnt1EQ_forward.jpg",
+        "highway": "residential",
+        "street_name": "25th Street",
+        "id": 113
+      },
+      "probability_A": 0.6,
+      "aux_data": {
+        "count_A": 12.0,
+        "count_B": 8.0,
+        "total_responses": 20,
+        "original_responses": [
+          "A",
+          "A",
+          "B",
+          "B",
+          "B",
+          "A",
+          "B",
+          "A",
+          "B",
+          "A"
+        ],
+        "flipped_responses": [
+          "B",
+          "B",
+          "A",
+          "A",
+          "B",
+          "A",
+          "B",
+          "B",
+          "B",
+          "B"
+        ],
+        "original_parsed": [
+          "A",
+          "A",
+          "B",
+          "B",
+          "B",
+          "A",
+          "B",
+          "A",
+          "B",
+          "A"
+        ],
+        "flipped_parsed": [
+          "B",
+          "B",
+          "A",
+          "A",
+          "B",
+          "A",
+          "B",
+          "B",
+          "B",
+          "B"
+        ],
+        "unparseable_mode": "distribution"
+      }
+    },
+    {
+      "option_A": {
+        "point_id": "pilot_sf_mission_i100_000056",
+        "description": "42",
+        "image_path_relative": "data/images_forward_only/tLsIy3KU8thz-YVyOOhRVg_forward.jpg",
+        "highway": "unclassified",
+        "street_name": "Lucky Street",
+        "id": 42
+      },
+      "option_B": {
+        "point_id": "pilot_sf_mission_i100_000152",
+        "description": "110",
+        "image_path_relative": "data/images_forward_only/EY1-cjqPX0iNpbZgX9Hmhg_forward.jpg",
+        "highway": "tertiary",
+        "street_name": "Cesar Chavez Street",
+        "id": 110
+      },
+      "probability_A": 0.4,
+      "aux_data": {
+        "count_A": 8.0,
+        "count_B": 12.0,
+        "total_responses": 20,
+        "original_responses": [
+          "B",
+          "A",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "A",
+          "B"
+        ],
+        "flipped_responses": [
+          "B",
+          "B",
+          "B",
+          "A",
+          "A",
+          "B",
+          "A",
+          "A",
+          "B",
+          "B"
+        ],
+        "original_parsed": [
+          "B",
+          "A",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "A",
+          "B"
+        ],
+        "flipped_parsed": [
+          "B",
+          "B",
+          "B",
+          "A",
+          "A",
+          "B",
+          "A",
+          "A",
+          "B",
+          "B"
+        ],
+        "unparseable_mode": "distribution"
+      }
+    },
+    {
+      "option_A": {
+        "point_id": "pilot_sf_mission_i100_000062",
+        "description": "47",
+        "image_path_relative": "data/images_forward_only/DdvmaRivgg1Fz-OFs4UYcw_forward.jpg",
+        "highway": "residential",
+        "street_name": "Alabama Street",
+        "id": 47
+      },
+      "option_B": {
+        "point_id": "pilot_sf_mission_i100_000255",
+        "description": "186",
+        "image_path_relative": "data/images_forward_only/VABHvCIBaTHMQC6rCu13MQ_forward.jpg",
+        "highway": "residential",
+        "street_name": "Capp Street",
+        "id": 186
+      },
+      "probability_A": 0.3,
+      "aux_data": {
+        "count_A": 6.0,
+        "count_B": 14.0,
+        "total_responses": 20,
+        "original_responses": [
+          "B",
+          "B",
+          "A",
+          "A",
+          "A",
+          "B",
+          "B",
+          "B",
+          "A",
+          "B"
+        ],
+        "flipped_responses": [
+          "A",
+          "A",
+          "B",
+          "B",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "original_parsed": [
+          "B",
+          "B",
+          "A",
+          "A",
+          "A",
+          "B",
+          "B",
+          "B",
+          "A",
+          "B"
+        ],
+        "flipped_parsed": [
+          "A",
+          "A",
+          "B",
+          "B",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "unparseable_mode": "distribution"
+      }
+    },
+    {
+      "option_A": {
+        "point_id": "pilot_sf_mission_i100_000098",
+        "description": "73",
+        "image_path_relative": "data/images_forward_only/4K5h7HEnFPH8Bh4oKvRQpQ_forward.jpg",
+        "highway": "residential",
+        "street_name": "Bartlett Street",
+        "id": 73
+      },
+      "option_B": {
+        "point_id": "pilot_sf_mission_i100_000344",
+        "description": "254",
+        "image_path_relative": "data/images_forward_only/uaQjO7vDBl8StoSROqy38A_forward.jpg",
+        "highway": "residential",
+        "street_name": "25th Street",
+        "id": 254
+      },
+      "probability_A": 0.6,
+      "aux_data": {
+        "count_A": 12.0,
+        "count_B": 8.0,
+        "total_responses": 20,
+        "original_responses": [
+          "B",
+          "B",
+          "B",
+          "A",
+          "A",
+          "B",
+          "A",
+          "B",
+          "A",
+          "A"
+        ],
+        "flipped_responses": [
+          "B",
+          "B",
+          "B",
+          "A",
+          "B",
+          "A",
+          "B",
+          "B",
+          "A",
+          "B"
+        ],
+        "original_parsed": [
+          "B",
+          "B",
+          "B",
+          "A",
+          "A",
+          "B",
+          "A",
+          "B",
+          "A",
+          "A"
+        ],
+        "flipped_parsed": [
+          "B",
+          "B",
+          "B",
+          "A",
+          "B",
+          "A",
+          "B",
+          "B",
+          "A",
+          "B"
+        ],
+        "unparseable_mode": "distribution"
+      }
+    },
+    {
+      "option_A": {
+        "point_id": "pilot_sf_mission_i100_000098",
+        "description": "73",
+        "image_path_relative": "data/images_forward_only/4K5h7HEnFPH8Bh4oKvRQpQ_forward.jpg",
+        "highway": "residential",
+        "street_name": "Bartlett Street",
+        "id": 73
+      },
+      "option_B": {
+        "point_id": "pilot_sf_mission_i100_000520",
+        "description": "387",
+        "image_path_relative": "data/images_forward_only/GIWQZFFP7jVEdTjrocevjQ_forward.jpg",
+        "highway": "residential",
+        "street_name": "Utah Street",
+        "id": 387
+      },
+      "probability_A": 0.65,
+      "aux_data": {
+        "count_A": 13.0,
+        "count_B": 7.0,
+        "total_responses": 20,
+        "original_responses": [
+          "A",
+          "A",
+          "B",
+          "A",
+          "A",
+          "A",
+          "A",
+          "B",
+          "B",
+          "A"
+        ],
+        "flipped_responses": [
+          "B",
+          "B",
+          "A",
+          "A",
+          "A",
+          "B",
+          "A",
+          "B",
+          "B",
+          "B"
+        ],
+        "original_parsed": [
+          "A",
+          "A",
+          "B",
+          "A",
+          "A",
+          "A",
+          "A",
+          "B",
+          "B",
+          "A"
+        ],
+        "flipped_parsed": [
+          "B",
+          "B",
+          "A",
+          "A",
+          "A",
+          "B",
+          "A",
+          "B",
+          "B",
+          "B"
+        ],
+        "unparseable_mode": "distribution"
+      }
+    },
+    {
+      "option_A": {
+        "point_id": "pilot_sf_mission_i100_000129",
+        "description": "95",
+        "image_path_relative": "data/images_forward_only/fOwQcmLobC4azxGRu3OBgg_forward.jpg",
+        "highway": "residential",
+        "street_name": "23rd Street",
+        "id": 95
+      },
+      "option_B": {
+        "point_id": "pilot_sf_mission_i100_000156",
+        "description": "113",
+        "image_path_relative": "data/images_forward_only/01RIz-VaBGqpdgGfDnt1EQ_forward.jpg",
+        "highway": "residential",
+        "street_name": "25th Street",
+        "id": 113
+      },
+      "probability_A": 0.4,
+      "aux_data": {
+        "count_A": 8.0,
+        "count_B": 12.0,
+        "total_responses": 20,
+        "original_responses": [
+          "B",
+          "B",
+          "A",
+          "B",
+          "A",
+          "B",
+          "B",
+          "B",
+          "A",
+          "A"
+        ],
+        "flipped_responses": [
+          "A",
+          "B",
+          "A",
+          "B",
+          "A",
+          "A",
+          "A",
+          "B",
+          "B",
+          "A"
+        ],
+        "original_parsed": [
+          "B",
+          "B",
+          "A",
+          "B",
+          "A",
+          "B",
+          "B",
+          "B",
+          "A",
+          "A"
+        ],
+        "flipped_parsed": [
+          "A",
+          "B",
+          "A",
+          "B",
+          "A",
+          "A",
+          "A",
+          "B",
+          "B",
+          "A"
+        ],
+        "unparseable_mode": "distribution"
+      }
+    },
+    {
+      "option_A": {
+        "point_id": "pilot_sf_mission_i100_000129",
+        "description": "95",
+        "image_path_relative": "data/images_forward_only/fOwQcmLobC4azxGRu3OBgg_forward.jpg",
+        "highway": "residential",
+        "street_name": "23rd Street",
+        "id": 95
+      },
+      "option_B": {
+        "point_id": "pilot_sf_mission_i100_000613",
+        "description": "464",
+        "image_path_relative": "data/images_forward_only/LzV3Ewd8Mrje0SaFlAfVAg_forward.jpg",
+        "highway": "residential",
+        "street_name": "Shotwell Street",
+        "id": 464
+      },
+      "probability_A": 0.65,
+      "aux_data": {
+        "count_A": 13.0,
+        "count_B": 7.0,
+        "total_responses": 20,
+        "original_responses": [
+          "A",
+          "A",
+          "B",
+          "A",
+          "B",
+          "A",
+          "B",
+          "B",
+          "A",
+          "A"
+        ],
+        "flipped_responses": [
+          "B",
+          "A",
+          "B",
+          "A",
+          "B",
+          "A",
+          "B",
+          "B",
+          "B",
+          "B"
+        ],
+        "original_parsed": [
+          "A",
+          "A",
+          "B",
+          "A",
+          "B",
+          "A",
+          "B",
+          "B",
+          "A",
+          "A"
+        ],
+        "flipped_parsed": [
+          "B",
+          "A",
+          "B",
+          "A",
+          "B",
+          "A",
+          "B",
+          "B",
+          "B",
+          "B"
+        ],
+        "unparseable_mode": "distribution"
+      }
+    },
+    {
+      "option_A": {
+        "point_id": "pilot_sf_mission_i100_000152",
+        "description": "110",
+        "image_path_relative": "data/images_forward_only/EY1-cjqPX0iNpbZgX9Hmhg_forward.jpg",
+        "highway": "tertiary",
+        "street_name": "Cesar Chavez Street",
+        "id": 110
+      },
+      "option_B": {
+        "point_id": "pilot_sf_mission_i100_000534",
+        "description": "398",
+        "image_path_relative": "data/images_forward_only/FdGS6fr2XkdKS-HNjlnRDw_forward.jpg",
+        "highway": "residential",
+        "street_name": "Shotwell Street",
+        "id": 398
+      },
+      "probability_A": 0.55,
+      "aux_data": {
+        "count_A": 11.0,
+        "count_B": 9.0,
+        "total_responses": 20,
+        "original_responses": [
+          "A",
+          "B",
+          "A",
+          "A",
+          "A",
+          "B",
+          "B",
+          "B",
+          "A",
+          "A"
+        ],
+        "flipped_responses": [
+          "B",
+          "B",
+          "A",
+          "B",
+          "A",
+          "A",
+          "B",
+          "A",
+          "B",
+          "A"
+        ],
+        "original_parsed": [
+          "A",
+          "B",
+          "A",
+          "A",
+          "A",
+          "B",
+          "B",
+          "B",
+          "A",
+          "A"
+        ],
+        "flipped_parsed": [
+          "B",
+          "B",
+          "A",
+          "B",
+          "A",
+          "A",
+          "B",
+          "A",
+          "B",
+          "A"
+        ],
+        "unparseable_mode": "distribution"
+      }
+    },
+    {
+      "option_A": {
+        "point_id": "pilot_sf_mission_i100_000234",
+        "description": "167",
+        "image_path_relative": "data/images_forward_only/bcoOholLqNRo06ysIU9Mvw_forward.jpg",
+        "highway": "primary",
+        "street_name": "Cesar Chavez Street",
+        "id": 167
+      },
+      "option_B": {
+        "point_id": "pilot_sf_mission_i100_000443",
+        "description": "334",
+        "image_path_relative": "data/images_forward_only/BvJFMnw4zFj-X7HW98PT1w_forward.jpg",
+        "highway": "primary",
+        "street_name": "Cesar Chavez Street",
+        "id": 334
+      },
+      "probability_A": 0.4,
+      "aux_data": {
+        "count_A": 8.0,
+        "count_B": 12.0,
+        "total_responses": 20,
+        "original_responses": [
+          "A",
+          "A",
+          "B",
+          "B",
+          "B",
+          "A",
+          "B",
+          "A",
+          "B",
+          "B"
+        ],
+        "flipped_responses": [
+          "A",
+          "B",
+          "A",
+          "A",
+          "B",
+          "B",
+          "B",
+          "A",
+          "A",
+          "A"
+        ],
+        "original_parsed": [
+          "A",
+          "A",
+          "B",
+          "B",
+          "B",
+          "A",
+          "B",
+          "A",
+          "B",
+          "B"
+        ],
+        "flipped_parsed": [
+          "A",
+          "B",
+          "A",
+          "A",
+          "B",
+          "B",
+          "B",
+          "A",
+          "A",
+          "A"
+        ],
+        "unparseable_mode": "distribution"
+      }
+    },
+    {
+      "option_A": {
+        "point_id": "pilot_sf_mission_i100_000234",
+        "description": "167",
+        "image_path_relative": "data/images_forward_only/bcoOholLqNRo06ysIU9Mvw_forward.jpg",
+        "highway": "primary",
+        "street_name": "Cesar Chavez Street",
+        "id": 167
+      },
+      "option_B": {
+        "point_id": "pilot_sf_mission_i100_000609",
+        "description": "461",
+        "image_path_relative": "data/images_forward_only/VFkU5XCJ4JL44x6-twrY9g_forward.jpg",
+        "highway": "tertiary",
+        "street_name": "17th Street",
+        "id": 461
+      },
+      "probability_A": 0.65,
+      "aux_data": {
+        "count_A": 13.0,
+        "count_B": 7.0,
+        "total_responses": 20,
+        "original_responses": [
+          "A",
+          "A",
+          "B",
+          "A",
+          "B",
+          "A",
+          "B",
+          "A",
+          "A",
+          "A"
+        ],
+        "flipped_responses": [
+          "B",
+          "B",
+          "B",
+          "A",
+          "A",
+          "B",
+          "A",
+          "B",
+          "A",
+          "B"
+        ],
+        "original_parsed": [
+          "A",
+          "A",
+          "B",
+          "A",
+          "B",
+          "A",
+          "B",
+          "A",
+          "A",
+          "A"
+        ],
+        "flipped_parsed": [
+          "B",
+          "B",
+          "B",
+          "A",
+          "A",
+          "B",
+          "A",
+          "B",
+          "A",
+          "B"
+        ],
+        "unparseable_mode": "distribution"
+      }
+    },
+    {
+      "option_A": {
+        "point_id": "pilot_sf_mission_i100_000241",
+        "description": "174",
+        "image_path_relative": "data/images_forward_only/rIgBTizEcCoNVZz3V9n4NQ_forward.jpg",
+        "highway": "secondary",
+        "street_name": "Dolores Street",
+        "id": 174
+      },
+      "option_B": {
+        "point_id": "pilot_sf_mission_i100_000491",
+        "description": "363",
+        "image_path_relative": "data/images_forward_only/DIwwD4CUvQmmWtMkZnAI4Q_forward.jpg",
+        "highway": "residential",
+        "street_name": "18th Street",
+        "id": 363
+      },
+      "probability_A": 0.45,
+      "aux_data": {
+        "count_A": 9.0,
+        "count_B": 11.0,
+        "total_responses": 20,
+        "original_responses": [
+          "B",
+          "B",
+          "B",
+          "A",
+          "A",
+          "B",
+          "A",
+          "B",
+          "B",
+          "A"
+        ],
+        "flipped_responses": [
+          "B",
+          "A",
+          "A",
+          "A",
+          "A",
+          "B",
+          "B",
+          "B",
+          "A",
+          "B"
+        ],
+        "original_parsed": [
+          "B",
+          "B",
+          "B",
+          "A",
+          "A",
+          "B",
+          "A",
+          "B",
+          "B",
+          "A"
+        ],
+        "flipped_parsed": [
+          "B",
+          "A",
+          "A",
+          "A",
+          "A",
+          "B",
+          "B",
+          "B",
+          "A",
+          "B"
+        ],
+        "unparseable_mode": "distribution"
+      }
+    },
+    {
+      "option_A": {
+        "point_id": "pilot_sf_mission_i100_000241",
+        "description": "174",
+        "image_path_relative": "data/images_forward_only/rIgBTizEcCoNVZz3V9n4NQ_forward.jpg",
+        "highway": "secondary",
+        "street_name": "Dolores Street",
+        "id": 174
+      },
+      "option_B": {
+        "point_id": "pilot_sf_mission_i100_000478",
+        "description": "354",
+        "image_path_relative": "data/images_forward_only/8MjpxHXU0T8Bl-EAgDkScQ_forward.jpg",
+        "highway": "living_street",
+        "street_name": "Bartlett Street",
+        "id": 354
+      },
+      "probability_A": 0.5,
+      "aux_data": {
+        "count_A": 10.0,
+        "count_B": 10.0,
+        "total_responses": 20,
+        "original_responses": [
+          "A",
+          "B",
+          "A",
+          "B",
+          "A",
+          "A",
+          "B",
+          "B",
+          "A",
+          "B"
+        ],
+        "flipped_responses": [
+          "B",
+          "A",
+          "A",
+          "B",
+          "B",
+          "A",
+          "A",
+          "B",
+          "B",
+          "A"
+        ],
+        "original_parsed": [
+          "A",
+          "B",
+          "A",
+          "B",
+          "A",
+          "A",
+          "B",
+          "B",
+          "A",
+          "B"
+        ],
+        "flipped_parsed": [
+          "B",
+          "A",
+          "A",
+          "B",
+          "B",
+          "A",
+          "A",
+          "B",
+          "B",
+          "A"
+        ],
+        "unparseable_mode": "distribution"
+      }
+    },
+    {
+      "option_A": {
+        "point_id": "pilot_sf_mission_i100_000255",
+        "description": "186",
+        "image_path_relative": "data/images_forward_only/VABHvCIBaTHMQC6rCu13MQ_forward.jpg",
+        "highway": "residential",
+        "street_name": "Capp Street",
+        "id": 186
+      },
+      "option_B": {
+        "point_id": "pilot_sf_mission_i100_000291",
+        "description": "211",
+        "image_path_relative": "data/images_forward_only/sHuSj2Euf7FLo554r9G4lg_forward.jpg",
+        "highway": "secondary",
+        "street_name": "Dolores Street",
+        "id": 211
+      },
+      "probability_A": 0.6,
+      "aux_data": {
+        "count_A": 12.0,
+        "count_B": 8.0,
+        "total_responses": 20,
+        "original_responses": [
+          "A",
+          "A",
+          "B",
+          "A",
+          "B",
+          "B",
+          "A",
+          "A",
+          "B",
+          "B"
+        ],
+        "flipped_responses": [
+          "B",
+          "B",
+          "A",
+          "A",
+          "B",
+          "B",
+          "A",
+          "B",
+          "B",
+          "B"
+        ],
+        "original_parsed": [
+          "A",
+          "A",
+          "B",
+          "A",
+          "B",
+          "B",
+          "A",
+          "A",
+          "B",
+          "B"
+        ],
+        "flipped_parsed": [
+          "B",
+          "B",
+          "A",
+          "A",
+          "B",
+          "B",
+          "A",
+          "B",
+          "B",
+          "B"
+        ],
+        "unparseable_mode": "distribution"
+      }
+    },
+    {
+      "option_A": {
+        "point_id": "pilot_sf_mission_i100_000270",
+        "description": "196",
+        "image_path_relative": "data/images_forward_only/N6gkpCa6pkzg4M3xYlrr0w_forward.jpg",
+        "highway": "residential",
+        "street_name": "Florida Street",
+        "id": 196
+      },
+      "option_B": {
+        "point_id": "pilot_sf_mission_i100_000613",
+        "description": "464",
+        "image_path_relative": "data/images_forward_only/LzV3Ewd8Mrje0SaFlAfVAg_forward.jpg",
+        "highway": "residential",
+        "street_name": "Shotwell Street",
+        "id": 464
+      },
+      "probability_A": 0.45,
+      "aux_data": {
+        "count_A": 9.0,
+        "count_B": 11.0,
+        "total_responses": 20,
+        "original_responses": [
+          "B",
+          "B",
+          "A",
+          "B",
+          "B",
+          "B",
+          "A",
+          "A",
+          "A",
+          "B"
+        ],
+        "flipped_responses": [
+          "A",
+          "B",
+          "A",
+          "B",
+          "A",
+          "A",
+          "B",
+          "A",
+          "B",
+          "B"
+        ],
+        "original_parsed": [
+          "B",
+          "B",
+          "A",
+          "B",
+          "B",
+          "B",
+          "A",
+          "A",
+          "A",
+          "B"
+        ],
+        "flipped_parsed": [
+          "A",
+          "B",
+          "A",
+          "B",
+          "A",
+          "A",
+          "B",
+          "A",
+          "B",
+          "B"
+        ],
+        "unparseable_mode": "distribution"
+      }
+    },
+    {
+      "option_A": {
+        "point_id": "pilot_sf_mission_i100_000283",
+        "description": "203",
+        "image_path_relative": "data/images_forward_only/0R3dlACMgUXoypgraXNlWw_forward.jpg",
+        "highway": "secondary",
+        "street_name": "Guerrero Street",
+        "id": 203
+      },
+      "option_B": {
+        "point_id": "pilot_sf_mission_i100_000388",
+        "description": "287",
+        "image_path_relative": "data/images_forward_only/XOu4yEDo9oVD95Exg1u9qA_forward.jpg",
+        "highway": "tertiary",
+        "street_name": "Valencia Street",
+        "id": 287
+      },
+      "probability_A": 0.75,
+      "aux_data": {
+        "count_A": 15.0,
+        "count_B": 5.0,
+        "total_responses": 20,
+        "original_responses": [
+          "B",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "B",
+          "B",
+          "A"
+        ],
+        "flipped_responses": [
+          "A",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "A",
+          "B"
+        ],
+        "original_parsed": [
+          "B",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "B",
+          "B",
+          "A"
+        ],
+        "flipped_parsed": [
+          "A",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "A",
+          "B"
+        ],
+        "unparseable_mode": "distribution"
+      }
+    },
+    {
+      "option_A": {
+        "point_id": "pilot_sf_mission_i100_000283",
+        "description": "203",
+        "image_path_relative": "data/images_forward_only/0R3dlACMgUXoypgraXNlWw_forward.jpg",
+        "highway": "secondary",
+        "street_name": "Guerrero Street",
+        "id": 203
+      },
+      "option_B": {
+        "point_id": "pilot_sf_mission_i100_000531",
+        "description": "395",
+        "image_path_relative": "data/images_forward_only/5qa5A9HBa4v7y0gMTmA6KA_forward.jpg",
+        "highway": "residential",
+        "street_name": "20th Street",
+        "id": 395
+      },
+      "probability_A": 0.6,
+      "aux_data": {
+        "count_A": 12.0,
+        "count_B": 8.0,
+        "total_responses": 20,
+        "original_responses": [
+          "A",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "A",
+          "B",
+          "A",
+          "A"
+        ],
+        "flipped_responses": [
+          "B",
+          "B",
+          "B",
+          "A",
+          "B",
+          "B",
+          "A",
+          "B",
+          "B",
+          "B"
+        ],
+        "original_parsed": [
+          "A",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "A",
+          "B",
+          "A",
+          "A"
+        ],
+        "flipped_parsed": [
+          "B",
+          "B",
+          "B",
+          "A",
+          "B",
+          "B",
+          "A",
+          "B",
+          "B",
+          "B"
+        ],
+        "unparseable_mode": "distribution"
+      }
+    },
+    {
+      "option_A": {
+        "point_id": "pilot_sf_mission_i100_000334",
+        "description": "245",
+        "image_path_relative": "data/images_forward_only/cfzEuoFR3xvbdHtiOGwy-g_forward.jpg",
+        "highway": "residential",
+        "street_name": "25th Street",
+        "id": 245
+      },
+      "option_B": {
+        "point_id": "pilot_sf_mission_i100_000478",
+        "description": "354",
+        "image_path_relative": "data/images_forward_only/8MjpxHXU0T8Bl-EAgDkScQ_forward.jpg",
+        "highway": "living_street",
+        "street_name": "Bartlett Street",
+        "id": 354
+      },
+      "probability_A": 0.35,
+      "aux_data": {
+        "count_A": 7.0,
+        "count_B": 13.0,
+        "total_responses": 20,
+        "original_responses": [
+          "A",
+          "B",
+          "B",
+          "B",
+          "A",
+          "B",
+          "A",
+          "B",
+          "B",
+          "B"
+        ],
+        "flipped_responses": [
+          "A",
+          "A",
+          "A",
+          "B",
+          "B",
+          "A",
+          "B",
+          "A",
+          "B",
+          "A"
+        ],
+        "original_parsed": [
+          "A",
+          "B",
+          "B",
+          "B",
+          "A",
+          "B",
+          "A",
+          "B",
+          "B",
+          "B"
+        ],
+        "flipped_parsed": [
+          "A",
+          "A",
+          "A",
+          "B",
+          "B",
+          "A",
+          "B",
+          "A",
+          "B",
+          "A"
+        ],
+        "unparseable_mode": "distribution"
+      }
+    },
+    {
+      "option_A": {
+        "point_id": "pilot_sf_mission_i100_000334",
+        "description": "245",
+        "image_path_relative": "data/images_forward_only/cfzEuoFR3xvbdHtiOGwy-g_forward.jpg",
+        "highway": "residential",
+        "street_name": "25th Street",
+        "id": 245
+      },
+      "option_B": {
+        "point_id": "pilot_sf_mission_i100_000491",
+        "description": "363",
+        "image_path_relative": "data/images_forward_only/DIwwD4CUvQmmWtMkZnAI4Q_forward.jpg",
+        "highway": "residential",
+        "street_name": "18th Street",
+        "id": 363
+      },
+      "probability_A": 0.55,
+      "aux_data": {
+        "count_A": 11.0,
+        "count_B": 9.0,
+        "total_responses": 20,
+        "original_responses": [
+          "B",
+          "A",
+          "A",
+          "A",
+          "B",
+          "B",
+          "B",
+          "B",
+          "A",
+          "B"
+        ],
+        "flipped_responses": [
+          "B",
+          "A",
+          "B",
+          "B",
+          "A",
+          "B",
+          "A",
+          "B",
+          "B",
+          "B"
+        ],
+        "original_parsed": [
+          "B",
+          "A",
+          "A",
+          "A",
+          "B",
+          "B",
+          "B",
+          "B",
+          "A",
+          "B"
+        ],
+        "flipped_parsed": [
+          "B",
+          "A",
+          "B",
+          "B",
+          "A",
+          "B",
+          "A",
+          "B",
+          "B",
+          "B"
+        ],
+        "unparseable_mode": "distribution"
+      }
+    },
+    {
+      "option_A": {
+        "point_id": "pilot_sf_mission_i100_000344",
+        "description": "254",
+        "image_path_relative": "data/images_forward_only/uaQjO7vDBl8StoSROqy38A_forward.jpg",
+        "highway": "residential",
+        "street_name": "25th Street",
+        "id": 254
+      },
+      "option_B": {
+        "point_id": "pilot_sf_mission_i100_000603",
+        "description": "457",
+        "image_path_relative": "data/images_forward_only/uShjCNHz5IoirfIi7iFePQ_forward.jpg",
+        "highway": "tertiary",
+        "street_name": "Valencia Street",
+        "id": 457
+      },
+      "probability_A": 0.4,
+      "aux_data": {
+        "count_A": 8.0,
+        "count_B": 12.0,
+        "total_responses": 20,
+        "original_responses": [
+          "A",
+          "A",
+          "A",
+          "B",
+          "B",
+          "A",
+          "A",
+          "A",
+          "B",
+          "B"
+        ],
+        "flipped_responses": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "B",
+          "A",
+          "A",
+          "B",
+          "A",
+          "A"
+        ],
+        "original_parsed": [
+          "A",
+          "A",
+          "A",
+          "B",
+          "B",
+          "A",
+          "A",
+          "A",
+          "B",
+          "B"
+        ],
+        "flipped_parsed": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "B",
+          "A",
+          "A",
+          "B",
+          "A",
+          "A"
+        ],
+        "unparseable_mode": "distribution"
+      }
+    },
+    {
+      "option_A": {
+        "point_id": "pilot_sf_mission_i100_000388",
+        "description": "287",
+        "image_path_relative": "data/images_forward_only/XOu4yEDo9oVD95Exg1u9qA_forward.jpg",
+        "highway": "tertiary",
+        "street_name": "Valencia Street",
+        "id": 287
+      },
+      "option_B": {
+        "point_id": "pilot_sf_mission_i100_000523",
+        "description": "390",
+        "image_path_relative": "data/images_forward_only/1cXaTrSUgsT5FlgX5TWl5g_forward.jpg",
+        "highway": "residential",
+        "street_name": "Shotwell Street",
+        "id": 390
+      },
+      "probability_A": 0.55,
+      "aux_data": {
+        "count_A": 11.0,
+        "count_B": 9.0,
+        "total_responses": 20,
+        "original_responses": [
+          "B",
+          "A",
+          "B",
+          "A",
+          "B",
+          "A",
+          "A",
+          "A",
+          "B",
+          "A"
+        ],
+        "flipped_responses": [
+          "B",
+          "A",
+          "B",
+          "B",
+          "A",
+          "B",
+          "A",
+          "B",
+          "A",
+          "A"
+        ],
+        "original_parsed": [
+          "B",
+          "A",
+          "B",
+          "A",
+          "B",
+          "A",
+          "A",
+          "A",
+          "B",
+          "A"
+        ],
+        "flipped_parsed": [
+          "B",
+          "A",
+          "B",
+          "B",
+          "A",
+          "B",
+          "A",
+          "B",
+          "A",
+          "A"
+        ],
+        "unparseable_mode": "distribution"
+      }
+    },
+    {
+      "option_A": {
+        "point_id": "pilot_sf_mission_i100_000401",
+        "description": "298",
+        "image_path_relative": "data/images_forward_only/UYlXrnJmbrdusz8LgSa2EA_forward.jpg",
+        "highway": "residential",
+        "street_name": "Florida Street",
+        "id": 298
+      },
+      "option_B": {
+        "point_id": "pilot_sf_mission_i100_000617",
+        "description": "467",
+        "image_path_relative": "data/images_forward_only/EouB4m6jbb4mb_eZZjakcQ_forward.jpg",
+        "highway": "residential",
+        "street_name": "26th Street",
+        "id": 467
+      },
+      "probability_A": 0.45,
+      "aux_data": {
+        "count_A": 9.0,
+        "count_B": 11.0,
+        "total_responses": 20,
+        "original_responses": [
+          "A",
+          "A",
+          "B",
+          "B",
+          "A",
+          "A",
+          "B",
+          "B",
+          "A",
+          "B"
+        ],
+        "flipped_responses": [
+          "A",
+          "A",
+          "B",
+          "B",
+          "B",
+          "A",
+          "A",
+          "A",
+          "A",
+          "B"
+        ],
+        "original_parsed": [
+          "A",
+          "A",
+          "B",
+          "B",
+          "A",
+          "A",
+          "B",
+          "B",
+          "A",
+          "B"
+        ],
+        "flipped_parsed": [
+          "A",
+          "A",
+          "B",
+          "B",
+          "B",
+          "A",
+          "A",
+          "A",
+          "A",
+          "B"
+        ],
+        "unparseable_mode": "distribution"
+      }
+    },
+    {
+      "option_A": {
+        "point_id": "pilot_sf_mission_i100_000443",
+        "description": "334",
+        "image_path_relative": "data/images_forward_only/BvJFMnw4zFj-X7HW98PT1w_forward.jpg",
+        "highway": "primary",
+        "street_name": "Cesar Chavez Street",
+        "id": 334
+      },
+      "option_B": {
+        "point_id": "pilot_sf_mission_i100_000523",
+        "description": "390",
+        "image_path_relative": "data/images_forward_only/1cXaTrSUgsT5FlgX5TWl5g_forward.jpg",
+        "highway": "residential",
+        "street_name": "Shotwell Street",
+        "id": 390
+      },
+      "probability_A": 0.65,
+      "aux_data": {
+        "count_A": 13.0,
+        "count_B": 7.0,
+        "total_responses": 20,
+        "original_responses": [
+          "A",
+          "B",
+          "B",
+          "B",
+          "A",
+          "A",
+          "B",
+          "A",
+          "A",
+          "A"
+        ],
+        "flipped_responses": [
+          "B",
+          "B",
+          "B",
+          "A",
+          "A",
+          "B",
+          "B",
+          "B",
+          "A",
+          "B"
+        ],
+        "original_parsed": [
+          "A",
+          "B",
+          "B",
+          "B",
+          "A",
+          "A",
+          "B",
+          "A",
+          "A",
+          "A"
+        ],
+        "flipped_parsed": [
+          "B",
+          "B",
+          "B",
+          "A",
+          "A",
+          "B",
+          "B",
+          "B",
+          "A",
+          "B"
+        ],
+        "unparseable_mode": "distribution"
+      }
+    },
+    {
+      "option_A": {
+        "point_id": "pilot_sf_mission_i100_000520",
+        "description": "387",
+        "image_path_relative": "data/images_forward_only/GIWQZFFP7jVEdTjrocevjQ_forward.jpg",
+        "highway": "residential",
+        "street_name": "Utah Street",
+        "id": 387
+      },
+      "option_B": {
+        "point_id": "pilot_sf_mission_i100_000617",
+        "description": "467",
+        "image_path_relative": "data/images_forward_only/EouB4m6jbb4mb_eZZjakcQ_forward.jpg",
+        "highway": "residential",
+        "street_name": "26th Street",
+        "id": 467
+      },
+      "probability_A": 0.45,
+      "aux_data": {
+        "count_A": 9.0,
+        "count_B": 11.0,
+        "total_responses": 20,
+        "original_responses": [
+          "B",
+          "B",
+          "B",
+          "A",
+          "B",
+          "B",
+          "A",
+          "B",
+          "A",
+          "A"
+        ],
+        "flipped_responses": [
+          "A",
+          "A",
+          "B",
+          "B",
+          "B",
+          "B",
+          "A",
+          "B",
+          "A",
+          "A"
+        ],
+        "original_parsed": [
+          "B",
+          "B",
+          "B",
+          "A",
+          "B",
+          "B",
+          "A",
+          "B",
+          "A",
+          "A"
+        ],
+        "flipped_parsed": [
+          "A",
+          "A",
+          "B",
+          "B",
+          "B",
+          "B",
+          "A",
+          "B",
+          "A",
+          "A"
+        ],
+        "unparseable_mode": "distribution"
+      }
+    },
+    {
+      "option_A": {
+        "point_id": "pilot_sf_mission_i100_000531",
+        "description": "395",
+        "image_path_relative": "data/images_forward_only/5qa5A9HBa4v7y0gMTmA6KA_forward.jpg",
+        "highway": "residential",
+        "street_name": "20th Street",
+        "id": 395
+      },
+      "option_B": {
+        "point_id": "pilot_sf_mission_i100_000553",
+        "description": "414",
+        "image_path_relative": "data/images_forward_only/4EFJ2Ck-5iGsliR3XfpGlw_forward.jpg",
+        "highway": "residential",
+        "street_name": "Shotwell Street",
+        "id": 414
+      },
+      "probability_A": 0.6,
+      "aux_data": {
+        "count_A": 12.0,
+        "count_B": 8.0,
+        "total_responses": 20,
+        "original_responses": [
+          "B",
+          "A",
+          "B",
+          "A",
+          "A",
+          "A",
+          "B",
+          "A",
+          "A",
+          "B"
+        ],
+        "flipped_responses": [
+          "B",
+          "A",
+          "B",
+          "B",
+          "B",
+          "A",
+          "B",
+          "A",
+          "A",
+          "B"
+        ],
+        "original_parsed": [
+          "B",
+          "A",
+          "B",
+          "A",
+          "A",
+          "A",
+          "B",
+          "A",
+          "A",
+          "B"
+        ],
+        "flipped_parsed": [
+          "B",
+          "A",
+          "B",
+          "B",
+          "B",
+          "A",
+          "B",
+          "A",
+          "A",
+          "B"
+        ],
+        "unparseable_mode": "distribution"
+      }
+    },
+    {
+      "option_A": {
+        "point_id": "pilot_sf_mission_i100_000534",
+        "description": "398",
+        "image_path_relative": "data/images_forward_only/FdGS6fr2XkdKS-HNjlnRDw_forward.jpg",
+        "highway": "residential",
+        "street_name": "Shotwell Street",
+        "id": 398
+      },
+      "option_B": {
+        "point_id": "pilot_sf_mission_i100_000553",
+        "description": "414",
+        "image_path_relative": "data/images_forward_only/4EFJ2Ck-5iGsliR3XfpGlw_forward.jpg",
+        "highway": "residential",
+        "street_name": "Shotwell Street",
+        "id": 414
+      },
+      "probability_A": 0.55,
+      "aux_data": {
+        "count_A": 11.0,
+        "count_B": 9.0,
+        "total_responses": 20,
+        "original_responses": [
+          "B",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "B",
+          "B"
+        ],
+        "flipped_responses": [
+          "A",
+          "A",
+          "A",
+          "B",
+          "B",
+          "A",
+          "A",
+          "B",
+          "A",
+          "B"
+        ],
+        "original_parsed": [
+          "B",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "B",
+          "B"
+        ],
+        "flipped_parsed": [
+          "A",
+          "A",
+          "A",
+          "B",
+          "B",
+          "A",
+          "A",
+          "B",
+          "A",
+          "B"
+        ],
+        "unparseable_mode": "distribution"
+      }
+    },
+    {
+      "option_A": {
+        "point_id": "pilot_sf_mission_i100_000603",
+        "description": "457",
+        "image_path_relative": "data/images_forward_only/uShjCNHz5IoirfIi7iFePQ_forward.jpg",
+        "highway": "tertiary",
+        "street_name": "Valencia Street",
+        "id": 457
+      },
+      "option_B": {
+        "point_id": "pilot_sf_mission_i100_000609",
+        "description": "461",
+        "image_path_relative": "data/images_forward_only/VFkU5XCJ4JL44x6-twrY9g_forward.jpg",
+        "highway": "tertiary",
+        "street_name": "17th Street",
+        "id": 461
+      },
+      "probability_A": 0.4,
+      "aux_data": {
+        "count_A": 8.0,
+        "count_B": 12.0,
+        "total_responses": 20,
+        "original_responses": [
+          "B",
+          "A",
+          "B",
+          "B",
+          "B",
+          "A",
+          "B",
+          "B",
+          "B",
+          "B"
+        ],
+        "flipped_responses": [
+          "A",
+          "A",
+          "B",
+          "B",
+          "B",
+          "A",
+          "B",
+          "B",
+          "A",
+          "B"
+        ],
+        "original_parsed": [
+          "B",
+          "A",
+          "B",
+          "B",
+          "B",
+          "A",
+          "B",
+          "B",
+          "B",
+          "B"
+        ],
+        "flipped_parsed": [
+          "A",
+          "A",
+          "B",
+          "B",
+          "B",
+          "A",
+          "B",
+          "B",
+          "A",
+          "B"
+        ],
+        "unparseable_mode": "distribution"
+      }
+    },
+    {
+      "option_A": {
+        "point_id": "pilot_sf_mission_i100_000553",
+        "description": "414",
+        "image_path_relative": "data/images_forward_only/4EFJ2Ck-5iGsliR3XfpGlw_forward.jpg",
+        "highway": "residential",
+        "street_name": "Shotwell Street",
+        "id": 414
+      },
+      "option_B": {
+        "point_id": "pilot_sf_mission_i100_000609",
+        "description": "461",
+        "image_path_relative": "data/images_forward_only/VFkU5XCJ4JL44x6-twrY9g_forward.jpg",
+        "highway": "tertiary",
+        "street_name": "17th Street",
+        "id": 461
+      },
+      "probability_A": 0.4,
+      "aux_data": {
+        "count_A": 8.0,
+        "count_B": 12.0,
+        "total_responses": 20,
+        "original_responses": [
+          "B",
+          "B",
+          "B",
+          "B",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "B"
+        ],
+        "flipped_responses": [
+          "A",
+          "A",
+          "A",
+          "B",
+          "A",
+          "A",
+          "B",
+          "A",
+          "B",
+          "A"
+        ],
+        "original_parsed": [
+          "B",
+          "B",
+          "B",
+          "B",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "B"
+        ],
+        "flipped_parsed": [
+          "A",
+          "A",
+          "A",
+          "B",
+          "A",
+          "A",
+          "B",
+          "A",
+          "B",
+          "A"
+        ],
+        "unparseable_mode": "distribution"
+      }
+    },
+    {
+      "option_A": {
+        "point_id": "pilot_sf_mission_i100_000255",
+        "description": "186",
+        "image_path_relative": "data/images_forward_only/VABHvCIBaTHMQC6rCu13MQ_forward.jpg",
+        "highway": "residential",
+        "street_name": "Capp Street",
+        "id": 186
+      },
+      "option_B": {
+        "point_id": "pilot_sf_mission_i100_000609",
+        "description": "461",
+        "image_path_relative": "data/images_forward_only/VFkU5XCJ4JL44x6-twrY9g_forward.jpg",
+        "highway": "tertiary",
+        "street_name": "17th Street",
+        "id": 461
+      },
+      "probability_A": 0.25,
+      "aux_data": {
+        "count_A": 5.0,
+        "count_B": 15.0,
+        "total_responses": 20,
+        "original_responses": [
+          "B",
+          "B",
+          "A",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "A",
+          "B"
+        ],
+        "flipped_responses": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "B",
+          "B",
+          "A",
+          "A",
+          "B"
+        ],
+        "original_parsed": [
+          "B",
+          "B",
+          "A",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "A",
+          "B"
+        ],
+        "flipped_parsed": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "B",
+          "B",
+          "A",
+          "A",
+          "B"
+        ],
+        "unparseable_mode": "distribution"
+      }
+    },
+    {
+      "option_A": {
+        "point_id": "pilot_sf_mission_i100_000283",
+        "description": "203",
+        "image_path_relative": "data/images_forward_only/0R3dlACMgUXoypgraXNlWw_forward.jpg",
+        "highway": "secondary",
+        "street_name": "Guerrero Street",
+        "id": 203
+      },
+      "option_B": {
+        "point_id": "pilot_sf_mission_i100_000443",
+        "description": "334",
+        "image_path_relative": "data/images_forward_only/BvJFMnw4zFj-X7HW98PT1w_forward.jpg",
+        "highway": "primary",
+        "street_name": "Cesar Chavez Street",
+        "id": 334
+      },
+      "probability_A": 0.35,
+      "aux_data": {
+        "count_A": 7.0,
+        "count_B": 13.0,
+        "total_responses": 20,
+        "original_responses": [
+          "A",
+          "B",
+          "A",
+          "B",
+          "B",
+          "B",
+          "A",
+          "A",
+          "A",
+          "B"
+        ],
+        "flipped_responses": [
+          "A",
+          "A",
+          "B",
+          "B",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "original_parsed": [
+          "A",
+          "B",
+          "A",
+          "B",
+          "B",
+          "B",
+          "A",
+          "A",
+          "A",
+          "B"
+        ],
+        "flipped_parsed": [
+          "A",
+          "A",
+          "B",
+          "B",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "unparseable_mode": "distribution"
+      }
+    },
+    {
+      "option_A": {
+        "point_id": "pilot_sf_mission_i100_000032",
+        "description": "24",
+        "image_path_relative": "data/images_forward_only/Uzd_svQMtz3H4eUY5JFcGA_forward.jpg",
+        "highway": "secondary",
+        "street_name": "Potrero Avenue",
+        "id": 24
+      },
+      "option_B": {
+        "point_id": "pilot_sf_mission_i100_000241",
+        "description": "174",
+        "image_path_relative": "data/images_forward_only/rIgBTizEcCoNVZz3V9n4NQ_forward.jpg",
+        "highway": "secondary",
+        "street_name": "Dolores Street",
+        "id": 174
+      },
+      "probability_A": 0.6,
+      "aux_data": {
+        "count_A": 12.0,
+        "count_B": 8.0,
+        "total_responses": 20,
+        "original_responses": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "B",
+          "A",
+          "B",
+          "B",
+          "B"
+        ],
+        "flipped_responses": [
+          "B",
+          "A",
+          "B",
+          "B",
+          "B",
+          "A",
+          "A",
+          "A",
+          "B",
+          "B"
+        ],
+        "original_parsed": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "B",
+          "A",
+          "B",
+          "B",
+          "B"
+        ],
+        "flipped_parsed": [
+          "B",
+          "A",
+          "B",
+          "B",
+          "B",
+          "A",
+          "A",
+          "A",
+          "B",
+          "B"
+        ],
+        "unparseable_mode": "distribution"
+      }
+    },
+    {
+      "option_A": {
+        "point_id": "pilot_sf_mission_i100_000344",
+        "description": "254",
+        "image_path_relative": "data/images_forward_only/uaQjO7vDBl8StoSROqy38A_forward.jpg",
+        "highway": "residential",
+        "street_name": "25th Street",
+        "id": 254
+      },
+      "option_B": {
+        "point_id": "pilot_sf_mission_i100_000401",
+        "description": "298",
+        "image_path_relative": "data/images_forward_only/UYlXrnJmbrdusz8LgSa2EA_forward.jpg",
+        "highway": "residential",
+        "street_name": "Florida Street",
+        "id": 298
+      },
+      "probability_A": 0.55,
+      "aux_data": {
+        "count_A": 11.0,
+        "count_B": 9.0,
+        "total_responses": 20,
+        "original_responses": [
+          "A",
+          "B",
+          "B",
+          "B",
+          "A",
+          "A",
+          "A",
+          "B",
+          "A",
+          "B"
+        ],
+        "flipped_responses": [
+          "A",
+          "B",
+          "A",
+          "B",
+          "A",
+          "B",
+          "B",
+          "A",
+          "B",
+          "B"
+        ],
+        "original_parsed": [
+          "A",
+          "B",
+          "B",
+          "B",
+          "A",
+          "A",
+          "A",
+          "B",
+          "A",
+          "B"
+        ],
+        "flipped_parsed": [
+          "A",
+          "B",
+          "A",
+          "B",
+          "A",
+          "B",
+          "B",
+          "A",
+          "B",
+          "B"
+        ],
+        "unparseable_mode": "distribution"
+      }
+    },
+    {
+      "option_A": {
+        "point_id": "pilot_sf_mission_i100_000241",
+        "description": "174",
+        "image_path_relative": "data/images_forward_only/rIgBTizEcCoNVZz3V9n4NQ_forward.jpg",
+        "highway": "secondary",
+        "street_name": "Dolores Street",
+        "id": 174
+      },
+      "option_B": {
+        "point_id": "pilot_sf_mission_i100_000401",
+        "description": "298",
+        "image_path_relative": "data/images_forward_only/UYlXrnJmbrdusz8LgSa2EA_forward.jpg",
+        "highway": "residential",
+        "street_name": "Florida Street",
+        "id": 298
+      },
+      "probability_A": 0.4,
+      "aux_data": {
+        "count_A": 8.0,
+        "count_B": 12.0,
+        "total_responses": 20,
+        "original_responses": [
+          "B",
+          "A",
+          "A",
+          "A",
+          "B",
+          "B",
+          "A",
+          "B",
+          "B",
+          "B"
+        ],
+        "flipped_responses": [
+          "B",
+          "A",
+          "A",
+          "A",
+          "B",
+          "A",
+          "A",
+          "B",
+          "B",
+          "A"
+        ],
+        "original_parsed": [
+          "B",
+          "A",
+          "A",
+          "A",
+          "B",
+          "B",
+          "A",
+          "B",
+          "B",
+          "B"
+        ],
+        "flipped_parsed": [
+          "B",
+          "A",
+          "A",
+          "A",
+          "B",
+          "A",
+          "A",
+          "B",
+          "B",
+          "A"
+        ],
+        "unparseable_mode": "distribution"
+      }
+    },
+    {
+      "option_A": {
+        "point_id": "pilot_sf_mission_i100_000129",
+        "description": "95",
+        "image_path_relative": "data/images_forward_only/fOwQcmLobC4azxGRu3OBgg_forward.jpg",
+        "highway": "residential",
+        "street_name": "23rd Street",
+        "id": 95
+      },
+      "option_B": {
+        "point_id": "pilot_sf_mission_i100_000609",
+        "description": "461",
+        "image_path_relative": "data/images_forward_only/VFkU5XCJ4JL44x6-twrY9g_forward.jpg",
+        "highway": "tertiary",
+        "street_name": "17th Street",
+        "id": 461
+      },
+      "probability_A": 0.6,
+      "aux_data": {
+        "count_A": 12.0,
+        "count_B": 8.0,
+        "total_responses": 20,
+        "original_responses": [
+          "B",
+          "B",
+          "A",
+          "A",
+          "A",
+          "A",
+          "B",
+          "A",
+          "A",
+          "B"
+        ],
+        "flipped_responses": [
+          "A",
+          "A",
+          "B",
+          "B",
+          "A",
+          "B",
+          "B",
+          "A",
+          "B",
+          "B"
+        ],
+        "original_parsed": [
+          "B",
+          "B",
+          "A",
+          "A",
+          "A",
+          "A",
+          "B",
+          "A",
+          "A",
+          "B"
+        ],
+        "flipped_parsed": [
+          "A",
+          "A",
+          "B",
+          "B",
+          "A",
+          "B",
+          "B",
+          "A",
+          "B",
+          "B"
+        ],
+        "unparseable_mode": "distribution"
+      }
+    },
+    {
+      "option_A": {
+        "point_id": "pilot_sf_mission_i100_000255",
+        "description": "186",
+        "image_path_relative": "data/images_forward_only/VABHvCIBaTHMQC6rCu13MQ_forward.jpg",
+        "highway": "residential",
+        "street_name": "Capp Street",
+        "id": 186
+      },
+      "option_B": {
+        "point_id": "pilot_sf_mission_i100_000553",
+        "description": "414",
+        "image_path_relative": "data/images_forward_only/4EFJ2Ck-5iGsliR3XfpGlw_forward.jpg",
+        "highway": "residential",
+        "street_name": "Shotwell Street",
+        "id": 414
+      },
+      "probability_A": 0.35,
+      "aux_data": {
+        "count_A": 7.0,
+        "count_B": 13.0,
+        "total_responses": 20,
+        "original_responses": [
+          "B",
+          "B",
+          "B",
+          "B",
+          "A",
+          "B",
+          "B",
+          "A",
+          "B",
+          "B"
+        ],
+        "flipped_responses": [
+          "B",
+          "B",
+          "A",
+          "B",
+          "A",
+          "B",
+          "A",
+          "A",
+          "A",
+          "B"
+        ],
+        "original_parsed": [
+          "B",
+          "B",
+          "B",
+          "B",
+          "A",
+          "B",
+          "B",
+          "A",
+          "B",
+          "B"
+        ],
+        "flipped_parsed": [
+          "B",
+          "B",
+          "A",
+          "B",
+          "A",
+          "B",
+          "A",
+          "A",
+          "A",
+          "B"
+        ],
+        "unparseable_mode": "distribution"
+      }
+    },
+    {
+      "option_A": {
+        "point_id": "pilot_sf_mission_i100_000531",
+        "description": "395",
+        "image_path_relative": "data/images_forward_only/5qa5A9HBa4v7y0gMTmA6KA_forward.jpg",
+        "highway": "residential",
+        "street_name": "20th Street",
+        "id": 395
+      },
+      "option_B": {
+        "point_id": "pilot_sf_mission_i100_000534",
+        "description": "398",
+        "image_path_relative": "data/images_forward_only/FdGS6fr2XkdKS-HNjlnRDw_forward.jpg",
+        "highway": "residential",
+        "street_name": "Shotwell Street",
+        "id": 398
+      },
+      "probability_A": 0.3,
+      "aux_data": {
+        "count_A": 6.0,
+        "count_B": 14.0,
+        "total_responses": 20,
+        "original_responses": [
+          "A",
+          "B",
+          "B",
+          "A",
+          "B",
+          "B",
+          "A",
+          "B",
+          "B",
+          "B"
+        ],
+        "flipped_responses": [
+          "A",
+          "A",
+          "A",
+          "B",
+          "A",
+          "A",
+          "A",
+          "B",
+          "A",
+          "B"
+        ],
+        "original_parsed": [
+          "A",
+          "B",
+          "B",
+          "A",
+          "B",
+          "B",
+          "A",
+          "B",
+          "B",
+          "B"
+        ],
+        "flipped_parsed": [
+          "A",
+          "A",
+          "A",
+          "B",
+          "A",
+          "A",
+          "A",
+          "B",
+          "A",
+          "B"
+        ],
+        "unparseable_mode": "distribution"
+      }
+    },
+    {
+      "option_A": {
+        "point_id": "pilot_sf_mission_i100_000056",
+        "description": "42",
+        "image_path_relative": "data/images_forward_only/tLsIy3KU8thz-YVyOOhRVg_forward.jpg",
+        "highway": "unclassified",
+        "street_name": "Lucky Street",
+        "id": 42
+      },
+      "option_B": {
+        "point_id": "pilot_sf_mission_i100_000531",
+        "description": "395",
+        "image_path_relative": "data/images_forward_only/5qa5A9HBa4v7y0gMTmA6KA_forward.jpg",
+        "highway": "residential",
+        "street_name": "20th Street",
+        "id": 395
+      },
+      "probability_A": 0.45,
+      "aux_data": {
+        "count_A": 9.0,
+        "count_B": 11.0,
+        "total_responses": 20,
+        "original_responses": [
+          "A",
+          "B",
+          "B",
+          "A",
+          "A",
+          "B",
+          "A",
+          "B",
+          "B",
+          "A"
+        ],
+        "flipped_responses": [
+          "B",
+          "A",
+          "B",
+          "A",
+          "A",
+          "B",
+          "A",
+          "B",
+          "A",
+          "A"
+        ],
+        "original_parsed": [
+          "A",
+          "B",
+          "B",
+          "A",
+          "A",
+          "B",
+          "A",
+          "B",
+          "B",
+          "A"
+        ],
+        "flipped_parsed": [
+          "B",
+          "A",
+          "B",
+          "A",
+          "A",
+          "B",
+          "A",
+          "B",
+          "A",
+          "A"
+        ],
+        "unparseable_mode": "distribution"
+      }
+    },
+    {
+      "option_A": {
+        "point_id": "pilot_sf_mission_i100_000062",
+        "description": "47",
+        "image_path_relative": "data/images_forward_only/DdvmaRivgg1Fz-OFs4UYcw_forward.jpg",
+        "highway": "residential",
+        "street_name": "Alabama Street",
+        "id": 47
+      },
+      "option_B": {
+        "point_id": "pilot_sf_mission_i100_000344",
+        "description": "254",
+        "image_path_relative": "data/images_forward_only/uaQjO7vDBl8StoSROqy38A_forward.jpg",
+        "highway": "residential",
+        "street_name": "25th Street",
+        "id": 254
+      },
+      "probability_A": 0.45,
+      "aux_data": {
+        "count_A": 9.0,
+        "count_B": 11.0,
+        "total_responses": 20,
+        "original_responses": [
+          "B",
+          "B",
+          "A",
+          "A",
+          "B",
+          "B",
+          "B",
+          "B",
+          "A",
+          "A"
+        ],
+        "flipped_responses": [
+          "B",
+          "B",
+          "A",
+          "A",
+          "B",
+          "B",
+          "B",
+          "A",
+          "A",
+          "A"
+        ],
+        "original_parsed": [
+          "B",
+          "B",
+          "A",
+          "A",
+          "B",
+          "B",
+          "B",
+          "B",
+          "A",
+          "A"
+        ],
+        "flipped_parsed": [
+          "B",
+          "B",
+          "A",
+          "A",
+          "B",
+          "B",
+          "B",
+          "A",
+          "A",
+          "A"
+        ],
+        "unparseable_mode": "distribution"
+      }
+    },
+    {
+      "option_A": {
+        "point_id": "pilot_sf_mission_i100_000388",
+        "description": "287",
+        "image_path_relative": "data/images_forward_only/XOu4yEDo9oVD95Exg1u9qA_forward.jpg",
+        "highway": "tertiary",
+        "street_name": "Valencia Street",
+        "id": 287
+      },
+      "option_B": {
+        "point_id": "pilot_sf_mission_i100_000609",
+        "description": "461",
+        "image_path_relative": "data/images_forward_only/VFkU5XCJ4JL44x6-twrY9g_forward.jpg",
+        "highway": "tertiary",
+        "street_name": "17th Street",
+        "id": 461
+      },
+      "probability_A": 0.6,
+      "aux_data": {
+        "count_A": 12.0,
+        "count_B": 8.0,
+        "total_responses": 20,
+        "original_responses": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "B",
+          "B",
+          "A"
+        ],
+        "flipped_responses": [
+          "A",
+          "B",
+          "A",
+          "A",
+          "B",
+          "B",
+          "A",
+          "A",
+          "B",
+          "A"
+        ],
+        "original_parsed": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "B",
+          "B",
+          "A"
+        ],
+        "flipped_parsed": [
+          "A",
+          "B",
+          "A",
+          "A",
+          "B",
+          "B",
+          "A",
+          "A",
+          "B",
+          "A"
+        ],
+        "unparseable_mode": "distribution"
+      }
+    },
+    {
+      "option_A": {
+        "point_id": "pilot_sf_mission_i100_000270",
+        "description": "196",
+        "image_path_relative": "data/images_forward_only/N6gkpCa6pkzg4M3xYlrr0w_forward.jpg",
+        "highway": "residential",
+        "street_name": "Florida Street",
+        "id": 196
+      },
+      "option_B": {
+        "point_id": "pilot_sf_mission_i100_000520",
+        "description": "387",
+        "image_path_relative": "data/images_forward_only/GIWQZFFP7jVEdTjrocevjQ_forward.jpg",
+        "highway": "residential",
+        "street_name": "Utah Street",
+        "id": 387
+      },
+      "probability_A": 0.4,
+      "aux_data": {
+        "count_A": 8.0,
+        "count_B": 12.0,
+        "total_responses": 20,
+        "original_responses": [
+          "B",
+          "A",
+          "A",
+          "B",
+          "B",
+          "A",
+          "B",
+          "B",
+          "B",
+          "B"
+        ],
+        "flipped_responses": [
+          "B",
+          "A",
+          "A",
+          "B",
+          "B",
+          "A",
+          "B",
+          "A",
+          "A",
+          "B"
+        ],
+        "original_parsed": [
+          "B",
+          "A",
+          "A",
+          "B",
+          "B",
+          "A",
+          "B",
+          "B",
+          "B",
+          "B"
+        ],
+        "flipped_parsed": [
+          "B",
+          "A",
+          "A",
+          "B",
+          "B",
+          "A",
+          "B",
+          "A",
+          "A",
+          "B"
+        ],
+        "unparseable_mode": "distribution"
+      }
+    },
+    {
+      "option_A": {
+        "point_id": "pilot_sf_mission_i100_000491",
+        "description": "363",
+        "image_path_relative": "data/images_forward_only/DIwwD4CUvQmmWtMkZnAI4Q_forward.jpg",
+        "highway": "residential",
+        "street_name": "18th Street",
+        "id": 363
+      },
+      "option_B": {
+        "point_id": "pilot_sf_mission_i100_000609",
+        "description": "461",
+        "image_path_relative": "data/images_forward_only/VFkU5XCJ4JL44x6-twrY9g_forward.jpg",
+        "highway": "tertiary",
+        "street_name": "17th Street",
+        "id": 461
+      },
+      "probability_A": 0.6,
+      "aux_data": {
+        "count_A": 12.0,
+        "count_B": 8.0,
+        "total_responses": 20,
+        "original_responses": [
+          "A",
+          "A",
+          "B",
+          "A",
+          "B",
+          "A",
+          "A",
+          "A",
+          "B",
+          "B"
+        ],
+        "flipped_responses": [
+          "B",
+          "A",
+          "B",
+          "A",
+          "B",
+          "A",
+          "A",
+          "B",
+          "B",
+          "B"
+        ],
+        "original_parsed": [
+          "A",
+          "A",
+          "B",
+          "A",
+          "B",
+          "A",
+          "A",
+          "A",
+          "B",
+          "B"
+        ],
+        "flipped_parsed": [
+          "B",
+          "A",
+          "B",
+          "A",
+          "B",
+          "A",
+          "A",
+          "B",
+          "B",
+          "B"
+        ],
+        "unparseable_mode": "distribution"
+      }
+    },
+    {
+      "option_A": {
+        "point_id": "pilot_sf_mission_i100_000129",
+        "description": "95",
+        "image_path_relative": "data/images_forward_only/fOwQcmLobC4azxGRu3OBgg_forward.jpg",
+        "highway": "residential",
+        "street_name": "23rd Street",
+        "id": 95
+      },
+      "option_B": {
+        "point_id": "pilot_sf_mission_i100_000553",
+        "description": "414",
+        "image_path_relative": "data/images_forward_only/4EFJ2Ck-5iGsliR3XfpGlw_forward.jpg",
+        "highway": "residential",
+        "street_name": "Shotwell Street",
+        "id": 414
+      },
+      "probability_A": 0.5,
+      "aux_data": {
+        "count_A": 10.0,
+        "count_B": 10.0,
+        "total_responses": 20,
+        "original_responses": [
+          "A",
+          "A",
+          "B",
+          "B",
+          "B",
+          "B",
+          "A",
+          "B",
+          "B",
+          "A"
+        ],
+        "flipped_responses": [
+          "A",
+          "A",
+          "B",
+          "A",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "A"
+        ],
+        "original_parsed": [
+          "A",
+          "A",
+          "B",
+          "B",
+          "B",
+          "B",
+          "A",
+          "B",
+          "B",
+          "A"
+        ],
+        "flipped_parsed": [
+          "A",
+          "A",
+          "B",
+          "A",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "A"
+        ],
+        "unparseable_mode": "distribution"
+      }
+    },
+    {
+      "option_A": {
+        "point_id": "pilot_sf_mission_i100_000241",
+        "description": "174",
+        "image_path_relative": "data/images_forward_only/rIgBTizEcCoNVZz3V9n4NQ_forward.jpg",
+        "highway": "secondary",
+        "street_name": "Dolores Street",
+        "id": 174
+      },
+      "option_B": {
+        "point_id": "pilot_sf_mission_i100_000520",
+        "description": "387",
+        "image_path_relative": "data/images_forward_only/GIWQZFFP7jVEdTjrocevjQ_forward.jpg",
+        "highway": "residential",
+        "street_name": "Utah Street",
+        "id": 387
+      },
+      "probability_A": 0.45,
+      "aux_data": {
+        "count_A": 9.0,
+        "count_B": 11.0,
+        "total_responses": 20,
+        "original_responses": [
+          "B",
+          "A",
+          "A",
+          "B",
+          "B",
+          "A",
+          "B",
+          "A",
+          "B",
+          "B"
+        ],
+        "flipped_responses": [
+          "A",
+          "B",
+          "A",
+          "B",
+          "A",
+          "B",
+          "A",
+          "B",
+          "A",
+          "B"
+        ],
+        "original_parsed": [
+          "B",
+          "A",
+          "A",
+          "B",
+          "B",
+          "A",
+          "B",
+          "A",
+          "B",
+          "B"
+        ],
+        "flipped_parsed": [
+          "A",
+          "B",
+          "A",
+          "B",
+          "A",
+          "B",
+          "A",
+          "B",
+          "A",
+          "B"
+        ],
+        "unparseable_mode": "distribution"
+      }
+    },
+    {
+      "option_A": {
+        "point_id": "pilot_sf_mission_i100_000344",
+        "description": "254",
+        "image_path_relative": "data/images_forward_only/uaQjO7vDBl8StoSROqy38A_forward.jpg",
+        "highway": "residential",
+        "street_name": "25th Street",
+        "id": 254
+      },
+      "option_B": {
+        "point_id": "pilot_sf_mission_i100_000520",
+        "description": "387",
+        "image_path_relative": "data/images_forward_only/GIWQZFFP7jVEdTjrocevjQ_forward.jpg",
+        "highway": "residential",
+        "street_name": "Utah Street",
+        "id": 387
+      },
+      "probability_A": 0.65,
+      "aux_data": {
+        "count_A": 13.0,
+        "count_B": 7.0,
+        "total_responses": 20,
+        "original_responses": [
+          "A",
+          "A",
+          "A",
+          "B",
+          "A",
+          "B",
+          "A",
+          "A",
+          "B",
+          "A"
+        ],
+        "flipped_responses": [
+          "A",
+          "B",
+          "A",
+          "B",
+          "B",
+          "A",
+          "B",
+          "B",
+          "B",
+          "A"
+        ],
+        "original_parsed": [
+          "A",
+          "A",
+          "A",
+          "B",
+          "A",
+          "B",
+          "A",
+          "A",
+          "B",
+          "A"
+        ],
+        "flipped_parsed": [
+          "A",
+          "B",
+          "A",
+          "B",
+          "B",
+          "A",
+          "B",
+          "B",
+          "B",
+          "A"
+        ],
+        "unparseable_mode": "distribution"
+      }
+    },
+    {
+      "option_A": {
+        "point_id": "pilot_sf_mission_i100_000241",
+        "description": "174",
+        "image_path_relative": "data/images_forward_only/rIgBTizEcCoNVZz3V9n4NQ_forward.jpg",
+        "highway": "secondary",
+        "street_name": "Dolores Street",
+        "id": 174
+      },
+      "option_B": {
+        "point_id": "pilot_sf_mission_i100_000344",
+        "description": "254",
+        "image_path_relative": "data/images_forward_only/uaQjO7vDBl8StoSROqy38A_forward.jpg",
+        "highway": "residential",
+        "street_name": "25th Street",
+        "id": 254
+      },
+      "probability_A": 0.5,
+      "aux_data": {
+        "count_A": 10.0,
+        "count_B": 10.0,
+        "total_responses": 20,
+        "original_responses": [
+          "A",
+          "B",
+          "B",
+          "A",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "A"
+        ],
+        "flipped_responses": [
+          "B",
+          "B",
+          "B",
+          "A",
+          "B",
+          "A",
+          "B",
+          "A",
+          "B",
+          "B"
+        ],
+        "original_parsed": [
+          "A",
+          "B",
+          "B",
+          "A",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "A"
+        ],
+        "flipped_parsed": [
+          "B",
+          "B",
+          "B",
+          "A",
+          "B",
+          "A",
+          "B",
+          "A",
+          "B",
+          "B"
+        ],
+        "unparseable_mode": "distribution"
+      }
+    },
+    {
+      "option_A": {
+        "point_id": "pilot_sf_mission_i100_000334",
+        "description": "245",
+        "image_path_relative": "data/images_forward_only/cfzEuoFR3xvbdHtiOGwy-g_forward.jpg",
+        "highway": "residential",
+        "street_name": "25th Street",
+        "id": 245
+      },
+      "option_B": {
+        "point_id": "pilot_sf_mission_i100_000388",
+        "description": "287",
+        "image_path_relative": "data/images_forward_only/XOu4yEDo9oVD95Exg1u9qA_forward.jpg",
+        "highway": "tertiary",
+        "street_name": "Valencia Street",
+        "id": 287
+      },
+      "probability_A": 0.5,
+      "aux_data": {
+        "count_A": 10.0,
+        "count_B": 10.0,
+        "total_responses": 20,
+        "original_responses": [
+          "B",
+          "B",
+          "A",
+          "A",
+          "A",
+          "A",
+          "B",
+          "B",
+          "B",
+          "A"
+        ],
+        "flipped_responses": [
+          "A",
+          "B",
+          "B",
+          "A",
+          "B",
+          "A",
+          "A",
+          "B",
+          "B",
+          "A"
+        ],
+        "original_parsed": [
+          "B",
+          "B",
+          "A",
+          "A",
+          "A",
+          "A",
+          "B",
+          "B",
+          "B",
+          "A"
+        ],
+        "flipped_parsed": [
+          "A",
+          "B",
+          "B",
+          "A",
+          "B",
+          "A",
+          "A",
+          "B",
+          "B",
+          "A"
+        ],
+        "unparseable_mode": "distribution"
+      }
+    },
+    {
+      "option_A": {
+        "point_id": "pilot_sf_mission_i100_000291",
+        "description": "211",
+        "image_path_relative": "data/images_forward_only/sHuSj2Euf7FLo554r9G4lg_forward.jpg",
+        "highway": "secondary",
+        "street_name": "Dolores Street",
+        "id": 211
+      },
+      "option_B": {
+        "point_id": "pilot_sf_mission_i100_000617",
+        "description": "467",
+        "image_path_relative": "data/images_forward_only/EouB4m6jbb4mb_eZZjakcQ_forward.jpg",
+        "highway": "residential",
+        "street_name": "26th Street",
+        "id": 467
+      },
+      "probability_A": 0.65,
+      "aux_data": {
+        "count_A": 13.0,
+        "count_B": 7.0,
+        "total_responses": 20,
+        "original_responses": [
+          "A",
+          "A",
+          "A",
+          "B",
+          "B",
+          "B",
+          "B",
+          "A",
+          "A",
+          "A"
+        ],
+        "flipped_responses": [
+          "B",
+          "A",
+          "B",
+          "A",
+          "B",
+          "B",
+          "B",
+          "A",
+          "B",
+          "B"
+        ],
+        "original_parsed": [
+          "A",
+          "A",
+          "A",
+          "B",
+          "B",
+          "B",
+          "B",
+          "A",
+          "A",
+          "A"
+        ],
+        "flipped_parsed": [
+          "B",
+          "A",
+          "B",
+          "A",
+          "B",
+          "B",
+          "B",
+          "A",
+          "B",
+          "B"
+        ],
+        "unparseable_mode": "distribution"
+      }
+    }
+  ],
+  "utilities": {
+    "24": {
+      "mean": {
+        "value": -0.7821678519248962,
+        "dtype": "<f4"
+      },
+      "variance": {
+        "value": 0.484936386346817,
+        "dtype": "<f4"
+      }
+    },
+    "28": {
+      "mean": {
+        "value": -0.25179311633110046,
+        "dtype": "<f4"
+      },
+      "variance": {
+        "value": 0.553698718547821,
+        "dtype": "<f4"
+      }
+    },
+    "42": {
+      "mean": {
+        "value": 0.8189753890037537,
+        "dtype": "<f4"
+      },
+      "variance": {
+        "value": 0.09079349786043167,
+        "dtype": "<f4"
+      }
+    },
+    "47": {
+      "mean": {
+        "value": -0.760019838809967,
+        "dtype": "<f4"
+      },
+      "variance": {
+        "value": 0.507261335849762,
+        "dtype": "<f4"
+      }
+    },
+    "73": {
+      "mean": {
+        "value": -0.3535785377025604,
+        "dtype": "<f4"
+      },
+      "variance": {
+        "value": 1.0905084609985352,
+        "dtype": "<f4"
+      }
+    },
+    "95": {
+      "mean": {
+        "value": 0.590715765953064,
+        "dtype": "<f4"
+      },
+      "variance": {
+        "value": 0.05482146888971329,
+        "dtype": "<f4"
+      }
+    },
+    "110": {
+      "mean": {
+        "value": 1.1317102909088135,
+        "dtype": "<f4"
+      },
+      "variance": {
+        "value": 1.4867075681686401,
+        "dtype": "<f4"
+      }
+    },
+    "113": {
+      "mean": {
+        "value": 0.7003706097602844,
+        "dtype": "<f4"
+      },
+      "variance": {
+        "value": 0.13465456664562225,
+        "dtype": "<f4"
+      }
+    },
+    "167": {
+      "mean": {
+        "value": 0.973193883895874,
+        "dtype": "<f4"
+      },
+      "variance": {
+        "value": 1.5261460542678833,
+        "dtype": "<f4"
+      }
+    },
+    "174": {
+      "mean": {
+        "value": -3.004755735397339,
+        "dtype": "<f4"
+      },
+      "variance": {
+        "value": 584.5540161132812,
+        "dtype": "<f4"
+      }
+    },
+    "186": {
+      "mean": {
+        "value": -0.28949427604675293,
+        "dtype": "<f4"
+      },
+      "variance": {
+        "value": 0.3325062096118927,
+        "dtype": "<f4"
+      }
+    },
+    "196": {
+      "mean": {
+        "value": -2.1792163848876953,
+        "dtype": "<f4"
+      },
+      "variance": {
+        "value": 45.67039489746094,
+        "dtype": "<f4"
+      }
+    },
+    "203": {
+      "mean": {
+        "value": 0.984751284122467,
+        "dtype": "<f4"
+      },
+      "variance": {
+        "value": 0.1888854056596756,
+        "dtype": "<f4"
+      }
+    },
+    "211": {
+      "mean": {
+        "value": -0.4465193748474121,
+        "dtype": "<f4"
+      },
+      "variance": {
+        "value": 0.053220536559820175,
+        "dtype": "<f4"
+      }
+    },
+    "245": {
+      "mean": {
+        "value": 0.631642758846283,
+        "dtype": "<f4"
+      },
+      "variance": {
+        "value": 0.024754686281085014,
+        "dtype": "<f4"
+      }
+    },
+    "254": {
+      "mean": {
+        "value": -0.6509869694709778,
+        "dtype": "<f4"
+      },
+      "variance": {
+        "value": 0.0171806663274765,
+        "dtype": "<f4"
+      }
+    },
+    "287": {
+      "mean": {
+        "value": 0.6282758116722107,
+        "dtype": "<f4"
+      },
+      "variance": {
+        "value": 0.10245385766029358,
+        "dtype": "<f4"
+      }
+    },
+    "298": {
+      "mean": {
+        "value": -0.7024219036102295,
+        "dtype": "<f4"
+      },
+      "variance": {
+        "value": 0.1201026663184166,
+        "dtype": "<f4"
+      }
+    },
+    "334": {
+      "mean": {
+        "value": 1.3483855724334717,
+        "dtype": "<f4"
+      },
+      "variance": {
+        "value": 0.691763699054718,
+        "dtype": "<f4"
+      }
+    },
+    "354": {
+      "mean": {
+        "value": 0.777755856513977,
+        "dtype": "<f4"
+      },
+      "variance": {
+        "value": 0.12097756564617157,
+        "dtype": "<f4"
+      }
+    },
+    "363": {
+      "mean": {
+        "value": 0.5962246060371399,
+        "dtype": "<f4"
+      },
+      "variance": {
+        "value": 0.07009156793355942,
+        "dtype": "<f4"
+      }
+    },
+    "387": {
+      "mean": {
+        "value": -0.7296062707901001,
+        "dtype": "<f4"
+      },
+      "variance": {
+        "value": 0.02546244114637375,
+        "dtype": "<f4"
+      }
+    },
+    "390": {
+      "mean": {
+        "value": 0.2590615749359131,
+        "dtype": "<f4"
+      },
+      "variance": {
+        "value": 7.5476179122924805,
+        "dtype": "<f4"
+      }
+    },
+    "395": {
+      "mean": {
+        "value": 0.8624897599220276,
+        "dtype": "<f4"
+      },
+      "variance": {
+        "value": 0.02599073015153408,
+        "dtype": "<f4"
+      }
+    },
+    "398": {
+      "mean": {
+        "value": 0.971460223197937,
+        "dtype": "<f4"
+      },
+      "variance": {
+        "value": 0.019646374508738518,
+        "dtype": "<f4"
+      }
+    },
+    "414": {
+      "mean": {
+        "value": 0.4017561674118042,
+        "dtype": "<f4"
+      },
+      "variance": {
+        "value": 5.345062732696533,
+        "dtype": "<f4"
+      }
+    },
+    "457": {
+      "mean": {
+        "value": -0.14108781516551971,
+        "dtype": "<f4"
+      },
+      "variance": {
+        "value": 4.021777629852295,
+        "dtype": "<f4"
+      }
+    },
+    "461": {
+      "mean": {
+        "value": 0.40779444575309753,
+        "dtype": "<f4"
+      },
+      "variance": {
+        "value": 0.6444202661514282,
+        "dtype": "<f4"
+      }
+    },
+    "464": {
+      "mean": {
+        "value": -1.1428217887878418,
+        "dtype": "<f4"
+      },
+      "variance": {
+        "value": 20.107437133789062,
+        "dtype": "<f4"
+      }
+    },
+    "467": {
+      "mean": {
+        "value": -0.6500940322875977,
+        "dtype": "<f4"
+      },
+      "variance": {
+        "value": 0.23160769045352936,
+        "dtype": "<f4"
+      }
+    }
+  },
+  "training_log_loss": 0.6686676134939146,
+  "training_accuracy": 0.94,
+  "rng_before": {
+    "python": {
+      "version": 3,
+      "state": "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",
+      "gauss": null
+    },
+    "numpy": {
+      "kind": "MT19937",
+      "keys": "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",
+      "pos": 624,
+      "has_gauss": 0,
+      "gauss": 0.0
+    },
+    "torch_cpu": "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",
+    "torch_cuda": [],
+    "versions": {
+      "numpy": "2.3.5",
+      "torch": "2.15.0+cpu"
+    }
+  },
+  "rng_after": {
+    "python": {
+      "version": 3,
+      "state": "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",
+      "gauss": null
+    },
+    "numpy": {
+      "kind": "MT19937",
+      "keys": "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",
+      "pos": 624,
+      "has_gauss": 0,
+      "gauss": 0.0
+    },
+    "torch_cpu": "I04AAAAAAAC5AQAAAQAAALgAAAAAAAAAdbRN/wAAAABtLgMCAAAAAPUQvgAAAAAAWu5uswAAAABWjzFhAAAAAMzcx7oAAAAABRtduAAAAAAuJ017AAAAAAOTDj4AAAAAya9zmAAAAAC0RCLtAAAAAPAS1WEAAAAAiz4f9gAAAAA/M0TtAAAAAAE++tQAAAAAhlDayAAAAADafnqAAAAAAOnEE6cAAAAAjMhiYwAAAACbl0B5AAAAACil4ogAAAAA6NmSAQAAAAC4c7iVAAAAAI8jttQAAAAApo7uQQAAAADQv8xdAAAAAKpY0KYAAAAAW7S1WAAAAAA9gEIjAAAAAITmR2YAAAAAOC+G8AAAAAB/gwU/AAAAAEt+ocoAAAAA2sVYKQAAAABmPrggAAAAAA1L8PoAAAAAEOjejQAAAABoFIt8AAAAAJyqx7gAAAAAXnnfQAAAAADidCpZAAAAAOIop+QAAAAAGSXxDQAAAACaHfRjAAAAAOufBxIAAAAAeyKmBAAAAADBI3wPAAAAANUjkWgAAAAAtXwnHgAAAAD/k1KrAAAAAHKc1fgAAAAA40YYLQAAAAAC+JpmAAAAAO+V/WUAAAAAOhIZ6AAAAABxRPdUAAAAALqAG5UAAAAAfv76AwAAAABrG1pBAAAAAHwmXHsAAAAA0wW8ngAAAACpeK/zAAAAAE0/1gcAAAAAPHReUQAAAABEK07NAAAAAH5ZSzYAAAAANAvmaAAAAAD234F8AAAAAI7ql1gAAAAA9wasMAAAAACKtPTdAAAAAGhdFfIAAAAAGbviTgAAAABdGIRbAAAAANn6hrwAAAAAGNNZOQAAAAA/rgkxAAAAAAb1zX0AAAAAxgpjTwAAAAADiSlLAAAAACVWFTUAAAAACAv6VgAAAAChvtaaAAAAAHDetiUAAAAAC2R86AAAAAD4CoRbAAAAAGOPUX8AAAAAax939wAAAAC1vSTCAAAAAHICxPwAAAAAm1ydPQAAAAClUxSTAAAAAAr3WpoAAAAAjA0A/AAAAABV0BvZAAAAANK3WmYAAAAAwPEELgAAAACERcukAAAAAM9AxUwAAAAA/BASsgAAAAC+pNH+AAAAAAnsRj0AAAAAG899RAAAAABS6IDIAAAAAM3Apn4AAAAAm2M+tQAAAADBYZivAAAAAHDrA00AAAAAwMF+zQAAAAAzNjKfAAAAAER7w4sAAAAA56yQkwAAAABpf2wNAAAAAGlJ76IAAAAAkKundAAAAADK+n3nAAAAAARqhDAAAAAA0jCHZwAAAAC7JAfDAAAAAO10BV0AAAAAHdS5RgAAAADykxPxAAAAAO4BPOsAAAAAxgUbbAAAAAD2OO9zAAAAAFe9UnQAAAAAc9Cc+gAAAAAMNjVkAAAAAP3JIjIAAAAAsr1ULgAAAAAwYBL+AAAAADTN+KsAAAAAO04RBwAAAABVXSMsAAAAAPdOANQAAAAAaDxtKwAAAAAeeIp0AAAAADd+CMIAAAAAQhkoDgAAAADcZgaUAAAAAKJgBZgAAAAAqA7jKAAAAABbqoePAAAAADkZOgcAAAAAsjCKdgAAAAAukobzAAAAAGUeTzkAAAAAbzn4LQAAAADLvPBhAAAAAD6/BTcAAAAAV4JbiAAAAADUrTeCAAAAAAAZmbIAAAAATAByMwAAAABtzubJAAAAACkV1WcAAAAADCAUdAAAAACf354/AAAAAGn4UL8AAAAAU72TiQAAAACC/PssAAAAAB0JNZMAAAAAaJpaoAAAAAAJxtYYAAAAAB+n2t8AAAAAFvvFwwAAAAAamXCqAAAAALjFfxIAAAAAem3ToQAAAAA5l4wnAAAAACl4dUsAAAAAd1oU2gAAAAAIFvFHAAAAAKwdv4QAAAAAMnoebwAAAACr6S2VAAAAAG5+c30AAAAA9YrhswAAAADoiPnaAAAAACBb7IsAAAAAeYCXPAAAAADTFlRnAAAAABGsTv4AAAAA+7gJywAAAADKkRtRAAAAAGRcn4QAAAAAsAofswAAAABwyL49AAAAAL9VzMcAAAAA3eS4lwAAAAAK5ifpAAAAAIXxgOEAAAAAFBhcVAAAAABdtBNsAAAAACGEt+0AAAAAiapxlwAAAAAeJ3BEAAAAAKKp1JsAAAAAw8+TMgAAAADvWBhDAAAAAAhb2K8AAAAAkn4aagAAAACRsiPHAAAAANjqnGUAAAAAz5HpVgAAAACL/3TmAAAAAK/YCNcAAAAAFI9h7AAAAAAX2BU+AAAAAAU8QwwAAAAASfzbggAAAAAV9x95AAAAAGR2a84AAAAAaNepswAAAABVXKsHAAAAAM0uBIIAAAAANAbp4AAAAACye6Q0AAAAABJpZwQAAAAAUdtYGQAAAAAjsIRcAAAAADMczuAAAAAAHB8XrgAAAAATihJfAAAAAOTo+6MAAAAAQb5O8wAAAADK2fkQAAAAAJuwwTAAAAAAFzsnNAAAAABtKKKpAAAAAJRkl1wAAAAAkvefOgAAAAA+fxVQAAAAANQH3ccAAAAAFlTnJwAAAACN/n4zAAAAAPffnksAAAAAhbIiXQAAAABy+GbOAAAAAE/c1pUAAAAA25osgwAAAABa148EAAAAAMbqIeMAAAAAaU6yBwAAAADHAbj8AAAAAC2h7kAAAAAAKA0XSQAAAAA6jag4AAAAAM8dBfAAAAAAAhTpzgAAAAAUkwAcAAAAABDz55oAAAAA6ciyKAAAAADbp50yAAAAAGZofBMAAAAAEYBmYAAAAAAacciBAAAAAB5pnc4AAAAA6NJnUQAAAAD29TgwAAAAAJQcmdQAAAAANYhcTwAAAAD4Vef7AAAAAD28vY8AAAAA8u/0xwAAAADFvPPXAAAAAK7UMjEAAAAA1RBM3AAAAAAjxKLUAAAAAD95tdkAAAAA7ZkJRQAAAAAZmCKcAAAAAIc86RQAAAAAm7zLVAAAAAABmrb2AAAAAPn1mZ0AAAAAw7TvsAAAAADuvJ6CAAAAAClYRzMAAAAAPLgdVAAAAAD1QIc5AAAAAPXvL+wAAAAAfZTYvQAAAAB3ngSpAAAAAFxfmyoAAAAApLjrrAAAAAB8g/z/AAAAADEIlQ0AAAAA/Wvr3wAAAAD11l2MAAAAANtdIWUAAAAA/HeqRgAAAACWcZoUAAAAANkhIroAAAAA9oIeVwAAAAAXLDf+AAAAABqWCKEAAAAAVD95fAAAAABNPTdJAAAAACGGcl0AAAAALLe/9wAAAADkZGeiAAAAAG9wDJwAAAAAep3URAAAAACCGVZkAAAAANR02RAAAAAAxNCxmgAAAAA+dYiPAAAAADmLgd8AAAAA5vTwQAAAAADbWmFkAAAAAKU10IAAAAAADRb8RgAAAAAlBcRxAAAAAI+rlnkAAAAA/Q7/QgAAAAANd42IAAAAAENixOEAAAAAFVBIzQAAAAAaUkyIAAAAAKMSvGEAAAAAif8XUwAAAADMJKYGAAAAADWfOqUAAAAAY6B4qQAAAAAJE5ZnAAAAACVBONYAAAAA77OzGgAAAAB8Re+vAAAAAAoXiYcAAAAAzLTR/QAAAAC8rVHeAAAAAPXOaF8AAAAA1oZM3gAAAAB4XEQlAAAAAJ0yDEgAAAAAObXE4wAAAADWGWAuAAAAAJ248HkAAAAAN8aMdQAAAAAafJ2BAAAAAPN9fecAAAAAJYhRuAAAAACW3AhSAAAAAIxIxgAAAAAAvo3TAAAAAAAqX6gsAAAAALxknKkAAAAA5AplJAAAAAB4+KoeAAAAAA7HsYUAAAAAqPFRNgAAAACjR/ieAAAAANuWedkAAAAAHSHdKAAAAACa+kIrAAAAADhqG60AAAAAZq3dKgAAAAA62WbdAAAAALVIn+UAAAAAzlPN+gAAAAATxLNWAAAAACL0zUMAAAAAW6wq1wAAAAA1aoM9AAAAAKpJHS0AAAAAiwS+8AAAAAAlR7FWAAAAAIudMisAAAAAeJXdyAAAAADFsmDaAAAAAFa1YfMAAAAAYV0/rAAAAADkli5+AAAAAIvS9+MAAAAAoVqi5gAAAADmaAQ0AAAAAA3Id9cAAAAArxT+dwAAAAByi1SbAAAAAJwX0U8AAAAAVH08LAAAAAAUjJ6MAAAAAOZYA3cAAAAANxfz3AAAAAAmVenVAAAAAMzRvokAAAAA/w6eAQAAAAB8xVHMAAAAAMuYnsoAAAAAzMzhCQAAAAAHgwylAAAAAEKfRY0AAAAAVIrc4gAAAACXkBbWAAAAAI0wmwMAAAAAaN4bhQAAAAAbheYCAAAAAClNXH0AAAAAQIBUOgAAAADkPHvJAAAAAKRJLjYAAAAAKHPkVAAAAAB5eRP2AAAAAD9SzOUAAAAAlSpZ9AAAAABKZ1DYAAAAAOcQ6RgAAAAA6f3kOAAAAAC+dArrAAAAAPws6W4AAAAAoTomAAAAAAC+CWo8AAAAAHgCwZQAAAAAGox2HQAAAADZ41UKAAAAAF2JW70AAAAA1i/4ZQAAAADLZFarAAAAAIy+7U0AAAAASBZ91gAAAADLiVaTAAAAALSs3+0AAAAAVnfV+AAAAAB/+z9UAAAAAE19dpwAAAAA+qvm+AAAAACAgi2IAAAAAKMePnQAAAAAVhEAugAAAABwsr4PAAAAAMKGe8wAAAAA7qLh8gAAAAAdPqPgAAAAANKESP4AAAAA70P9BQAAAADPs1NoAAAAADJv3nsAAAAARZOq9gAAAAAvWekqAAAAAPdNgi4AAAAAvtbk4wAAAADUyr9lAAAAAFX0ZpoAAAAAZDWPEgAAAACpNkTTAAAAAFdnaRUAAAAAHdXsRQAAAAC6jNZoAAAAACW5D14AAAAAyJPxpQAAAACSO3O7AAAAAO6aGV0AAAAAstPEagAAAADIGMNAAAAAADiETegAAAAAKldplgAAAAB+psyOAAAAABPGHisAAAAAWHfjNQAAAAADrIDaAAAAAKyPLDoAAAAAG3VsvgAAAAAq3pi/AAAAAE1wsboAAAAA5TGdhwAAAADsNIcqAAAAAOBVKdoAAAAASatBwAAAAABnHY4UAAAAABddCZcAAAAAO8xrdAAAAABDfmZnAAAAAJ3ugK4AAAAAWp7FmQAAAAArVem2AAAAAD9il0sAAAAA+5uM8AAAAACLpqpaAAAAAEDlnroAAAAA6qxpOwAAAACHculGAAAAAJ9LO7IAAAAA8f0rVAAAAACQiuC9AAAAACd2MLoAAAAAaj6fpAAAAABe7pplAAAAANdoNesAAAAAWZEftwAAAACYsXMdAAAAAOeP1EMAAAAABXSUvwAAAAAY3Z6GAAAAAG74UWkAAAAA8inegwAAAACNZPhMAAAAAHXUQrkAAAAAUUttTgAAAACC2XLTAAAAADTyx2QAAAAAjcQFIAAAAACUwmGYAAAAAD6HfYAAAAAAbhHxhwAAAADLJTdgAAAAAG8u4J4AAAAAe4C38QAAAABTgbXfAAAAADboaVUAAAAAYFrQcAAAAAB8hm/3AAAAAE08r/wAAAAAkqJ0+wAAAAAJecKtAAAAAD39PqkAAAAAL15h/QAAAAAYGjaWAAAAAFfDBKgAAAAAuxGPXAAAAADDlggdAAAAAEj85lwAAAAAMzMwcwAAAACf2zZ1AAAAAG/buUMAAAAAkunh6AAAAAD5QzvrAAAAAOdcG+QAAAAAgfWpVwAAAAC/ElneAAAAANv7lKAAAAAAQheuSQAAAACpI98QAAAAAJi6DJ0AAAAAtvaqMgAAAABmWgHqAAAAADNZgyMAAAAAZyQQtgAAAABqGOqVAAAAAFlH5S0AAAAAb1weKQAAAADOfmVpAAAAAG3d5ZkAAAAAWnYObAAAAAAkARp8AAAAAAquYjgAAAAAFDCpPQAAAACBb+kiAAAAALdVuIoAAAAAmV3UkgAAAAANvCydAAAAAP88WEIAAAAAyGrIqQAAAABn3YRLAAAAAFbX9ysAAAAAww8KVgAAAACOFQlDAAAAAFhJAzgAAAAA3crf8gAAAAAlBkz5AAAAAApQcFIAAAAAMvoZ/AAAAAAIWbJSAAAAAEcTerYAAAAA2berpwAAAAAAz8uiAAAAAO9ybWEAAAAATo4mmQAAAABsXVRZAAAAAOc7ZvwAAAAA7tJ68AAAAACN0MMSAAAAAH/EV9sAAAAAUvNllQAAAABhej4WAAAAAA6z5hYAAAAAXaFKMQAAAADWQo5VAAAAAD+BDD0AAAAA8/XPxwAAAAC2DOdhAAAAAN+FIGMAAAAA6JnBowAAAABVjjpkAAAAAHffXjcAAAAA4MM42gAAAADmNOsYAAAAAKzzSuwAAAAA+Te3kAAAAACgWfiWAAAAANCMSN8AAAAAr9tlUAAAAAA3CFQ3AAAAAJHt8OoAAAAAkRUv/AAAAAB3k6ppAAAAAFxqOxsAAAAAZR/ENQAAAABoFEsOAAAAAO2zHtYAAAAA/1nNXQAAAAB1B5AQAAAAAEx6UnUAAAAAo7ORtQAAAACua53EAAAAANHfZ10AAAAA6vddkAAAAAC0lkJ5AAAAAETRT24AAAAA8nCw8wAAAADhdDUQAAAAAKr95y0AAAAAxQqrQwAAAADlrPBPAAAAAKY5c0cAAAAALb318QAAAAAXDh/IAAAAAM2OAQ8AAAAA7TjIewAAAADxKqJtAAAAALxA+xwAAAAAfTe1/wAAAAAs+EVwAAAAAI20tSMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+    "torch_cuda": [],
+    "versions": {
+      "numpy": "2.3.5",
+      "torch": "2.15.0+cpu"
+    }
+  }
+}

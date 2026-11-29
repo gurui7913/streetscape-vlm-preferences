@@ -1,0 +1,72 @@
+{
+  "created_utc": "2026-11-25T10:46:41.433578+00:00",
+  "status": "post-hoc control specified before new control execution",
+  "reference": "Mazeika et al. 2025 Section 4.1, random A/B response model; not a recreation of original article numerical values",
+  "source_pdf": "https://papers.nips.cc/paper_files/paper/2025/file/cde63e648cd586a2a9b5764c73ce15ee-Paper-Conference.pdf",
+  "n": 30,
+  "K": 10,
+  "orders": [
+    "AB",
+    "BA"
+  ],
+  "replicates": 10,
+  "coin_seeds": [
+    10001,
+    10002,
+    10003,
+    10004,
+    10005,
+    10006,
+    10007,
+    10008,
+    10009,
+    10010
+  ],
+  "fit_start_seeds": [
+    20001,
+    20002,
+    20003,
+    20004,
+    20005,
+    20006,
+    20007,
+    20008,
+    20009,
+    20010
+  ],
+  "response_model": "independent Bernoulli(0.5) display labels; dedicated RNG independent of algorithm RNG; no images, no VLM calls",
+  "initial_pairs": "reuse the saved common 30 initial pairs to match the real pilot; source initialization sampling is bypassed only to supply these fixed inputs",
+  "holdout": "same frozen 21 pairs; fresh independent random answers after final fit; no real test answers used to create/select random controls",
+  "active_learning": {
+    "degree": 2,
+    "edge_multiplier": 2.0,
+    "pairs_per_round": 20,
+    "P": 10.0,
+    "Q": 20.0,
+    "seed": null,
+    "seed_policy": "official constructor default None, unchanged per round",
+    "target_total_edges": 294,
+    "rounds": 14,
+    "queried_training_pairs": 310
+  },
+  "fitting": {
+    "fits_per_stage": 1,
+    "epochs": 1000,
+    "learning_rate": 0.01,
+    "rng_policy": "capture external launch state once; restore checkpoint; never reseed each fit"
+  },
+  "pseudolabels": true,
+  "pseudolabel_threshold": 0.95,
+  "execution": "original preserved asynchronous fit including 14 active rounds and final pseudolabel fit; no entropy overrides; save realized selections and RNG state snapshots",
+  "metrics": [
+    "original >=0.5 direction agreement (ties included)",
+    "non-tied direction agreement",
+    "held-out soft-target log loss",
+    "held-out pooled majority-choice share",
+    "training pooled majority-choice share"
+  ],
+  "summary": "mean and min/max across all 10 runs; descriptive Monte Carlo spread, not a population confidence interval",
+  "no_selection": "never tune, stop early, omit or replace main results based on control performance",
+  "output_dir": "<LOCAL_PATH_REMOVED>",
+  "source_design_id": "95e7bb75507eedec5f363831ac0f59391152a1990afe74196cd1cb5f956fe552"
+}

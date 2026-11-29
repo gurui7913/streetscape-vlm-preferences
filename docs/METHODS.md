@@ -1,0 +1,17 @@
+# Protocol and analysis
+
+Thirty spatially dispersed images were selected from 474 screened candidates in the San Francisco Mission District study area. This is a pilot sample, not a statistical representation of the region. There are 435 unordered pairs. Before collection, seed 42 reserved 21 (5% rounded down); those pair identities are shared across contexts and excluded from all training stages.
+
+The remaining 414 pairs were not preassigned as two random groups. The initial 30 pairs were shared; 14 active rounds added 20 new pairs each, resulting in 310 queried pairs and 104 remaining candidates per context. The actual initial graph and top-up procedure were retained without connectivity repair. Later selection favors the intersection of small utility-mean differences and low summed image-comparison counts, relaxing thresholds when necessary; exact realized selections are saved.
+
+Qwen2.5-VL-7B-Instruct, revision `cc594898137f460bfe9f0759e9844b3ce807cfb5`, was not fine-tuned. Each pair was queried ten times per AB/BA order, with fresh conversations, temperature 1, maximum ten new tokens, top-k 50, top-p 1 and repetition penalty 1.05. General is an unspecified-purpose baseline. The utilitarian and leisure sentences are in the archived prompt module. Equal distance/time and the rest of the comparison wording are shared.
+
+Display labels are mapped back to image IDs. The original parser and `distribution` aggregation are used for the primary proportions: each unparseable answer contributes half a count per image. These imputed counts are not model-stated indifference. Strict order summaries use valid A/B strings separately in each order.
+
+For each image, the Thurstonian model estimates a normal latent utility with mean mu and variance sigma squared. Pair probability is Phi((mu_i - mu_j) / sqrt(var_i + var_j + 1e-5)); the small numerical stabilizer is part of the implementation. Mean utilities determine rank. The original Adam fitter minimizes mean binary cross-entropy over pair proportions for 1,000 epochs at learning rate 0.01, normalizing utilities and using one random initialization per stage. Utility variance is a statistical parameter, not visual-recognition confidence.
+
+After 310 queried pairs, the final observed-only fit screens 104 remaining candidates. Pairs with winner probability at least 0.95 receive hard 1/0 labels; 60, 58 and 62 are added for the three contexts. All observed pairs remain. Final refitting uses a fresh initialization, so its difference from observed-only fitting is not an isolated causal effect of inferred labels. No extra VLM responses are collected for inferred labels.
+
+All contexts' final utilities were frozen before held-out answers were collected. Prediction uses the original ≥0.5 direction rule and log loss clipped to [1e-5, 1-1e-5]. Observed ties and tie-excluded agreement are reported. Frozen general utilities are also evaluated on purpose-specific target answers; target data never recalibrate source parameters. There are no unseen images in this test.
+
+The random-response reference comprises ten full independent fair-coin response pipelines, each tested against its own independent random answers. Active selection follows each simulated trajectory. Ten is the locally chosen Monte Carlo repeat count, not a claim about the original Mazeika paper. The 60 additional CPU fits keep real graphs and pseudo-labels fixed while changing five initializations and two epoch budgets; they do not repeat active selection or replace main results.

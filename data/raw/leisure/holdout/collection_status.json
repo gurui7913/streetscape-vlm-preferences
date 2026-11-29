@@ -1,0 +1,11 @@
+{
+  "new_calls": 20,
+  "stored_calls": 420,
+  "expected_calls": 420,
+  "attempts": 20,
+  "complete": true,
+  "context": "leisure",
+  "round": 14,
+  "partition": "holdout",
+  "stop": null
+}

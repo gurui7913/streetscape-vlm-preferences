@@ -1,0 +1,9 @@
+{
+  "fits": 60,
+  "baselines": 15,
+  "all_epochs_completed": true,
+  "source_inputs_unchanged": true,
+  "model_calls": 0,
+  "gpu_used": false,
+  "completed_utc": "2026-11-25T07:54:41.332022+00:00"
+}

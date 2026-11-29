@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite the version or commit of this research artifact that you use."
+type: software
+title: "Streetscape Preferences of a Vision-Language Model: Consistency and Variation across Walking Contexts"
+authors:
+  - family-names: Gu
+    given-names: Rui
+repository-code: "https://github.com/gurui7913/streetscape-vlm-preferences"
+url: "https://github.com/gurui7913/streetscape-vlm-preferences"
+version: "1.0.0"
+date-released: "2026-11-29"
+license: MIT
+keywords:
+  - vision-language models
+  - streetscape preferences
+  - pairwise comparisons
+  - utility estimation
+  - walking purpose

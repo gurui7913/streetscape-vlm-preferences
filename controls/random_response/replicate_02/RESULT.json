@@ -1,0 +1,16 @@
+{
+  "replicate": 2,
+  "coin_seed": 10002,
+  "fit_start_seed": 20002,
+  "synthetic_answers": 6620,
+  "training_pairs": 310,
+  "holdout_pairs": 21,
+  "pseudolabel_pairs": 0,
+  "log_loss": 0.6976282280115854,
+  "accuracy": 0.5714285714285714,
+  "correct": 12,
+  "ties": 3,
+  "accuracy_excluding_ties": 0.5555555555555556,
+  "heldout_pooled_majority_share": 0.5857142857142856,
+  "training_pooled_majority_share": 0.5914516129032258
+}

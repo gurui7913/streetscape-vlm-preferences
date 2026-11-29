@@ -1,0 +1,12 @@
+{
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "executable": "<LOCAL_PATH_REMOVED>",
+  "torch": "2.15.0+cpu",
+  "numpy": "2.3.5",
+  "networkx": "3.7",
+  "platform": "Windows-11-10.0.22631-SP0",
+  "cuda_visible": "",
+  "threads": 1,
+  "note": "CPU environment differs from original Colab; not bitwise reproduction",
+  "started_utc": "2026-11-25T07:53:38.413455+00:00"
+}

@@ -1,0 +1,11 @@
+{
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "executable": "<LOCAL_PATH_REMOVED>",
+  "torch": "2.15.0+cpu",
+  "numpy": "2.3.5",
+  "gpu_used": false,
+  "model_calls": 0,
+  "note": "CPU environment differs from original Colab; independent simulated control, not a real-data replacement",
+  "protocol_sha256": "ec3e2e39f1f4615e262e2956c460b08a908eb7c917e7815189ec3ed7e5a0201c",
+  "script_sha256": "270ab3894e7c750e99608eb6310f06f873a4b5c0da903ce1a25de81917151768"
+}

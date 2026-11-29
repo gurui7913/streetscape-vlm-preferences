@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440"><rect width="1000" height="440" fill="white"/><g font-family="Times New Roman,serif" fill="#222">
+<text x="195.0" y="30" font-size="20" text-anchor="middle">(a) General</text>
+<line x1="65" y1="325" x2="325" y2="325" stroke="#222" stroke-width="1"/>
+<line x1="65" y1="65" x2="65" y2="325" stroke="#222" stroke-width="1"/>
+<line x1="65" y1="325" x2="325" y2="65" stroke="#888" stroke-width="1"/>
+<line x1="195.0" y1="65" x2="195.0" y2="325" stroke="#bbb" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="65" y1="195.0" x2="325" y2="195.0" stroke="#bbb" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="65" y="345" font-size="14" text-anchor="middle">0.0</text>
+<text x="53" y="330" font-size="14" text-anchor="end">0.0</text>
+<text x="195.0" y="345" font-size="14" text-anchor="middle">0.5</text>
+<text x="53" y="200.0" font-size="14" text-anchor="end">0.5</text>
+<text x="325" y="345" font-size="14" text-anchor="middle">1.0</text>
+<text x="53" y="70" font-size="14" text-anchor="end">1.0</text>
+<circle cx="65.0" cy="324.99566078186035" r="3.6" fill="#326582"/>
+<path d="M 195.0 183.21057629585266 L 203.0 191.21057629585266 L 195.0 199.21057629585266 L 187.0 191.21057629585266 Z" fill="white" stroke="#222" stroke-width="2"/>
+<text x="75" y="113" font-size="15" text-anchor="start">Observed tie</text>
+<text x="75" y="131" font-size="15" text-anchor="start">10–10 choices</text>
+<line x1="145" y1="139" x2="189.0" y2="182.21057629585266" stroke="#222" stroke-width="1"/>
+<circle cx="208.0" cy="210.08346319198608" r="3.6" fill="#bd652f"/>
+<circle cx="143.0" cy="226.06888711452484" r="3.6" fill="#326582"/>
+<circle cx="65.0" cy="324.9884235858917" r="3.6" fill="#326582"/>
+<circle cx="182.0" cy="193.59415531158447" r="3.6" fill="#bd652f"/>
+<circle cx="65.0" cy="317.73355305194855" r="3.6" fill="#326582"/>
+<circle cx="312.0" cy="65.00260353088379" r="3.6" fill="#326582"/>
+<circle cx="104.0" cy="272.66203224658966" r="3.6" fill="#326582"/>
+<circle cx="208.0" cy="162.6863694190979" r="3.6" fill="#326582"/>
+<circle cx="312.0" cy="119.85819339752197" r="3.6" fill="#326582"/>
+<circle cx="130.0" cy="292.4608772993088" r="3.6" fill="#326582"/>
+<circle cx="65.0" cy="324.9974000000657" r="3.6" fill="#326582"/>
+<circle cx="143.0" cy="282.852166891098" r="3.6" fill="#326582"/>
+<circle cx="78.0" cy="319.0599203109741" r="3.6" fill="#326582"/>
+<circle cx="65.0" cy="306.41773998737335" r="3.6" fill="#326582"/>
+<circle cx="312.0" cy="137.04397678375244" r="3.6" fill="#326582"/>
+<circle cx="325.0" cy="65.17372369766235" r="3.6" fill="#326582"/>
+<circle cx="312.0" cy="104.42870855331421" r="3.6" fill="#326582"/>
+<circle cx="104.0" cy="250.95690667629242" r="3.6" fill="#326582"/>
+<circle cx="286.0" cy="92.52872824668884" r="3.6" fill="#326582"/>
+<text x="195.0" y="375" font-size="17" text-anchor="middle">Observed choice proportion</text>
+<text x="515.0" y="30" font-size="20" text-anchor="middle">(b) Utilitarian</text>
+<line x1="385" y1="325" x2="645" y2="325" stroke="#222" stroke-width="1"/>
+<line x1="385" y1="65" x2="385" y2="325" stroke="#222" stroke-width="1"/>
+<line x1="385" y1="325" x2="645" y2="65" stroke="#888" stroke-width="1"/>
+<line x1="515.0" y1="65" x2="515.0" y2="325" stroke="#bbb" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="385" y1="195.0" x2="645" y2="195.0" stroke="#bbb" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="385" y="345" font-size="14" text-anchor="middle">0.0</text>
+<text x="373" y="330" font-size="14" text-anchor="end">0.0</text>
+<text x="515.0" y="345" font-size="14" text-anchor="middle">0.5</text>
+<text x="373" y="200.0" font-size="14" text-anchor="end">0.5</text>
+<text x="645" y="345" font-size="14" text-anchor="middle">1.0</text>
+<text x="373" y="70" font-size="14" text-anchor="end">1.0</text>
+<circle cx="385.0" cy="324.43036139011383" r="3.6" fill="#326582"/>
+<path d="M 515.0 183.1188793182373 L 523.0 191.1188793182373 L 515.0 199.1188793182373 L 507.0 191.1188793182373 Z" fill="white" stroke="#222" stroke-width="2"/>
+<text x="395" y="113" font-size="15" text-anchor="start">Observed tie</text>
+<text x="395" y="131" font-size="15" text-anchor="start">10–10 choices</text>
+<line x1="465" y1="139" x2="509.0" y2="182.1188793182373" stroke="#222" stroke-width="1"/>
+<circle cx="528.0" cy="200.4254949092865" r="3.6" fill="#bd652f"/>
+<circle cx="463.0" cy="222.14873671531677" r="3.6" fill="#326582"/>
+<circle cx="385.0" cy="324.8966258764267" r="3.6" fill="#326582"/>
+<circle cx="502.0" cy="190.74821710586548" r="3.6" fill="#bd652f"/>
+<circle cx="385.0" cy="311.09007835388184" r="3.6" fill="#326582"/>
+<circle cx="632.0" cy="65.00988721847534" r="3.6" fill="#326582"/>
+<circle cx="437.0" cy="293.69471073150635" r="3.6" fill="#326582"/>
+<circle cx="528.0" cy="162.36873865127563" r="3.6" fill="#326582"/>
+<circle cx="632.0" cy="97.54365563392639" r="3.6" fill="#326582"/>
+<circle cx="450.0" cy="281.39460802078247" r="3.6" fill="#326582"/>
+<circle cx="385.0" cy="324.9974000000657" r="3.6" fill="#326582"/>
+<circle cx="463.0" cy="230.01491010189056" r="3.6" fill="#326582"/>
+<circle cx="398.0" cy="324.98190701007843" r="3.6" fill="#326582"/>
+<circle cx="385.0" cy="312.76407122612" r="3.6" fill="#326582"/>
+<circle cx="619.0" cy="151.36916160583496" r="3.6" fill="#326582"/>
+<circle cx="645.0" cy="65.53408026695251" r="3.6" fill="#326582"/>
+<circle cx="632.0" cy="96.72882795333862" r="3.6" fill="#326582"/>
+<circle cx="424.0" cy="253.44720721244812" r="3.6" fill="#326582"/>
+<circle cx="606.0" cy="113.73972535133362" r="3.6" fill="#326582"/>
+<text x="515.0" y="375" font-size="17" text-anchor="middle">Observed choice proportion</text>
+<text x="835.0" y="30" font-size="20" text-anchor="middle">(c) Leisure</text>
+<line x1="705" y1="325" x2="965" y2="325" stroke="#222" stroke-width="1"/>
+<line x1="705" y1="65" x2="705" y2="325" stroke="#222" stroke-width="1"/>
+<line x1="705" y1="325" x2="965" y2="65" stroke="#888" stroke-width="1"/>
+<line x1="835.0" y1="65" x2="835.0" y2="325" stroke="#bbb" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="705" y1="195.0" x2="965" y2="195.0" stroke="#bbb" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="705" y="345" font-size="14" text-anchor="middle">0.0</text>
+<text x="693" y="330" font-size="14" text-anchor="end">0.0</text>
+<text x="835.0" y="345" font-size="14" text-anchor="middle">0.5</text>
+<text x="693" y="200.0" font-size="14" text-anchor="end">0.5</text>
+<text x="965" y="345" font-size="14" text-anchor="middle">1.0</text>
+<text x="693" y="70" font-size="14" text-anchor="end">1.0</text>
+<circle cx="705.0" cy="324.9946069717407" r="3.6" fill="#326582"/>
+<path d="M 835.0 176.30497407913208 L 843.0 184.30497407913208 L 835.0 192.30497407913208 L 827.0 184.30497407913208 Z" fill="white" stroke="#222" stroke-width="2"/>
+<text x="715" y="113" font-size="15" text-anchor="start">Observed tie</text>
+<text x="715" y="131" font-size="15" text-anchor="start">10–10 choices</text>
+<line x1="785" y1="139" x2="829.0" y2="175.30497407913208" stroke="#222" stroke-width="1"/>
+<circle cx="848.0" cy="177.53580927848816" r="3.6" fill="#326582"/>
+<circle cx="822.0" cy="221.2578797340393" r="3.6" fill="#326582"/>
+<circle cx="705.0" cy="324.9974000000657" r="3.6" fill="#326582"/>
+<circle cx="809.0" cy="204.23860609531403" r="3.6" fill="#326582"/>
+<circle cx="705.0" cy="314.47698533535004" r="3.6" fill="#326582"/>
+<circle cx="965.0" cy="65.23224115371704" r="3.6" fill="#326582"/>
+<circle cx="731.0" cy="300.9406316280365" r="3.6" fill="#326582"/>
+<circle cx="861.0" cy="158.460590839386" r="3.6" fill="#326582"/>
+<circle cx="939.0" cy="80.713951587677" r="3.6" fill="#326582"/>
+<circle cx="744.0" cy="266.10348999500275" r="3.6" fill="#326582"/>
+<circle cx="705.0" cy="324.9974000000657" r="3.6" fill="#326582"/>
+<circle cx="783.0" cy="288.6293864250183" r="3.6" fill="#326582"/>
+<circle cx="718.0" cy="323.2213234901428" r="3.6" fill="#326582"/>
+<circle cx="705.0" cy="314.3896508216858" r="3.6" fill="#326582"/>
+<circle cx="913.0" cy="117.8030776977539" r="3.6" fill="#326582"/>
+<circle cx="952.0" cy="65.15153169631958" r="3.6" fill="#326582"/>
+<circle cx="952.0" cy="126.70158982276917" r="3.6" fill="#326582"/>
+<circle cx="783.0" cy="276.42010509967804" r="3.6" fill="#326582"/>
+<circle cx="926.0" cy="87.64500021934509" r="3.6" fill="#326582"/>
+<text x="835.0" y="375" font-size="17" text-anchor="middle">Observed choice proportion</text>
+<text x="18" y="200" transform="rotate(-90 18 200)" font-size="18" text-anchor="middle">Predicted choice probability</text>
+<text x="500" y="423" font-size="16" text-anchor="middle">Blue: direction agrees    Orange: direction differs    Hollow diamond: observed tie</text>
+</g></svg>

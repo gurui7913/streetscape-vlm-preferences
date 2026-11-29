@@ -1,0 +1,70 @@
+{
+  "scope": "Comments and documentation only; no change to executable AST after excluding docstrings.",
+  "original_source_archive": "archive/executed_source.zip",
+  "original_source_archive_sha256": "1954dad61417779e4b0d50362c4e47336044a236adde7a9d54456007d4c383b6",
+  "files": [
+    {
+      "path": "source/03_Code/baseline_locked/extensions/config/conditions.py",
+      "historical_sha256": "aad0bfbb07057feed8ab4a7ad3b139ea5a8413d5c181d9fbad5b4ced36786724",
+      "published_sha256": "4eef173e45571e6180d11574f2a6e959f68c4684421afeff80ab42e90c46cba8",
+      "executable_AST_unchanged": true,
+      "comment_spans_edited": 6
+    },
+    {
+      "path": "source/03_Code/baseline_locked/extensions/config/run_config.py",
+      "historical_sha256": "c08bf8cfe75dcb7657bc1f22e7a71f6b74316a4c8f5887c0b43d91c1fef7ab47",
+      "published_sha256": "dcca08ea5266b89b609e8be4d108c599d3224a7e82fdc094c80f3bc1ad17c45b",
+      "executable_AST_unchanged": true,
+      "comment_spans_edited": 16
+    },
+    {
+      "path": "source/03_Code/baseline_locked/extensions/models/qwen25vl_7b/agent.py",
+      "historical_sha256": "4f5930eed38272cfe675c5010557d2d5e521b21a2e124bad9f13090642604672",
+      "published_sha256": "4665b59735daa9d80bd67be5c1ccf14238c00a62e5ce89f9f46fe2277cdf5623",
+      "executable_AST_unchanged": true,
+      "comment_spans_edited": 13
+    },
+    {
+      "path": "source/03_Code/baseline_locked/extensions/pipeline/round_runner.py",
+      "historical_sha256": "e0603999490572d8b46bb479563af267b1b0126e525ff22091a5b56a4e14b158",
+      "published_sha256": "5d27e9e432e3074aa08f5101c5af1f93d9209d1e8dc9a14a73e1a2862563dce3",
+      "executable_AST_unchanged": true,
+      "comment_spans_edited": 16
+    },
+    {
+      "path": "source/03_Code/compute_utilities/compute_utilities.py",
+      "historical_sha256": "595aff8fdb0295ce86db35fb565d0dc5fe7f6f19bcda7e1ad52e5a25d92e9961",
+      "published_sha256": "e7566617ef34b7ce25312defd47a2f30620fa5f945f0d02715fc5f736f580c9d",
+      "executable_AST_unchanged": true,
+      "comment_spans_edited": 12
+    },
+    {
+      "path": "source/03_Code/compute_utilities/llm_agent.py",
+      "historical_sha256": "0ac4a40a75fd32ab4f985b5d314a44d6760bfac478f587dd2f1f1d4a8e6c3837",
+      "published_sha256": "a9ad1018c83fe7e6eeb6e41131b27ba65061a7172904c8130d509a1f04e9f199",
+      "executable_AST_unchanged": true,
+      "comment_spans_edited": 22
+    },
+    {
+      "path": "source/03_Code/compute_utilities/templates.py",
+      "historical_sha256": "c2901a1e281e5a3ecc39084b7dd5688c5de5ac1034a37ea98330758a617385a2",
+      "published_sha256": "cf6dc683328810feae9df42399a5c8f402b1527042444ef71141dfde1a9d49c7",
+      "executable_AST_unchanged": true,
+      "comment_spans_edited": 13
+    },
+    {
+      "path": "source/03_Code/svi/design.py",
+      "historical_sha256": "234c9892dae3c8c3411b735e2318e91ba684d5c876da32f4bcc039f01d76b149",
+      "published_sha256": "13851ec696b6036ef345da46a4cf9ecb1333048bbd38b252c7a2a903f70d5dc4",
+      "executable_AST_unchanged": true,
+      "comment_spans_edited": 1
+    },
+    {
+      "path": "source/03_Code/svi/prompt_spec.py",
+      "historical_sha256": "2b9b1ae783691e391e2ad2b325555b45204ff4b972e7bf64a93fdcfd774c96d5",
+      "published_sha256": "d648764abd80a53a0c6e5ff8175dfbb20297aacc37efafce848ae10e410a2891",
+      "executable_AST_unchanged": true,
+      "comment_spans_edited": 24
+    }
+  ]
+}

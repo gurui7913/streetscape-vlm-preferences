@@ -1,0 +1,321 @@
+{
+  "kind": "new_cpu_fixed_data_refit",
+  "context": "general",
+  "graph": "observed",
+  "seed": 11,
+  "epochs": 1000,
+  "training_log_loss": 0.5335642972317688,
+  "training_accuracy": 0.9387096774193548,
+  "heldout_metrics": {
+    "log_loss": 0.3656220357828456,
+    "accuracy": 0.9047619047619048
+  },
+  "utilities": {
+    "24": {
+      "mean": {
+        "value": -1.2507208585739136,
+        "dtype": "<f4"
+      },
+      "variance": {
+        "value": 0.9829359650611877,
+        "dtype": "<f4"
+      }
+    },
+    "28": {
+      "mean": {
+        "value": -0.09606888145208359,
+        "dtype": "<f4"
+      },
+      "variance": {
+        "value": 0.4107700288295746,
+        "dtype": "<f4"
+      }
+    },
+    "42": {
+      "mean": {
+        "value": 0.32768017053604126,
+        "dtype": "<f4"
+      },
+      "variance": {
+        "value": 0.1900528520345688,
+        "dtype": "<f4"
+      }
+    },
+    "47": {
+      "mean": {
+        "value": -0.9671879410743713,
+        "dtype": "<f4"
+      },
+      "variance": {
+        "value": 0.45483890175819397,
+        "dtype": "<f4"
+      }
+    },
+    "73": {
+      "mean": {
+        "value": 0.8773021101951599,
+        "dtype": "<f4"
+      },
+      "variance": {
+        "value": 0.42015448212623596,
+        "dtype": "<f4"
+      }
+    },
+    "95": {
+      "mean": {
+        "value": -0.27498602867126465,
+        "dtype": "<f4"
+      },
+      "variance": {
+        "value": 0.17951248586177826,
+        "dtype": "<f4"
+      }
+    },
+    "110": {
+      "mean": {
+        "value": 0.5125828385353088,
+        "dtype": "<f4"
+      },
+      "variance": {
+        "value": 0.738947868347168,
+        "dtype": "<f4"
+      }
+    },
+    "113": {
+      "mean": {
+        "value": 0.8271347284317017,
+        "dtype": "<f4"
+      },
+      "variance": {
+        "value": 0.38985100388526917,
+        "dtype": "<f4"
+      }
+    },
+    "167": {
+      "mean": {
+        "value": -3.0661556720733643,
+        "dtype": "<f4"
+      },
+      "variance": {
+        "value": 0.07271827012300491,
+        "dtype": "<f4"
+      }
+    },
+    "174": {
+      "mean": {
+        "value": 1.2757338285446167,
+        "dtype": "<f4"
+      },
+      "variance": {
+        "value": 1.1401101350784302,
+        "dtype": "<f4"
+      }
+    },
+    "186": {
+      "mean": {
+        "value": 0.03835994377732277,
+        "dtype": "<f4"
+      },
+      "variance": {
+        "value": 0.5869864225387573,
+        "dtype": "<f4"
+      }
+    },
+    "196": {
+      "mean": {
+        "value": 0.06342536211013794,
+        "dtype": "<f4"
+      },
+      "variance": {
+        "value": 0.09694939106702805,
+        "dtype": "<f4"
+      }
+    },
+    "203": {
+      "mean": {
+        "value": 0.8623490929603577,
+        "dtype": "<f4"
+      },
+      "variance": {
+        "value": 0.5883268713951111,
+        "dtype": "<f4"
+      }
+    },
+    "211": {
+      "mean": {
+        "value": 1.0148204565048218,
+        "dtype": "<f4"
+      },
+      "variance": {
+        "value": 0.3615916967391968,
+        "dtype": "<f4"
+      }
+    },
+    "245": {
+      "mean": {
+        "value": 0.03657519444823265,
+        "dtype": "<f4"
+      },
+      "variance": {
+        "value": 0.16839566826820374,
+        "dtype": "<f4"
+      }
+    },
+    "254": {
+      "mean": {
+        "value": -0.10843502730131149,
+        "dtype": "<f4"
+      },
+      "variance": {
+        "value": 0.12402575463056564,
+        "dtype": "<f4"
+      }
+    },
+    "287": {
+      "mean": {
+        "value": 0.1583183854818344,
+        "dtype": "<f4"
+      },
+      "variance": {
+        "value": 0.310596227645874,
+        "dtype": "<f4"
+      }
+    },
+    "298": {
+      "mean": {
+        "value": 0.04087259620428085,
+        "dtype": "<f4"
+      },
+      "variance": {
+        "value": 0.2276524007320404,
+        "dtype": "<f4"
+      }
+    },
+    "334": {
+      "mean": {
+        "value": -2.5628581047058105,
+        "dtype": "<f4"
+      },
+      "variance": {
+        "value": 0.7447935938835144,
+        "dtype": "<f4"
+      }
+    },
+    "354": {
+      "mean": {
+        "value": 1.3513346910476685,
+        "dtype": "<f4"
+      },
+      "variance": {
+        "value": 0.4265996515750885,
+        "dtype": "<f4"
+      }
+    },
+    "363": {
+      "mean": {
+        "value": 0.444050133228302,
+        "dtype": "<f4"
+      },
+      "variance": {
+        "value": 0.13695625960826874,
+        "dtype": "<f4"
+      }
+    },
+    "387": {
+      "mean": {
+        "value": -0.2862386107444763,
+        "dtype": "<f4"
+      },
+      "variance": {
+        "value": 0.5799227952957153,
+        "dtype": "<f4"
+      }
+    },
+    "390": {
+      "mean": {
+        "value": 0.6843420267105103,
+        "dtype": "<f4"
+      },
+      "variance": {
+        "value": 0.32558414340019226,
+        "dtype": "<f4"
+      }
+    },
+    "395": {
+      "mean": {
+        "value": 0.4890959560871124,
+        "dtype": "<f4"
+      },
+      "variance": {
+        "value": 0.39366745948791504,
+        "dtype": "<f4"
+      }
+    },
+    "398": {
+      "mean": {
+        "value": -1.3193941116333008,
+        "dtype": "<f4"
+      },
+      "variance": {
+        "value": 1.8201640844345093,
+        "dtype": "<f4"
+      }
+    },
+    "414": {
+      "mean": {
+        "value": 0.41122087836265564,
+        "dtype": "<f4"
+      },
+      "variance": {
+        "value": 0.39060842990875244,
+        "dtype": "<f4"
+      }
+    },
+    "457": {
+      "mean": {
+        "value": 0.2758934795856476,
+        "dtype": "<f4"
+      },
+      "variance": {
+        "value": 0.33330437541007996,
+        "dtype": "<f4"
+      }
+    },
+    "461": {
+      "mean": {
+        "value": 0.5484346747398376,
+        "dtype": "<f4"
+      },
+      "variance": {
+        "value": 0.5770584344863892,
+        "dtype": "<f4"
+      }
+    },
+    "464": {
+      "mean": {
+        "value": -0.2720189094543457,
+        "dtype": "<f4"
+      },
+      "variance": {
+        "value": 0.4543873965740204,
+        "dtype": "<f4"
+      }
+    },
+    "467": {
+      "mean": {
+        "value": -0.035462576895952225,
+        "dtype": "<f4"
+      },
+      "variance": {
+        "value": 0.4822494089603424,
+        "dtype": "<f4"
+      }
+    }
+  },
+  "environment": {
+    "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+    "torch": "2.15.0+cpu",
+    "numpy": "2.3.5"
+  },
+  "warning": "No VLM inference or active selection was repeated. Original main fits are unchanged. Numerical equivalence across hardware/software is not guaranteed."
+}
