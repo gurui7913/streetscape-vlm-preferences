@@ -3,6 +3,7 @@ import ast
 import hashlib
 import importlib.util
 import json
+import re
 from pathlib import Path
 import unittest
 
@@ -15,12 +16,11 @@ def functions(path):
             if isinstance(n, ast.FunctionDef)}
 
 class ArchivalLayout(unittest.TestCase):
-    def test_relocated_files_keep_their_original_bytes(self):
-        manifest = json.loads((ROOT/'provenance/ARCHIVAL_REORGANIZATION.json').read_text())
-        for row in manifest['relocated_files']:
-            with self.subTest(path=row['archived_path']):
-                self.assertFalse((ROOT/row['original_path']).exists())
-                self.assertEqual(hashlib.sha256((ROOT/row['archived_path']).read_bytes()).hexdigest(), row['sha256'])
+    def test_public_source_uses_english_documentation(self):
+        han = re.compile(r'[\u3400-\u9fff]')
+        for path in (ROOT/'source').rglob('*.py'):
+            with self.subTest(path=path.relative_to(ROOT)):
+                self.assertIsNone(han.search(path.read_text(encoding='utf-8')))
 
     def test_active_metrics_keep_the_original_function_bodies(self):
         active = functions(CODE/'svi/analysis_metrics.py')

@@ -2,8 +2,7 @@
 
 The frozen experiment inserts a purpose sentence at the start of paragraph two.
 General walking leaves purpose unspecified. Wording, placement and generation
-settings are included in the prompt fingerprint. The historical local baseline
-is preserved in archive/executed_source.zip.
+settings are included in the prompt fingerprint. The baseline templates and frozen prompt configuration define the experimental wording.
 """
 
 from __future__ import annotations
@@ -59,11 +58,11 @@ _BODY_PARAGRAPH = (
 _REASSEMBLED = f"{_OPENING_SENTENCE}\n\n{_BODY_PARAGRAPH}"
 if _REASSEMBLED != multimodal_intro_default:
     raise ImportError(
-        "svi/prompt_spec.py 拆出的 general intro 跟 compute_utilities/templates.py 的 "
-        "multimodal_intro_default 不再逐字一致。\n"
-        f"  本模块拼出: {_REASSEMBLED!r}\n"
-        f"  原版常量 : {multimodal_intro_default!r}\n"
-        "请先确认原版文案是否被改动, 再决定是否同步本模块 —— 不要在不一致的状态下采集数据。"
+        "The general introduction in svi/prompt_spec.py and "
+        "multimodal_intro_default in compute_utilities/templates.py no longer match.\n"
+        f"  Reassembled text: {_REASSEMBLED!r}\n"
+        f"  Baseline text: {multimodal_intro_default!r}\n"
+        "Check the baseline wording and synchronize the prompt before collecting data."
     )
 
 # The frozen profile inserts the purpose sentence at the start of paragraph two; placement enters the prompt fingerprint.
@@ -87,15 +86,15 @@ def build_intro(
     walking_context: str,
     purpose_sentence_position: str = PURPOSE_SENTENCE_POSITION_DEFAULT,
 ) -> str:
-    """按 walking_context 组装 intro。general 返回的就是原版常量本身。"""
+    """Build the introduction for a walking context; general walking uses the baseline text."""
     if walking_context not in WALKING_CONTEXTS:
         raise ValueError(
-            f"未知 walking_context {walking_context!r}, 可用: {', '.join(WALKING_CONTEXTS)}"
+            f"Unknown walking_context {walking_context!r}, available: {', '.join(WALKING_CONTEXTS)}"
         )
     if purpose_sentence_position not in _VALID_POSITIONS:
         raise ValueError(
-            f"未知 purpose_sentence_position {purpose_sentence_position!r}, "
-            f"可用: {', '.join(_VALID_POSITIONS)}"
+            f"Unknown purpose_sentence_position {purpose_sentence_position!r}, "
+            f"available: {', '.join(_VALID_POSITIONS)}"
         )
 
     purpose = PURPOSE_SENTENCES[walking_context]
@@ -107,10 +106,10 @@ def build_intro(
 
 
 def build_outro(reasoning_mode: str) -> str:
-    """收尾指令。两种 reasoning_mode 都用原版常量, 不新写文案。"""
+    """Return the baseline closing instruction for the selected reasoning mode."""
     if reasoning_mode not in REASONING_MODES:
         raise ValueError(
-            f"未知 reasoning_mode {reasoning_mode!r}, 可用: {', '.join(REASONING_MODES)}"
+            f"Unknown reasoning_mode {reasoning_mode!r}, available: {', '.join(REASONING_MODES)}"
         )
     if reasoning_mode == "choice_only":
         return multimodal_outro_default
@@ -122,7 +121,7 @@ def build_prompt_texts(
     reasoning_mode: str,
     purpose_sentence_position: str = PURPOSE_SENTENCE_POSITION_DEFAULT,
 ) -> dict:
-    """返回发给模型的四段纯文本 (图片之外的全部文字)。"""
+    """Return the four text components of the comparison prompt."""
     return {
         "intro": build_intro(walking_context, purpose_sentence_position),
         "label_a": multimodal_label_a_default,
@@ -136,13 +135,7 @@ def render_full_user_text(
     reasoning_mode: str,
     purpose_sentence_position: str = PURPOSE_SENTENCE_POSITION_DEFAULT,
 ) -> str:
-    """把 user message 的全部文字按真实发送顺序拼成一个字符串, 图片位置用
-    [Image A] / [Image B] 占位 —— 只用于人工核对和指纹, 不是真正发给模型的
-    东西 (真正发的是 content 列表, 见 build_user_content)。
-
-    排版跟稿件附录 A.1 段落 116 对齐: label 和图片同一行, A/B 两行之间
-    单换行, 收尾指令前空一行。
-    """
+    """Render prompt text with image placeholders for fingerprinting; actual inference uses multimodal content."""
     t = build_prompt_texts(walking_context, reasoning_mode, purpose_sentence_position)
     return (
         f"{t['intro']}\n\n"
@@ -157,14 +150,7 @@ def prompt_fingerprint(
     reasoning_mode: str,
     purpose_sentence_position: str = PURPOSE_SENTENCE_POSITION_DEFAULT,
 ) -> dict:
-    """prompt 指纹。
-
-    跟原版 round_runner.compute_prompt_fingerprint 的区别:
-      1. 哈希的输入里带上了 walking_context / reasoning_mode /
-         purpose_sentence_position —— 换 walking_context 一定换哈希,
-         所以"把 utilitarian 的回答续进 general 的目录"这件事会被拦住。
-      2. 返回 dict 里把这三个轴各自单独写出来, 方便人读, 不只给一个哈希。
-    """
+    """Hash prompt wording, context, reasoning mode and purpose-sentence position."""
     texts = build_prompt_texts(walking_context, reasoning_mode, purpose_sentence_position)
     payload = "\n---\n".join(
         [
@@ -197,13 +183,7 @@ def prompt_fingerprint(
 # ---------------------------------------------------------------------------
 
 def _image_block(path: str) -> dict:
-    """跟原版 build_multimodal_content 完全一样的图片块 (data URI + base64)。
-
-    这里不 import compute_utilities.utils —— 那个模块顶部会 import
-    llm_agent, 进而 import litellm/openai/anthropic, 在没装这些包的纯
-    CPU 环境里会直接失败。图片块本身只需要 Pillow 探测格式 + base64,
-    自己写 8 行, 格式跟原版逐位相同 (tests/test_protocol.py 验证目的句之外文字一致)。
-    """
+    """Encode an image as an OpenAI-compatible base64 data URI using Pillow for format detection."""
     from base64 import b64encode
 
     try:
@@ -227,17 +207,7 @@ def build_user_content(
     purpose_sentence_position: str = PURPOSE_SENTENCE_POSITION_DEFAULT,
     inline_images: bool = True,
 ) -> list:
-    """组装 OpenAI/litellm 兼容的多模态 content 列表。
-
-    块顺序跟原版 build_multimodal_content 完全一致:
-        intro / label_a / imageA / label_b / imageB / outro
-
-    inline_images=False 时图片块换成一个 {"type": "image_ref", "path": ...}
-    占位块 —— 只给 CPU 合成验证用 (474 张图逐对 base64 编码在纯 CPU 上
-    又慢又没意义), 真实推理必须 inline_images=True。这个开关会被写进
-    run_manifest, 且 run_identity 的兼容性校验把它当身份字段:
-    合成跑出来的目录永远不可能被真实跑续上。
-    """
+    """Assemble introduction, option labels, inline images and closing instruction in comparison order."""
     t = build_prompt_texts(walking_context, reasoning_mode, purpose_sentence_position)
     if inline_images:
         block_a = _image_block(image_path_a)

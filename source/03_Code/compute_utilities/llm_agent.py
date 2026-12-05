@@ -1105,17 +1105,7 @@ class LiteLLMAgent:
         on_result: Optional[Callable[[int, str], None]] = None,
         **kwargs
     ) -> List[str]:
-        """
-        Returns a list of LLM responses, in order.
-        Uses a semaphore to limit concurrency, and tqdm_asyncio for progress.
-
-        on_result: 可选回调, 每当"一条"消息的答案确定 (无论成功还是重试
-        耗尽后判定失败) 就立刻调用一次 on_result(message_idx, response)。
-        跟这批 len(messages) 条请求要不要全部完成毫无关系——每条各自到
-        各自的时候就调用, 不等其他请求。用来支持"边问边存盘", 避免长
-        时间跑批 (K=10 这种量级) 中途断线时把已经问完的部分也搭进去。
-        原有调用方式不传这个参数时行为完全不变。
-        """
+        """Return responses in message order with bounded concurrency. If supplied, on_result(message_idx, response) is called as each response completes."""
 
         semaphore = asyncio.Semaphore(self.concurrency_limit)
         counts = {"timeouts": 0, "errors": 0}

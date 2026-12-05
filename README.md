@@ -6,7 +6,7 @@ Research code and recorded evidence for *Streetscape Preferences of a Vision-Lan
 
 The experiment compared **30 street-view images** using **Qwen2.5-VL-7B-Instruct** under general, utilitarian and leisure walking instructions. This repository connects the original **19,860 completed responses** to utility fitting, held-out prediction and cross-purpose comparisons. It includes the exact 30 selected input images, recorded fits, numerical controls and scripts that recompute the reported results.
 
-## Review the results without a GPU
+## Reproduce the recorded results without a GPU
 
 Use Python 3.12 or later. These commands require no third-party packages, network access, model download or API key:
 
@@ -18,7 +18,7 @@ python -m unittest discover -s tests -v
 
 Open `outputs/review/table2.csv` for the result summary and `audit_report.json` for the underlying checks. The scripts read the raw answers and fitted parameters; they do not simply copy a prewritten table.
 
-For a claim-by-claim route, see the [reviewer guide](docs/REVIEWER_GUIDE.md). For the collection and analysis entrypoints, see the [code guide](docs/CODE_GUIDE.md). An [offline notebook](notebooks/01_offline_review.ipynb) provides the same review route.
+For the collection and analysis entrypoints, see the [code guide](docs/CODE_GUIDE.md). An [offline notebook](notebooks/01_offline_review.ipynb) provides the same recorded-data reproduction route.
 
 ## Main results
 
@@ -42,7 +42,6 @@ Unchanged general-walking utilities gave slightly lower average losses on utilit
 source/03_Code/        Collection, active selection, utility fitting and original helpers
 source/02_Protocol/    Prompt configuration and execution-source checksums
 source/archived/       Superseded development modules and configuration files
-archive/              Unmodified executed source snapshot
 data/design/          Image identities, frozen split, acquisition and review manifests
 data/raw/             Original answers, run settings, selected pairs and fit histories
 data/analysis/        Recorded predictions, rankings and paired comparisons
@@ -51,8 +50,8 @@ controls/             Ten synthetic-response runs and 60 fixed-data CPU refits
 scripts/              Offline review, plotting and optional fitting entrypoints
 tests/                Scientific-record checks and tampering regression tests
 notebooks/            Offline review and manually gated new inference
-docs/                 Reviewer route, methods, code map, environments and scope
-provenance/           Input hashes, editorial changes and release checksums
+docs/                 Methods, code map, environments and reproduction instructions
+provenance/           Input-image hashes and release checksums
 reference_outputs/    Verified reference outputs
 figures/              Analytical figures
 ```
@@ -65,9 +64,9 @@ figures/              Analytical figures
 
 The held-out test uses new combinations of the same 30 images. It does not test unseen-image generalization or agreement with human pedestrians. Random controls contain synthetic answers and are kept separate from the real responses.
 
-## Source history and reuse
+## Source and reuse
 
-The published source has documented comment and docstring edits and a subsequent archival reorganization. Superseded modules are in [source/archived](source/archived/README.md); shared reporting functions were extracted without changing their bodies. The exact executed source is retained in `archive/executed_source.zip`. [Source history](docs/SOURCE_HISTORY.md) and the checksum manifests distinguish the historical and published bytes. Use fresh workspaces with the rearranged source; immutable historical runs require their original matching code and protocol.
+The utility code adapts the [emergent-values implementation](https://github.com/centerforaisafety/emergent-values). Current execution entrypoints are under `source/03_Code/`; superseded helper modules remain in [source/archived](source/archived/README.md). The source lock and release manifest identify the published code and configuration bytes. Original run records retain their historical execution hashes. The original execution snapshot is preserved with the author's local experiment archive. Use fresh workspaces for new runs; recovering an immutable historical run requires its matching source and protocol.
 
 Software is covered by [MIT](LICENSE), with [third-party notices](THIRD_PARTY_NOTICES.md) retained. [Research-record use](DATA_USE.md) and third-party imagery rights are separate from the software license. Input photographs retain their original provider attribution. Model weights, credentials and application documents are not included.
 

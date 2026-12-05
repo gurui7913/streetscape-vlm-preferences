@@ -31,6 +31,6 @@ The Qwen base class and the locked baseline model adapter remain because the cur
 
 Relocated baseline evidence is still hash-checked. Workspace preparation copies `source/archived/` together with the active source, so those checks resolve in fresh CPU and inference workspaces. Source identities change after reorganization; use the exact original source and matching protocol when recovering an old immutable run.
 
-## Source edits
+## Source identities
 
-Publication preparation included editorial changes followed by the archival reorganization described above. Reporting function bodies, prompts, response parsing, pilot split/selection rules, optimization and thresholds were preserved. Saved numerical records and the executed-source ZIP were not changed. See [SOURCE_HISTORY.md](SOURCE_HISTORY.md).
+The baseline lock checks the current published source bytes. Historical code hashes inside recorded runs identify the original execution files and are not rewritten when documentation changes. New runs require fresh workspaces; recovery of an old immutable run requires its matching historical source and protocol.

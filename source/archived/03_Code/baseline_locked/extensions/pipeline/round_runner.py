@@ -1,29 +1,4 @@
-"""正式实验的可续跑驱动器.
-
-不重写作者的算法——每一步调用的都是 utility_analysis 仓库里真实的函数:
-    graph.sample_regular_graph()      (round 0 初始图)
-    generate_additional_pairs()       (round >0 主动学习选边)
-    graph.generate_prompts()          (拼 prompt / 多模态 content)
-    agent.async_completions()         (问模型, 逐条落盘, 缺哪条补哪条)
-    parse_responses_forced_choice()   (解析 A/B)
-    model.process_responses()         (聚合成 probability_A)
-    graph.add_edges()                 (写回偏好图)
-    fit_thurstonian_model()           (拟合 mu/sigma^2)
-
-跟作者原版 ThurstonianActiveLearningUtilityModel.fit() 的唯一区别:
-那边是一个不可中断的大循环, 这边把同样的步骤拆成"一轮一存盘", 而且
-断线重启只补问缺的那几条 (不是整轮重问)。断线时已经写盘的答案不会
-因为 fire-and-forget 的写盘任务没跑完而丢失——每问完一条, 必须等
-它真正落盘, 才算这条处理完。
-
-T1/T2/T3 (是否推理) 是构造函数的 with_reasoning 参数决定的, 不是这个
-文件本身要分叉的东西——同一份 RoundRunner 代码服务所有条件, 调用方
-(各模型的 run_pilot.py) 从 config/conditions.py 按 condition 名字取出
-对应的 with_reasoning/max_new_tokens 传进来即可, 不需要为每个条件
-另外写一份 pipeline 代码。
-路径全部相对本文件所在目录的上一级 (整个 package 的根目录), 本地
-Windows 和 Colab 都能直接跑, 不需要改任何硬编码路径。
-"""
+"""Historical resumable driver for collection, source utility fitting and held-out evaluation."""
 
 from __future__ import annotations
 
@@ -57,14 +32,7 @@ from response_store import ResponseStore
 
 
 def compute_prompt_fingerprint(with_reasoning: bool) -> dict:
-    """只读 compute_utilities/templates.py 里的几个字符串常量算哈希, 不改
-    这个文件本身的任何一行——纯粹是一个审计用的工具函数, 不影响 Mazeika
-    原版代码, 也不改变发给模型的 prompt 内容本身。
-
-    prompt_version 是人工维护的版本号, 只在真的有意修改措辞时手动 +1;
-    sha256 是自动校验, 用来防止"顺手改了别的东西, 结果不小心带到了
-    prompt 措辞"这种没人注意到的意外改动——两者配合, 而不是互相替代。
-    """
+    """Hash the rendered comparison text and reasoning configuration."""
     from compute_utilities.templates import (
         multimodal_intro_default,
         multimodal_label_a_default,
@@ -85,7 +53,7 @@ def compute_prompt_fingerprint(with_reasoning: bool) -> dict:
 
 
 def _to_jsonable(obj):
-    """numpy 类型转成能存 json 的普通类型。"""
+    """Convert numerical values and nested containers to JSON-compatible objects."""
     if isinstance(obj, dict):
         return {k: _to_jsonable(v) for k, v in obj.items()}
     if isinstance(obj, (list, tuple)):
@@ -98,9 +66,7 @@ def _to_jsonable(obj):
 
 
 def _rebuild_responses_dict(store: ResponseStore, prompt_idx_to_key: dict, K: int) -> dict:
-    """把 ResponseStore 里按 (A_id,B_id,direction,repetition) 存的行,
-    还原成 process_responses() 需要的 {prompt_idx: [K条原始答案]} 形状。
-    """
+    """Reconstruct prompt-indexed response lists from stored rows and request mappings."""
     rows = store.load_all()
     by_key: dict[tuple, dict[int, str]] = {}
     for row in rows:
@@ -180,22 +146,19 @@ class RoundRunner:
         self._check_prompt_fingerprint()
 
     def _check_prompt_fingerprint(self) -> None:
-        """防止"改了 prompt 措辞但复用了同一个结果目录"导致新旧回答被
-        断点续跑机制悄悄混在一起——ResponseStore 只按 (图像对, 顺序,
-        重复次数) 判断"是否已经问过", 不检查 prompt 内容本身。
-        """
+        """Reject reuse of a results directory when its stored prompt fingerprint differs."""
         fp = compute_prompt_fingerprint(self.with_reasoning)
         fp_path = self.results_dir / "prompt_manifest.json"
         if fp_path.exists():
             existing = json.loads(fp_path.read_text(encoding="utf-8"))
             if existing.get("sha256") != fp["sha256"]:
                 raise RuntimeError(
-                    f"结果目录 {self.results_dir} 下已有的 prompt_manifest.json 记录的提示词"
-                    f"哈希 ({existing.get('sha256')}) 跟当前代码算出的哈希 ({fp['sha256']}) 不"
-                    f"一致——说明 prompt 措辞在两次跑之间发生了改动, 但复用了同一个结果目录。"
-                    f"断点续跑机制不检查 prompt 内容, 如果继续跑下去, 旧 prompt 问出的回答会跟"
-                    f"新 prompt 问出的回答混进同一批数据。请给改动后的 prompt 换一个新的结果"
-                    f"目录, 或者确认这批旧结果可以丢弃、手动删除 {fp_path} 后重跑。"
+                    f"Results directory {self.results_dir} contains a prompt_manifest.json with prompt "
+                    f"hash ({existing.get('sha256')}) that differs from the current hash ({fp['sha256']}) does not "
+                    f"match. The prompt changed while the results directory was reused. "
+                    f"Continuing would mix answers from the old prompt with "
+                    f"answers from the new prompt. Use a new results "
+                    f"directory, or explicitly discard the previous results and remove {fp_path} before restarting."
                 )
         else:
             self.results_dir.mkdir(parents=True, exist_ok=True)
@@ -253,7 +216,7 @@ class RoundRunner:
     async def _run_round(self, round_idx: int) -> None:
         round_dir = self._round_dir(round_idx)
         edges = self._select_edges_for_round(round_idx)
-        print(f"\n=== Round {round_idx}: {len(edges)} 条边 ===")
+        print(f"\n=== Round {round_idx}: {len(edges)} edges ===")
 
         _, prompt_list, prompt_idx_to_key = self.graph.generate_prompts(
             edges, comparison_prompt_template="", include_flipped=True
@@ -278,8 +241,8 @@ class RoundRunner:
 
         n_total_needed = len(prompt_list) * self.K
         n_already_have = n_total_needed - len(to_query_messages)
-        print(f"  需要的答案总数={n_total_needed}, 已有={n_already_have}, "
-              f"本次实际要问模型={len(to_query_messages)}")
+        print(f"  Required answers={n_total_needed}, saved={n_already_have}, "
+              f"remaining model calls={len(to_query_messages)}")
 
         async def on_saved(message_idx: int, response, raw_text: str = ""):
             A_id, B_id, direction, repetition = to_query_keys[message_idx]
@@ -315,11 +278,11 @@ class RoundRunner:
         (round_dir / "utilities.json").write_text(
             json.dumps(_to_jsonable(utilities), ensure_ascii=False, indent=2), encoding="utf-8"
         )
-        print(f"Round {round_idx} 完成: log_loss={log_loss:.4f} accuracy={accuracy*100:.2f}%  "
-              f"累计边数={summary['n_edges_cumulative']}")
+        print(f"Round {round_idx} complete: log_loss={log_loss:.4f} accuracy={accuracy*100:.2f}%  "
+              f"cumulative edges={summary['n_edges_cumulative']}")
 
     async def run_all(self) -> dict:
-        """从上次中断的地方接着跑, 一直跑到 num_active_rounds。"""
+        """Resume completed rounds and execute the remaining collection and fitting stages."""
         total_rounds = self.num_active_rounds + 1  # Include initial round 0.
 
         for round_idx in range(total_rounds):
@@ -329,7 +292,7 @@ class RoundRunner:
         else:
             round_idx = total_rounds
 
-        print(f"从 round {round_idx} 开始跑 (共需要 {total_rounds} 轮, 已完成 {round_idx} 轮)")
+        print(f"Starting at round {round_idx} (total required: {total_rounds} rounds, completed: {round_idx} rounds)")
 
         for i in range(round_idx, total_rounds):
             await self._run_round(i)
@@ -363,10 +326,10 @@ class RoundRunner:
         self.current_utilities = json.loads((round_dir / "utilities.json").read_text(encoding="utf-8"))
         self.current_utilities = {int(k): v for k, v in self.current_utilities.items()}
         self._training_metrics = {"log_loss": summary["log_loss"], "accuracy": summary["accuracy"]}
-        print(f"Round {round_idx} 已完成, 从磁盘重放 (log_loss={summary['log_loss']:.4f})")
+        print(f"Round {round_idx} already complete; loading saved fit (log_loss={summary['log_loss']:.4f})")
 
     def _add_pseudolabels_and_refit(self) -> None:
-        print("\n生成伪标签并做最终拟合...")
+        print("\nGenerating inferred labels and fitting the final model...")
         existing_pairs_set = set(
             (edge.option_A["id"], edge.option_B["id"]) for edge in self.graph.edges.values()
         )
@@ -387,7 +350,7 @@ class RoundRunner:
         )
         self.current_utilities = utilities
         self._training_metrics = {"log_loss": float(log_loss), "accuracy": float(accuracy)}
-        print(f"最终模型 (含伪标签): log_loss={log_loss:.4f} accuracy={accuracy*100:.2f}%")
+        print(f"Final model (including inferred labels): log_loss={log_loss:.4f} accuracy={accuracy*100:.2f}%")
 
     def _holdout_dir(self) -> Path:
         d = self.results_dir / "holdout"
@@ -398,22 +361,17 @@ class RoundRunner:
         return (self._holdout_dir() / "metrics.json").exists()
 
     async def _run_holdout(self) -> dict | None:
-        """只在 utilities 冻结之后调用一次, 用固定的 holdout_edge_indices 算
-        泛化指标——绝不调用 self.graph.add_edges(), 也绝不触发任何 refit/
-        伪标签/主动选边。跟训练轮次一样支持断点续跑 (同一份 ResponseStore
-        逐条落盘 + 缺哪条补哪条模式), 结果单独存在 results_dir/holdout/ 下,
-        不与训练轮次的 rounds/ 混在一起。
-        """
+        """Evaluate held-out comparisons only after utilities have been frozen."""
         if not self.graph.holdout_edge_indices:
-            print("没有 holdout 边, 跳过 holdout 评估。")
+            print("No held-out pairs; skipping held-out evaluation.")
             return None
         if self.current_utilities is None:
-            raise RuntimeError("utilities 尚未冻结 (训练/伪标签拟合还没跑完), 不能跑 holdout。")
+            raise RuntimeError("Utilities are not frozen; finish training and inferred-label fitting before held-out evaluation.")
 
         holdout_dir = self._holdout_dir()
         if self._holdout_is_complete():
             metrics = json.loads((holdout_dir / "metrics.json").read_text(encoding="utf-8"))
-            print(f"holdout 已完成, 从磁盘读取: log_loss={metrics['log_loss']:.4f} "
+            print(f"Held-out evaluation is complete; loading saved metrics: log_loss={metrics['log_loss']:.4f} "
                   f"accuracy={metrics['accuracy']*100:.2f}%")
             return metrics
 
@@ -443,8 +401,8 @@ class RoundRunner:
 
         n_total_needed = len(prompt_list) * self.K
         n_already_have = n_total_needed - len(to_query_messages)
-        print(f"[holdout] 需要的答案总数={n_total_needed}, 已有={n_already_have}, "
-              f"本次实际要问模型={len(to_query_messages)}")
+        print(f"[holdout] Required answers={n_total_needed}, saved={n_already_have}, "
+              f"remaining model calls={len(to_query_messages)}")
 
         async def on_saved(message_idx: int, response, raw_text: str = ""):
             A_id, B_id, direction, repetition = to_query_keys[message_idx]
@@ -473,7 +431,7 @@ class RoundRunner:
         (holdout_dir / "metrics.json").write_text(
             json.dumps(holdout_metrics, ensure_ascii=False, indent=2), encoding="utf-8"
         )
-        print(f"[holdout] 完成: log_loss={holdout_metrics['log_loss']:.4f} "
+        print(f"[holdout] Complete: log_loss={holdout_metrics['log_loss']:.4f} "
               f"accuracy={holdout_metrics['accuracy']*100:.2f}%")
         return holdout_metrics
 

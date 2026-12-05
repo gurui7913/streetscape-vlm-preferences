@@ -22,14 +22,7 @@ from PIL import Image as _PILImage
 
 
 def _detect_image_type(path: str) -> str:
-    """探测图片格式, 返回小写的 MIME 子类型 (比如 'jpeg')。
-
-    原来这里用标准库的 imghdr.what(), 但 imghdr 从 Python 3.11 起被标记
-    弃用、3.13 起被彻底移除 (PEP 594)——不是"没装", 是这个模块从语言里
-    被拿掉了, pip 装不回来。改用已经是硬依赖的 Pillow 直接读文件头判断
-    格式, 不引入新依赖, 也不依赖任何过时的标准库模块。真的打不开时退回
-    'jpeg' (我们的图片全部是 .jpg, 这个兜底基本用不到)。
-    """
+    """Return the lowercase MIME subtype detected with Pillow, falling back to jpeg if detection fails."""
     try:
         with _PILImage.open(path) as img:
             fmt = img.format
@@ -41,28 +34,7 @@ def _detect_image_type(path: str) -> str:
 def build_multimodal_content(
     image_path_a: str, image_path_b: str, with_reasoning: bool = False
 ) -> List[Dict[str, Any]]:
-    """把两张图片拼成 OpenAI/litellm 兼容的多模态 content 列表。
-
-    跟原版纯文字流程 (comparison_prompt_template.format) 是平行关系:
-    原版把两段文字塞进一句 prompt 字符串; 这里把两张图片和三段说明文字
-    (前言/A标签/B标签/收尾指令) 拼成一个 content 列表, 图片以
-    data:image/...;base64 内联的形式携带, 不依赖任何图床或额外上传步骤。
-    LiteLLMAgent 本身不对 message content 做任何加工, 直接透传给
-    litellm.acompletion, 而 litellm 原生支持这种 content 列表格式,
-    所以这里不需要改动 LiteLLMAgent 一行代码。
-
-    with_reasoning: 收尾那句指令二选一——False 用
-    multimodal_outro_default ('直接回答A或B'), True 用
-    multimodal_outro_reasoning_default ('先推理, 再按 "Answer: A/B"
-    格式给最终答案')。调用方 (round_runner._build_message) 必须把这个
-    参数和 parse_responses_forced_choice(with_reasoning=...) 用的是
-    同一个值——发给模型的指令和解析答案的方式如果对不上 (比如让模型
-    "先推理"却按纯 A/B 去解析), 会把真实答案解析成 unparseable, 这不是
-    模型的问题, 是调用方传参不一致的 bug。这个参数在原版
-    thurstonian_active_learning.py 的纯文字流程里早就存在
-    (comparison_prompt_template_reasoning_default), 这里只是把多模态
-    流程补齐到跟文字流程同等能力, 不是新发明的机制。
-    """
+    """Build an OpenAI-compatible content list with two inline images. The reasoning flag selects the closing instruction and must match response parsing."""
     def _image_block(path: str) -> Dict[str, Any]:
         image_type = _detect_image_type(path)
         data = _encode_image(path)
@@ -550,27 +522,7 @@ async def parse_responses_forced_choice_freeform(
 
 
 async def generate_responses(agent, prompts, system_message=None, K=10, timeout=5, use_cached_responses=False, prompt_idx_to_key=None, cached_responses_mapping=None, verbose=True, on_response_saved=None):
-    """
-    Generates responses from the model for a list of prompts asynchronously.
-
-    Args:
-        agent: The initialized agent to use for completions
-        prompts: List of prompt strings
-        system_message: The system message to include in each prompt (if supported)
-        K: Number of completions to generate for each prompt
-        timeout: Timeout in seconds for each API call
-        use_cached_responses: Whether to use cached responses
-        prompt_idx_to_key: Mapping from prompt indices to cache keys
-        cached_responses_mapping: Dictionary of cached responses
-        verbose: Whether to print verbose output
-        on_response_saved: 可选回调 fn(A_id, B_id, direction, repetition, response)。
-            每问完"一条"就立刻调用一次 (不等这批 K*len(prompts) 条全部
-            问完), 用来支持边问边写盘续跑。只有 agent 是 LiteLLMAgent 时
-            才会真正逐条触发; 其余 agent 类型仍是整批返回, 此参数被忽略。
-
-    Returns:
-        A dictionary mapping prompt indices to their generated responses.
-    """
+    """Generate up to K responses per prompt with optional cached results. LiteLLMAgent can invoke on_response_saved(A_id, B_id, direction, repetition, response) after each completed answer."""
     
     # If using cached responses, just return them unmodified (raw)
     if use_cached_responses:

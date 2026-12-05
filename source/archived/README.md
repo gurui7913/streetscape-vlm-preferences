@@ -1,8 +1,8 @@
 # Archived development code
 
-These files document superseded configurations and experimental prototypes. They are outside the active `03_Code` import tree and are not entrypoints for the reported experiment. The archive preserves the relocated files byte for byte. It includes the former multi-initialization fitter, connected-ring candidate design, preview runner, unused fit adapter, and earlier configuration/pipeline helpers. `legacy_split.py` preserves the unused connectivity-repair function extracted from `svi/protocol.py`.
+These are superseded configurations and experimental prototypes outside the active `03_Code` import tree. They are retained for inspection and are not entrypoints for the reported experiment. They include an earlier multi-initialization fitter, connected-ring candidate design, preview runner and pipeline helpers. `legacy_split.py` contains the former preview connectivity constructor.
 
-Use `../03_Code/svi/al_cli.py` and the repository's current notebooks/scripts for new work. Historical modules are retained for inspection; relocation does not promise that their old relative imports or paths remain executable. The exact original runnable source is separately preserved in the unmodified repository-level `archive/executed_source.zip`, with the original experiment directory remaining the historical execution reference.
+Use `../03_Code/svi/al_cli.py` and the current notebooks/scripts for new work. Historical relative imports and paths are not supported as current entrypoints. The exact historical execution source remains in the author's local experiment archive.
 
 Three unchanged reporting functions (`ranks`, `spearman`, `paired_compare`) now live in `../03_Code/svi/analysis_metrics.py`. The system-message constant was moved to `model_constants.py` so model loading no longer imports the old runner.
 

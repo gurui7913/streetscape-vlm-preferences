@@ -1,8 +1,4 @@
-# 在 Colab 里跑: !pip install -r requirements_colab.txt
-# 版本锁定说明: Qwen2.5-VL 的模型类 (qwen2_5_vl 架构) 从 transformers 4.49
-# 开始就已经在正式发布版里, 不再需要从 GitHub 主分支源码装——早期这里用
-# 的是不锁 commit 的 git+main 安装, 复现性差 (谁在什么时间跑, 装到的代码
-# 可能不一样), 现改成锁定的正式发行版本号。qwen-vl-utils 同样锁定版本号。
+# Historical Colab dependency set; use the current notebook for the pilot environment.
 transformers==5.16.1
 accelerate
 qwen-vl-utils==0.0.14
@@ -14,10 +10,6 @@ networkx
 pyyaml
 tqdm
 torch
-
-# 下面这几个是 compute_utilities/llm_agent.py 顶部硬性 import 的包
-# (LiteLLMAgent/OpenAIAgent/AnthropicAgent 等类需要, 我们的 Qwen 流程用不到
-# 这几个类本身, 但 Python import 这个模块时顶部的 import 语句必须先跑通)。
 openai
 anthropic
 python-dotenv

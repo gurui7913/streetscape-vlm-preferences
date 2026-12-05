@@ -23,5 +23,5 @@ def get_condition(name: str) -> dict:
     """Return a condition configuration, raising ValueError for unknown names."""
     if name not in CONDITIONS:
         available = ", ".join(sorted(CONDITIONS))
-        raise ValueError(f"未知条件 {name!r}，目前可用: {available}")
+        raise ValueError(f"Unknown condition {name!r}, available: {available}")
     return dict(CONDITIONS[name])  # Return a copy so callers cannot mutate the shared configuration.
