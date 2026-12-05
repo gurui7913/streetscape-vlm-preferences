@@ -7,8 +7,8 @@ authors:
     given-names: Rui
 repository-code: "https://github.com/gurui7913/streetscape-vlm-preferences"
 url: "https://github.com/gurui7913/streetscape-vlm-preferences"
-version: "1.0.0"
-date-released: "2026-11-29"
+version: "1.0.1"
+date-released: "2026-12-05"
 license: MIT
 keywords:
   - vision-language models
